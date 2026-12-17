@@ -62,7 +62,7 @@ def check_benchmark():
 def check_files():
     subprocess.run(["git", "diff", "--quiet"], check=True)
     files = set(subprocess.check_output(["git", "ls-files", "-z"]).decode().strip("\0").split("\0"))
-    require({p for p in files if p.endswith(".jsonl")} == {"traces/astra.jsonl", "traces/qwen4.jsonl"}, "Answer files")
+    require({p for p in files if p.endswith(".jsonl")} == {"traces/astra.jsonl", "traces/inkling.jsonl", "traces/lfm3.jsonl", "traces/qwen4.jsonl"}, "Answer files")
     require(not any(("docker" in Path(p).parts or Path(p).name.startswith("Dockerfile")) and not (p.startswith("pipeline/build_docker/") or p in {"app/Dockerfile", "app/Dockerfile.dockerignore"}) for p in files), "Unexpected Docker build file")
     require(not any(p.startswith(("pipeline/input/", "pipeline/work/")) and p != "pipeline/input/.gitignore" for p in files), "Private pipeline inputs or outputs")
     pattern = re.compile(rb"sk-(?:or-|proj-)?[\w-]{28,}|gh[pousr]_\w{20,}|AKIA[A-Z0-9]{16}|-{5}BEGIN [A-Z ]*PRIVATE KEY|\bas-[A-Za-z0-9]{22,}\b|AIza[\w-]{35}")
