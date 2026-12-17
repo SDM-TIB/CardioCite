@@ -1,6 +1,6 @@
 # Final responses by experiment
 
-Join [Qwen4](qwen4.jsonl) and [Astra](astra.jsonl) to [test.csv](../benchmark/test.csv) by `question_id`. Each file contains two distinct experiments. Filter by `experiment` before scoring.
+Join [Qwen4](qwen4.jsonl), [Astra](astra.jsonl), [Inkling 2 Mini](inkling.jsonl) and [LFM3-VL-2B](lfm3.jsonl) to [test.csv](../benchmark/test.csv) by `question_id`. The Qwen4 and Astra files contain two distinct experiments. Filter by `experiment` before scoring. The Inkling and LFM3 files contain only `answer_correctness`; LFM3 rows with `status` `error` hold the unparseable response as a single claim without pages.
 
 | Experiment | Questions per model | Source |
 |---|---:|---|

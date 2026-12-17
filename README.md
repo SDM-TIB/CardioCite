@@ -70,7 +70,7 @@ Researchers may need to keep questions and licensed material inside their instit
 | [retrieval](retrieval/) | Page image retrieval, stored test rankings and offline recall and reciprocal rank calculations |
 | [evaluation](evaluation/) | Recompute the published correctness tables and verify the link between model answers and spreadsheet rows |
 | [harness](harness/) | Command-line runner, [agent instructions](harness/AGENTS.md), [retrieval tools](harness/agent/tools/) and [writing skills](harness/.agents/skills/) |
-| [traces](traces/) | Final responses from [Qwen4](traces/qwen4.jsonl) and [Astra](traces/astra.jsonl), linked to the test set by `question_id` |
+| [traces](traces/) | Final responses from [Qwen4](traces/qwen4.jsonl), [Astra](traces/astra.jsonl), [Inkling 2 Mini](traces/inkling.jsonl) and [LFM3-VL-2B](traces/lfm3.jsonl), linked to the test set by `question_id` |
 | [visualisation](visualisation/) | Data and plotting scripts for [answer correctness](visualisation/answer_correctness/) and [expert evaluation](visualisation/expert_evaluation/) |
 
 ## Verify the release
