@@ -1,0 +1,60 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        86,
+        88,
+        923,
+        519
+      ],
+      "id": "C4",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        960,
+        228,
+        973,
+        772
+      ],
+      "id": "M20",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [
+    {
+      "box": [
+        86,
+        88,
+        923,
+        519
+      ],
+      "caption": "Figure 1 Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia."
+    }
+  ],
+  "order": [
+    "C1",
+    "C2",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "P16",
+    "P17",
+    "C11",
+    "P19",
+    "P20",
+    "M20"
+  ],
+  "printed_page": "5",
+  "section_path": [
+    "6. Pathophysiological aspects",
+    "6.1. The vulnerable heart—underlying structural heart disease"
+  ],
+  "uncertainties": []
+}

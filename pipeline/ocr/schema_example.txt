@@ -1,0 +1,16 @@
+section_path ["2 Example", "2.1 Layout"]
+
+content_md
+![Figure 2](figures/fig-2.png)
+**Figure 2** Example diagram.
+## 2.1 Layout
+<table><tr><th>Label</th><th>Value</th></tr><tr><td>A</td><td>12</td></tr></table>
+
+layout_json
+[{"type":"figure","box":[117,109,976,760]},
+ {"type":"caption","box":[80,783,1012,877]},
+ {"type":"text","box":[80,920,927,965]},
+ {"type":"table","box":[79,1039,1020,1370]}]
+
+figures
+[{"file":"figures/fig-2.png","box":[117,109,976,760],"caption":"Figure 2 Example diagram."}]

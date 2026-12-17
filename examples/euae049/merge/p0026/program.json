@@ -1,0 +1,58 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C1",
+      "text": "26",
+      "type": "header"
+    },
+    {
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "id": "C5",
+      "text": "<p>Beta-blockers remain the cornerstone of chronic treatment in LQT syndromes, and non-selective agents (propranolol, preferably long-acting and nadolol, usually starting from doses 80 and 40 mg 1× daily, respectively) proved to be more effective.<sup>285</sup> Of note, the effectiveness of BBs not only as a group but also of a given drug (e.g. nadolol and propranolol &gt; atenolol and metoprolol) might depend on the LQTS genotype (LQT1 &gt; LQT2 ≥ LQT3).<sup>286</sup></p>"
+    },
+    {
+      "id": "C6",
+      "text": "<p>Mexiletine or ranolazine can be useful in Type 3 LQTS and mexiletine probably also in other LQTS subtypes.<sup>287–289</sup> If adequate ICD interventions or ES episodes recur despite optimal beta-blockade, LCSD was shown to protect against VA in LQTS effectively (see Section 8.2.8.).<sup>216,218,219</sup></p>"
+    },
+    {
+      "id": "C12",
+      "text": "Procedural risks and expected outcome depend on individual patient characteristics (including the specific underlying aetiology, substrate location and extent, comorbidities, prior surgery, and prior ablation attempts), and the experience of the treating centres and operators. It is adviced to provide the patient with detailed information on the procedural aspects, risks, and expected outcomes for shared decision-making."
+    },
+    {
+      "id": "C15",
+      "text": "<p>In stabilized patients with cCAD, who present with an ES on chronic amiodarone therapy RFCA is advised.<sup>299,300</sup> In patients without chronic amiodarone therapy CA may be appropriate dependent on patient’s characteristics, comorbidities, and preferences.<sup>187</sup></p>"
+    },
+    {
+      "id": "C17",
+      "text": "<p>Patients presenting with ES from NICM comprise a heterogeneous group of different phenotypes, including DCM, HCM, and ARVC phenotypes. In particular, DCM can be due to an inherited or acquired aetiology. Whether CA is beneficial to prevent ES recurrence in patients with NICM is unknown. Patients with NICM undergoing VT ablations had higher VA recurrence compared with patients with cCAD.<sup>309</sup> Among the different non-ischaemic aetiologies, outcome after RFCA differs and was poorer in patients with HCM, valvular heart disease, (active) CS, and inherited DCM. This is often attributed to a more complex VA substrate (e.g. more intramural, epicardial, and septal involvement) as well as disease progression.<sup>310–312</sup>. Observational data suggest that CA may be associated with lower in-hospital mortality compared with medical management in selected patients.<sup>313</sup></p>"
+    },
+    {
+      "box": [
+        960,
+        228,
+        973,
+        772
+      ],
+      "id": "C25",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [],
+  "printed_page": "26",
+  "section_path": [
+    "9.2.2. Chronic pharmacotherapy in primary electrical disease",
+    "9.3. Catheter ablation to prevent electrical storm recurrence",
+    "9.3.1. Ischaemic heart disease",
+    "9.3.2. Non-ischaemic cardiomyopathy",
+    "9.3.3. Primary electrical disease"
+  ],
+  "uncertainties": []
+}

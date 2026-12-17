@@ -1,0 +1,269 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0023",
+  "image_sha256": "6e3c59f323549727c0260554befe32a750ade14f3fac5fb87ee6e589ead7d5a8",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.374,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.916,
+        0.031,
+        0.938,
+        0.044
+      ],
+      "content": "23",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.073,
+        0.492,
+        0.102
+      ],
+      "content": "recent myocardial ischaemia. \\( ^{238,239} \\)  Moreover, bradycardia pacing might be useful in some patients with brady-mediated PVT.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.11,
+        0.25,
+        0.123
+      ],
+      "content": "8.2.10. Bailout strategies",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.125,
+        0.493,
+        0.31
+      ],
+      "content": "The inability to create transmural or deep intramural lesions in the ventricular myocardium is one of the reasons for VT CA failure. One solution is sequential radiofrequency applications from adjacent opposite sites, including epicardial access. However, this might not be sufficient, and several bailout strategies have been proposed and described in the literature. \\( ^{240-248} \\)  These optional strategies include prolonged or high-power applications, bipolar ablation, simultaneous unipolar ablation, use of low-ionic solution (half normal saline), retractable needle ablation, septal coronary venous mapping, intra-coronary artery wire mapping/ablation, ethanol ablation, coil embolization, or stereotactic radiotherapy. All these techniques have not been utilized in large or randomized series and have been described/adopted by highly skilled operators working in high-volume centres.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.33,
+        0.312,
+        0.351
+      ],
+      "content": "9. Stabilized patient",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.359,
+        0.332,
+        0.376
+      ],
+      "content": "9.1. Long-term treatment",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.377,
+        0.491,
+        0.444
+      ],
+      "content": "Without specific anti-arrhythmic interventions, ES recurs in  \\( >50\\% \\)  of patients with SHD. The risk of ES recurrence is highest within the first year after the event. Independent predictors of ES recurrence were LVEF  \\( \\leq30\\% \\) , age >65 years, and lack of optimal HF treatment in one observational study. \\( ^{249} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.444,
+        0.492,
+        0.59
+      ],
+      "content": "Beta-blockers, \\( ^{120} \\) angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs), \\( ^{250} \\) spironolactone, \\( ^{251} \\) and angiotensin receptor-neprilysin inhibitor (ARNI; valsartan-sacubitril) \\( ^{252} \\) have been associated with a reduced risk of arrhythmia and SCD in patients with HF with reduced LVEF (HFrEF). There is limited evidence that statins \\( ^{253} \\) may reduce the occurrence of VA. Preliminary data suggest a beneficial effect of sodium-glucose co-transporter-2 (SGLT-2) inhibitors. \\( ^{254} \\) Although there are no data evaluating the effect on ES recurrence specifically, optimization of HF treatment is important and should follow current guidelines. \\( ^{255} \\) In patients with cCAD, complete revascularization may be beneficial. \\( ^{256} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.59,
+        0.491,
+        0.63
+      ],
+      "content": "Precipitating factors, including potential pro-arrhythmic drugs, excessive alcohol consumption, \\( ^{257-259} \\) illicit drugs, \\( ^{260} \\) and electrolyte imbalances, must be avoided.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.643,
+        0.453,
+        0.678
+      ],
+      "content": "9.2. Anti-arrhythmic drugs to prevent electrical storm recurrence",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.679,
+        0.468,
+        0.707
+      ],
+      "content": "9.2.1. Chronic anti-arrhythmic drug therapy in patients with structural heart disease",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.71,
+        0.491,
+        0.789
+      ],
+      "content": "Randomized controlled trials or large observational studies evaluating the efficacy of AAD to prevent specifically ES recurrence are scarce. However, the potential efficacy may be extrapolated from studies that addressed the efficacy of AAD in preventing VT recurrence in general. Anti-arrhythmic drugs used to prevent ES recurrence are listed in Table 11.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.789,
+        0.492,
+        0.843
+      ],
+      "content": "Beta-blockers are a cornerstone of drug treatment of patients with VA in the context of SHD. In a large retrospective registry of VT/VF survivors, chronic BB use was associated with improved survival at 3 years compared with a propensity-matched group not taking BBs. \\( ^{261} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.842,
+        0.492,
+        0.922
+      ],
+      "content": "Amiodarone, preferably in combination with BB, can reduce VA recurrence and ICD shocks. Several studies and meta-analyses have demonstrated its superior anti-arrhythmic effect in reducing recurrent VTs or appropriate ICD therapies compared with other AADs. \\( ^{208-211} \\)  In a recent meta-analysis of 22 RCTs, including 3828 patients, amiodarone use was associated with a 70% relative risk reduction for VT",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.073,
+        0.94,
+        0.312
+      ],
+      "content": "recurrence [hazard ratio (HR) = 0.34; 95% confidence interval (CI) = 0.15–0.74] and appropriate ICD therapies (HR = 0.33; 95% CI = 0.15–0.76), compared with standard optimal medical therapy, including BBs, in patients with ICD and a history of VA. \\( ^{262} \\)  In the Optic study, the combination of BB and amiodarone was superior to sotalol or BB monotherapy in reducing the risk of appropriate ICD shocks during 1 year observation in ICD patients implanted for secondary prevention. \\( ^{263} \\)  However, treatment-attributed adverse events need to be considered, including hypothyroidism and hyperthyroidism, pulmonary and liver toxicity, and drug-related mortality. \\( ^{264} \\)  In a recent RCT meta-analysis, amiodarone use was associated with an increased risk of death (odds ratio 3.36, 95% CI 1.36–8.30, P = 0.009). \\( ^{265} \\)  Similarly, in a large observational study of 281 patients with DCM undergoing RFCA for drug-refractory VT (ES 35%, incessant VT 20%), amiodarone at discharge was independently associated with mortality or heart transplantation (HR 3.23, 95% CI 1.43–7.33, P < 0.01). \\( ^{266} \\)  Whether this is directly amiodarone related or whether amiodarone is just a marker for sicker patients is not clear yet.",
+      "merge_prev": true,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.312,
+        0.94,
+        0.537
+      ],
+      "content": "Sotalol is a racemic mixture of two isomers, of which the d-isomer blocks potassium channels and the l-isomer acts as a non-selective BB together with Class 3 properties. Lower doses exert mainly a beta-blocking effect, whereas higher doses are needed for the Class III effect; however, significant QT prolongation has been observed after a single low dose. \\( ^{267,268} \\)  In the Optic trial, sotalol was superior to BBs alone in reducing the risk of ICD shocks. \\( ^{263} \\)  Of note, the number of all episodes terminated by ATP or ICD shock was not significantly different between patients on sotalol or BBs. \\( ^{262} \\)  In the d,l-Sotalol Implantable Cardioverter-Defibrillator randomized trial, sotalol reduced the mean number of ICD shocks compared with placebo (1.43 vs. 3.89 per year, P=0.008), irrespectively from the LVEF. \\( ^{269} \\)  However, pro-arrhythmic side effects, including TdP, are of concern, and careful monitoring of the QTc interval, in particular in patients with impaired renal function, is mandatory. Sotalol should be used with caution in patients with HF and poor LVEF due to its negative inotropic effect. However, it may be useful in patients with ARVC.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.537,
+        0.94,
+        0.643
+      ],
+      "content": "Mexiletine is a Class IB AAD with high bioavailability (80%) that allows for its oral administration. It acts by blocking rapid sodium channels and was used as adjunctive therapy to amiodarone to prevent VA in case of amiodarone inefficacy or intolerable side effects. \\( ^{270-272} \\)  There are little data on the long-term safety of its use in patients with advanced SHD. Rapid loading (1 × 400 mg per os) was associated with HF decompensation in patients with severe LV dysfunction. \\( ^{273} \\)  It has also been shown to increase DF thresholds. \\( ^{274} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.643,
+        0.94,
+        0.775
+      ],
+      "content": "Procainamide is a Class IA AAD, prolonging APD at faster rates (through the blockade of the rapid inward Na depolarization current in a use-dependent fashion) and prolonging repolarization via the blockade of the delayed rectifier K channel. It reduced spontaneous VA and suppressed VT inducibility in the ESVEM Trial and small, single-centre studies. \\( ^{275,276} \\)  In a recent small single-centre observational study, oral procainamide reduced ICD therapies in patients with VT refractory to other AADs, including amiodarone. \\( ^{277} \\)  However, severe side effects, including a drug-induced lupus erythematosus-like syndrome, are of concern. Of note, procainamide is not available in many countries.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.775,
+        0.94,
+        0.868
+      ],
+      "content": "Quinidine is a Class IA AAD, available in oral formulations, which has been shown to have only a modest negative inotropic effect. \\( ^{278} \\)  Quinidine plays a role in suppressing PVC-induced PVTs and VF in the subacute phase of MI (but also after revascularization: CABG and PCI) and in patients without SHD. \\( ^{150,197} \\)  However, quinidine showed limited tolerability and long-term efficacy when used in the management of amiodarone-refractory scar-related MSVT. \\( ^{279,280} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.868,
+        0.942,
+        0.922
+      ],
+      "content": "While flecainide should be avoided in patients with cCAD or HFrEF, \\( ^{281,282} \\) it can be effective, in combination with BBs or sotalol, in preventing recurrent VT in patients with ARVC refractory to single AAD or ablation. \\( ^{283,284} \\) However, there is also the potential risk of",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

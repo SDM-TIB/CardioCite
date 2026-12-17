@@ -1,0 +1,38 @@
+{
+  "base": "M",
+  "blank": false,
+  "changes": [
+    {
+      "id": "M8",
+      "text": "335. Kohn CS, Petrucci RJ, Baessler C, Soto DM, Movsowitz C. The effect of psychological intervention on patients’ long-term adjustment to the ICD: a prospective study. Pacing Clin Electrophysiol 2000;23:450–6."
+    },
+    {
+      "id": "M14",
+      "text": "340. Galand V, Flecher E, Auffret V, Pichard C, Boule S, Vincentelli A et al. Early ventricular arrhythmias after LVAD implantation is the strongest predictor of 30-day post-operative mortality. JACC Clin Electrophysiol 2019;5:944–54."
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "M2",
+    "M4",
+    "M5",
+    "M6",
+    "M7",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "M13",
+    "M14",
+    "M15",
+    "M16",
+    "M17",
+    "M18",
+    "M19",
+    "M20"
+  ],
+  "printed_page": "36",
+  "section_path": [],
+  "uncertainties": []
+}

@@ -1,0 +1,73 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0016",
+  "image_sha256": "37b2bc655288298fe7eb2f844f65709a4e1756b080e90bddbdbd6cdfc1fa320f",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        66,
+        44,
+        92,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.73366,
+      "text": "16",
+      "type": "number"
+    },
+    {
+      "box": [
+        906,
+        45,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.82693,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        83,
+        900,
+        105,
+        1357
+      ],
+      "finish": "stop",
+      "score": 0.62531,
+      "text": "Table 8 Pharmacotherapy for acute treatment of patients with ES",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        158,
+        121,
+        998,
+        1355
+      ],
+      "finish": "stop",
+      "score": 0.93848,
+      "text": "<fcel>Vaughan Williams Class<fcel>Drug<fcel>Channels affected<fcel>Dose (i.v.)<fcel>Pharmacokinetics<lcel><lcel><fcel>Specific use<fcel>Caution<fcel>Monitoring<fcel>Adverse effects<nl><ucel><ucel><ucel><ucel><fcel>Half-life\\nConcentration<fcel>Desired plasma\\n1.5–3.5 \\(\\mu g/mL\\)<fcel>Metabolism\\nHepatic<fcel>V/T, VF, ES after MI,\\nPCI, CABG, BrS,\\nSQT syndrome\\nIVF<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker,\\nmyasthenia gravis,\\ndecompensated heart failure\\nSevere sinus node disease, severe AV conduction disturbance, previous myocardial infarction,\\nreduced LVEF,\\nhypotension, BrS,\\nmyasthenia gravis<fcel>ECG (QRS duration and QT interval),\\nheart rate, platelet count<fcel>QTc prolongation, TdP QRS prolongation, increase in defibrillation threshold,\\nhypotension, bradycardia, heart failure exacerbation,\\ndarrhoea, immune thrombocytopenia\\nRash, myalgia, vasculitis, agranulocytosis,\\nhypotension, bradycardia, QT prolongation<nl><fcel>Class I<fcel>Quinidine<fcel>\\(I_{{Nha}}\\), \\(I_{{Kc}}, I_{{Tbp}}\\), M, \\(\\alpha\\)<fcel>Loading dose: 800 mg/50 mL\\nMaintenance intravenous: 50 \\(\\mu g/min\\)<fcel>6–8 h<fcel>4–12 \\(\\mu g/mL\\)<fcel>Hepatic<fcel>VT, VF, ES after MI,\\nPCI, CABG, BrS,\\nSQT syndrome<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker,\\nmyasthenia gravis,\\ndecompensated heart failure<fcel>ECG (PR interval and QRS duration), temperature<fcel>Hypotension, confusion, tremors,\\nmethemoglobinemia, malignant hyperthermia, anaphylactoid reactions<nl><ucel><fcel>Procainamide block<fcel>\\(I_{{Nha}}, I_{{Kc}}\\), ganglionic block<fcel>100 mg bolus, can be repeated after 5 min if no effect,\\nalternatively 10–17 mg/kg administered at a rate of 20–50 mg/min, max 500–750 mg (max 50 mg/min) and then 2–6 mg/min<fcel>3–4 h<fcel>2–6 \\(\\mu g/mL\\)<fcel>Hepatic and renal<fcel>VT, pre-excited AF<fcel>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF,\\nhypotension, BrS,\\nmyasthenia gravis<fcel>ECG (PR interval and QT interval),\\nblood pressure<fcel>Hypotension, confusion, tremors,\\nmethemoglobinemia, malignant hyperthermia, anaphylactoid reactions<nl><ucel><fcel>Lidocaine<fcel>\\(I_{{Na}}\\)<fcel>50–200 mg bolus and then 2–4 mg/min (25–50 \\(\\mu g/kg/min\\))<fcel>7–30 min<fcel>2–6 \\(\\mu g/mL\\)<fcel>Hepatic<fcel>Ischaemic VT/VF<fcel>Severe sinus node/AV heart block in the absence of pacemaker,\\ncardiogenic shock,\\nhypersensitivity to lidocaine or amide-type local anaesthetist<fcel>ECG (PR interval and QT interval),\\nhepatic function<fcel>Ataxia, tremors, hypotension, angina<nl><ucel><fcel>Mexiletine<fcel>\\(I_{{Na}}\\)<fcel>Intravenous: not recommended Loading dose: 400 mg initially followed by 600 mg in the first 24 h<fcel>10–14 h<fcel>0.6–1.7 mg/mL<fcel>Hepatic<fcel>VT/VF, LQT3 LQT2<fcel>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker,\\nhypotension, history of seizures<fcel>ECG (QT interval),\\nhepatic function<fcel>Ataxia, tremors, hypotension, angina<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        1053,
+        328,
+        1073,
+        1135
+      ],
+      "finish": "stop",
+      "score": 0.47103,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

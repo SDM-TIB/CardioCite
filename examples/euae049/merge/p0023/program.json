@@ -1,0 +1,52 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "id": "C2",
+      "text": "23",
+      "type": "header"
+    },
+    {
+      "id": "C5",
+      "text": "<p>The inability to create transmural or deep intramural lesions in the ventricular myocardium is one of the reasons for VT CA failure. One solution is sequential radiofrequency applications from adjacent opposite sites, including epicardial access. However, this might not be sufficient, and several bailout strategies have been proposed and described in the literature.<sup>240–248</sup> These optional strategies include prolonged or high-power applications, bipolar ablation, simultaneous unipolar ablation, use of low-ionic solution (half normal saline), retractable needle ablation, septal coronary venous mapping, intracoronary artery wire mapping/ablation, ethanol ablation, coil embolization, or stereotactic radiotherapy. All these techniques have not been utilized in large or randomized series and have been described/adopted by highly skilled operators working in high-volume centres.</p>"
+    },
+    {
+      "id": "C8",
+      "text": "<p>Without specific anti-arrhythmic interventions, ES recurs in >50% of patients with SHD. The risk of ES recurrence is highest within the first year after the event. Independent predictors of ES recurrence were LVEF ≤30%, age >65 years, and lack of optimal HF treatment in one observational study.<sup>249</sup>.</p>"
+    },
+    {
+      "id": "C9",
+      "text": "<p>Beta-blockers,<sup>120</sup> angiotensin-converting enzyme (ACE) inhibitors or angiotensin receptor blockers (ARBs),<sup>250</sup> spironolactone,<sup>251</sup> and angiotensin receptor-neprilysin inhibitor (ARNI; valsartan–sacubitril)<sup>252</sup> have been associated with a reduced risk of arrhythmia and SCD in patients with HF with reduced LVEF (HFrEF). There is limited evidence that statins<sup>253</sup> may reduce the occurrence of VA. Preliminary data suggest a beneficial effect of sodium-glucose co-transporter-2 (SGLT-2) inhibitors.<sup>254</sup> Although there are no data evaluating the effect on ES recurrence specifically, optimization of HF treatment is important and should follow current guidelines.<sup>255</sup> In patients with cCAD, complete revascularization may be beneficial.<sup>256</sup></p>"
+    },
+    {
+      "id": "C13",
+      "text": "<p>Randomized controlled trials or large observational studies evaluating the efficacy of AAD to prevent specifically ES recurrence are scarce. However, the potential efficacy may be extrapolated from studies that addressed the efficacy of AAD in preventing VT recurrence in general. Anti-arrhythmic drugs used to prevent ES recurrence are listed in <i>Table 11</i>.</p>"
+    },
+    {
+      "id": "C19",
+      "text": "<p>Procainamide is a Class IA AAD, prolonging APD at faster rates (through the blockade of the rapid inward Na depolarization current in a use-dependent fashion) and prolonging repolarization via the blockade of the delayed rectifier K channel. It reduced spontaneous VA and suppressed VT inducibility in the ESVEM Trial and small, single-centre studies.<sup>275,276</sup> In a recent small single-centre observational study, oral procainamide reduced ICD therapies in patients with VT refractory to other AADs, including amiodarone.<sup>277</sup> However, severe side effects, including a drug-induced lupus erythematosus-like syndrome, are of concern. Of note, procainamide is not available in many countries.</p>"
+    },
+    {
+      "id": "C22",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [],
+  "printed_page": "23",
+  "section_path": [
+    "8.2.10. Bailout strategies",
+    "9. Stabilized patient",
+    "9.1. Long-term treatment",
+    "9.2. Anti-arrhythmic drugs to prevent electrical storm recurrence",
+    "9.2.1. Chronic anti-arrhythmic drug therapy in patients with structural heart disease"
+  ],
+  "uncertainties": []
+}

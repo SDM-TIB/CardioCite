@@ -1,0 +1,225 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0001",
+  "image_sha256": "cfe57c96824daba14816189e4b56e3ed6be953d8f48d3275a89b16ba0311fbe2",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.039,
+        0.111,
+        0.07
+      ],
+      "content": "",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.115,
+        0.045,
+        0.177,
+        0.067
+      ],
+      "content": "ESC",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.114,
+        0.069,
+        0.226,
+        0.093
+      ],
+      "content": "European Society of Cardiology",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.23,
+        0.056,
+        0.384,
+        0.069
+      ],
+      "content": "Europace (2024) 26, 1–36",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.23,
+        0.07,
+        0.471,
+        0.083
+      ],
+      "content": "https://doi.org/10.1093/europace/euae049",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.485,
+        0.05,
+        0.694,
+        0.066
+      ],
+      "content": "EHRA DOCUMENT",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.71,
+        0.041,
+        0.779,
+        0.082
+      ],
+      "content": "",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.79,
+        0.042,
+        0.859,
+        0.058
+      ],
+      "content": "EHRA",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.79,
+        0.059,
+        0.911,
+        0.073
+      ],
+      "content": "European Heart",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.79,
+        0.073,
+        0.94,
+        0.087
+      ],
+      "content": "Rhythm Association",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.133,
+        0.92,
+        0.379
+      ],
+      "content": "Management of patients with an electrical storm or clustered ventricular arrhythmias: a clinical consensus statement of the European Heart Rhythm Association of the ESC—endorsed by the Asia-Pacific Heart Rhythm Society, Heart Rhythm Society, and Latin-American Heart Rhythm Society",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.065,
+        0.39,
+        0.89,
+        0.573
+      ],
+      "content": "Radosław Lenarczyk \\( ^{1*} \\) (Chair), Katja Zeppenfeld \\( ^{2} \\) (Co-Chair), Jacob Tfelt-Hansen \\( ^{3,4\\dagger} \\), Frank R. Heinzel \\( ^{5} \\), Thomas Deneke \\( ^{6,7} \\), Elena Ene \\( ^{6} \\), Christian Meyer \\( ^{8} \\), Arthur Wilde \\( ^{9,10\\dagger} \\), Elena Arbelo \\( ^{11\\dagger} \\), Ewa Jędrzejczyk-Patej \\( ^{12} \\), Avi Sabbag \\( ^{13,14} \\), Markus Stühlinger \\( ^{15} \\), Luigi di Biase \\( ^{16} \\), Marmar Vaseghi \\( ^{17} \\) (HRS Representative), Ohad Ziv \\( ^{18,19} \\) (HRS Representative), William-Fernando Bautista-Vargas \\( ^{20} \\) (LAHRS Representative), Saurabh Kumar \\( ^{21} \\) (APHRS Representative), Narayanan Namboodiri \\( ^{22} \\) (APHRS Representative), Benhur Davi Henz \\( ^{23} \\) (LAHRS Representative), Jose Montero-Cabezas \\( ^{2} \\), and Nikolaos Dagres \\( ^{24} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.065,
+        0.589,
+        0.92,
+        0.636
+      ],
+      "content": "Reviewers: Petr Peich \\( ^{25} \\) (EHRA Review Coordinator), Antonio Frontera \\( ^{26} \\), Stylianos Tzeis \\( ^{27} \\), Jose Luis Merino \\( ^{28} \\), Kyoko Soejima \\( ^{29} \\) (APHRS), Christian de Chillou \\( ^{30} \\), Roderick Tung \\( ^{31} \\) (HRS), Lars Eckardt \\( ^{32} \\), Philippe Maury \\( ^{33} \\), Peter Hlivak \\( ^{34} \\), Larisa G. Tereshchenko \\( ^{35} \\) (USA), Pipin Kojodjojo \\( ^{36} \\) (APHRS), and Jacob Atié \\( ^{37} \\) (LAHRS)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.065,
+        0.641,
+        0.932,
+        0.848
+      ],
+      "content": "\\( ^{1} \\) Medical University of Silesia, Division of Medical Sciences, Department of Cardiology and Electrotherapy, Silesian Center for Heart Diseases, Skłodowskiej-Curie 9, 41-800 Zabrze, Poland;  \\( ^{2} \\) Department of Cardiology, Leiden University Medical Center, Leiden, The Netherlands;  \\( ^{3} \\) The Department of Cardiology, The Heart Centre, Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark;  \\( ^{4} \\) The Department of Forensic Medicine, Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark;  \\( ^{5} \\) Cardiology, Angiology, Intensive Care, Städtisches Klinikum Dresden Campus Friedrichstadt, Dresden, Germany;  \\( ^{6} \\) Clinic for Interventional Electrophysiology, Heart Center RHON-KLINIKUM Campus Bad Neustadt, Bad Neustadt an der Saale, Germany;  \\( ^{7} \\) Clinic for Electrophysiology, Klinikum Nuernberg, University Hospital of the Paracelsus Medical University, Nuernberg, Germany;  \\( ^{8} \\) Division of Cardiology/Angiology/Intensive Care, EVK Düsseldorf, Teaching Hospital University of Düsseldorf, Düsseldorf, Germany;  \\( ^{9} \\) Department of Cardiology, Amsterdam UMC University of Amsterdam, Amsterdam, the Netherlands;  \\( ^{10} \\) Amsterdam Cardiovascular Sciences, Heart Failure and arrhythmias, Amsterdam, the Netherlands;  \\( ^{11} \\) Arrhythmia Section, Cardiology Department, Hospital Clínic, Universitat de Barcelona, Barcelona, Spain; IDIBAPS, Institut d'Investigació August Pi i Sunyer (IDIBAPS), Barcelona, Spain; Centro de Investigación Biomédica en Red de Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain;  \\( ^{12} \\) Department of Cardiology, Congenital Heart Diseases and Electrotherapy, Silesian Centre for Heart Diseases, Zabrze, Poland;  \\( ^{13} \\) The Davidai Center for Rhythm Disturbances and Pacing, Chaim Sheba Medical Center, Tel Hashomer, Israel;  \\( ^{14} \\) School of Medicine, Faculty of Medical and Health Sciences, Tel Aviv University, Tel Aviv, Israel;  \\( ^{15} \\) Department of Internal Medicine III, Cardiology and Angiology, Medical University of Innsbruck, Innsbruck, Austria;  \\( ^{16} \\) Albert Einstein College of Medicine at Montefiore Hospital, New York, NY, USA;  \\( ^{17} \\) UCLA Cardiac Arrythmia Center, Division of Cardiology, Department of Medicine, University of California, Los Angeles, CA, USA;  \\( ^{18} \\) Case Western Reserve University, Cleveland, OH, USA;  \\( ^{19} \\) The MetroHealth System Campus, Cleveland, OH, USA;  \\( ^{20} \\) Cardiac Electrophysiology, Fundacion Cardiolnfantil La Cardio, Bogota, Colombia;  \\( ^{21} \\) Department of Cardiology, Westmead Hospital, Westmead Applied Research Centre, University of Sydney, Sydney, Australia;  \\( ^{22} \\) University of Science and Technology Kochi, Kerala, India;  \\( ^{23} \\) Instituto Brasilia de Arritmias-Hospital do Coração do Brasil-Rede Dor São Luiz, Brasília, Brazil;  \\( ^{24} \\) German Heart Center of the Charite, Berlin, Germany;  \\( ^{25} \\) Department of Cardiology, IKEM, Prague, Czech Republic;  \\( ^{26} \\) Department of Electrophysiology, Great Metropolitan Hospital Niguarda, Milan, Italy;  \\( ^{27} \\) Cardiology Department, Mitera General Hospital. Hygeia Group, Athens, Greece;  \\( ^{28} \\) Arrhythmia and Robotic EP Unit, Hospital Universitario La Paz, Madrid, Spain;  \\( ^{29} \\) Department of Cardiovascular Medicine, Kyorin University Hospital, Tokyo, Japan;  \\( ^{30} \\) Department of Cardiology, University Hospital Nancy, Vandoeuvre les Nanc France;  \\( ^{31} \\) Division of Cardiology, Cardiovascular Clinical Research, Banner Heart Institute, The University of",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.868,
+        0.472,
+        0.881
+      ],
+      "content": "* Corresponding author. Tel: +48 32 47 93 682, E-mail address: radle@poczta.onet.pl",
+      "type": "page_footnote"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.883,
+        0.684,
+        0.896
+      ],
+      "content": "\\( ^{\\dagger} \\)  Member of the European Reference Network for rare, low prevalence and complex diseases of the heart: ERN-GUARDHEART.",
+      "type": "page_footnote"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.899,
+        0.586,
+        0.912
+      ],
+      "content": "© The Author(s) 2024. Published by Oxford University Press on behalf of the European Society of Cardiology.",
+      "type": "page_footnote"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.912,
+        0.938,
+        0.935
+      ],
+      "content": "This is an Open Access article distributed under the terms of the Creative Commons Attribution License (https://creativecommons.org/licenses/by/4.0/), which permits unrestricted reuse, distribution, and reproduction in any medium, provided the original work is properly cited.",
+      "type": "page_footnote"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.224,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

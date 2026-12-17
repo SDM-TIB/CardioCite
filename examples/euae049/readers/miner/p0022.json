@@ -1,0 +1,161 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0022",
+  "image_sha256": "d87c633f0781c7518de863bf01638ac9f1d5f048fdef018be4b4029877ef6eb2",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.031,
+        0.081,
+        0.043
+      ],
+      "content": "22",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.824,
+        0.031,
+        0.929,
+        0.045
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.131,
+        0.095,
+        0.571,
+        0.377
+      ],
+      "content": "A\nTH\nTrachea\nSCM\nIJV\nCaA\nSG\nLCM",
+      "sub_type": "text_image",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.566,
+        0.095,
+        0.582,
+        0.108
+      ],
+      "content": "B",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.566,
+        0.15,
+        0.857,
+        0.376
+      ],
+      "content": "SCM\nCaA\nIJV\nSG\nLCM",
+      "sub_type": "text_image",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.071,
+        0.386,
+        0.916,
+        0.429
+      ],
+      "content": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.056,
+        0.476,
+        0.484,
+        0.61
+      ],
+      "content": "series of patients with cardiomyopathy, including DCM and Chagas cardiomyopathy, RDN with or without VT ablation was reported to reduce the burden of VT. \\( ^{230-232} \\)  In a meta-analysis of 121 pooled patients from multiple studies/case series (mean LVEF of  \\( 30.5 \\pm 10.3\\% \\) , 76% men, 99% on BB, and 79% on amiodarone therapy), RDN reduced ICD shocks and ATP episodes. \\( ^{229} \\)  Primary challenges with RDN include a lack of clear procedural endpoints and anatomic variability of structures surrounding the arteries that can affect ablation biophysics and efficacy. \\( ^{233} \\)  Prospective randomized data are lacking.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.057,
+        0.641,
+        0.228,
+        0.655
+      ],
+      "content": "8.2.9. Overdrive pacing",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.056,
+        0.656,
+        0.483,
+        0.789
+      ],
+      "content": "Overdrive pacing (ODP) may extinguish abnormal ventricular automaticity by overriding the ectopic pacemaker, which permits capturing and suppressing the ectopic pacemaker. Overdrive pacing may also cause an exit block from the ectopic focus. In re-entry VT, fast pacing may disrupt the re-entry circuit by altering the conduction rate, changing the excitation pathway, shortening, and decreasing dispersion of refractoriness of tissues in the re-entrant circuit and restitution of more uniform repolarization. \\( ^{234} \\)  By reducing ventricular refractory period, ODP may also reduce the susceptibility to the R on T phenomenon. These effects can be augmented by addition of AAD. \\( ^{235} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.056,
+        0.789,
+        0.483,
+        0.922
+      ],
+      "content": "Overdrive pacing can be carried out with an implanted pacemaker or ICD or through a temporary electrode inserted into the RV, by pacing at a rate of 10–20 b.p.m. greater than the native rate. Of note, decremental ODP (with progressively shorter inter-stimuli intervals) was superior to fixed overdrive burst pacing (with constant intervals) in interrupting VT and auto-decremental pacing (a 10 ms decrement) and was superior to scheme using a 5 ms coupling decrement. \\( ^{236,237} \\)  Temporary overdrive atrial or ventricular pacing in patients without ICD demonstrated its efficiency in preventing recurrence of drug-resistant VA in several case reports, mainly in the context of acute or",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.517,
+        0.485,
+        0.858,
+        0.5
+      ],
+      "content": "Advice Table 6 Sedation and autonomic modulation",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.517,
+        0.508,
+        0.924,
+        0.916
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Initiate sympathetic blockade (esmolol, propranolol) in preference to lidocaine i.v. in ES patients with recent (&lt;3 months) MI\\( ^{26} \\)</td><td>RCT</td><td>[H440]</td></tr><tr><td>The combination of i.v. amiodarone and oral propranolol is preferred to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients\\( ^{149} \\)</td><td>RCT</td><td>[4283]</td></tr><tr><td>Initiate mild-to-moderate sedation (benzodiazepine) in all patients with an ES and ongoing/recurrent arrhythmia\\( ^{140,141} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAqACUDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3K7vTbShBGGyM9cVB/asn/PEf99UzVP8Aj5X/AHf6mqWa1jFNXMpSaZof2rJ/zwX/AL6pU1KaRtqW4J9mrLmnit4mlnlSKNeruwUD8TV3SmSSbejBlZMhlOQeRTcElcSm9i4l7IWZWh2suMjmikb/AI/Zvov8qKjQq7K+qf8AHyv+5/U1RZlRC7MFUDJJOABVrXLiG0JnuJUihSPLO7YAHPU1wfxBvornwDcT2dwksMssSh42yGG7nmtaavZGVSVrlX4qyB/C1mY3DRyXa52nIbCsRXRfChmbwfY7uyyAewDnArymeRm+FVkrNwmrOqj+6NhOB+Zr1P4TH/ikrPntL/6HW1VWp2MaUuapc7J/+P6f6L/Kilf/AI/Z/ov8qK5LHact8SdLvNY8P3FnZJvnIjdUzjftbJGa4qHwjq//AArCXTDDi/a4+0LAzjIAI+XPTPU/jXtEsaMwLIpOOpFM8mLH+rT/AL5Fa06rjGxjUppu54hN4M1o/DqCxFuv21L03RgDrnaQVxnpnGDXoHgKxm0Dw9Z2d9hZlRi4HIUs2ccV1/kxf88k/wC+RS+RDn/VJ/3yKcqrkrMiFJRd0UhKJbmV0yVO3tRWgsUYJxGg+iiisbnRY//Z\"/></td></tr><tr><td colspan=\"3\">May be appropriate TO DO</td></tr><tr><td>Deep sedation/general anaesthesia and mechanical ventilation may be appropriate in case of drug-refractory ES\\( ^{140,141} \\)</td><td>OBS</td><td>[x8C7]</td></tr><tr><td>Stellate ganglion block or TEA may be appropriate in SHD in the setting of ES or incessant VT/VF to reduce burden of VAs and ICD shocks as a bridge to more definitive therapy\\( ^{26,205-207,213} \\)</td><td>OBS</td><td>[x9Wx]</td></tr><tr><td colspan=\"3\">Areas of uncertainty</td></tr><tr><td>The role of RDN as adjunct to ablation in patients with recurrent VAs and ES is uncertain</td><td>OBS</td><td>[wA27]</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.956,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

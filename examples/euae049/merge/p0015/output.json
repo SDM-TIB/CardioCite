@@ -1,0 +1,261 @@
+{
+  "base": "C",
+  "changes": 5,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n15\n\n<p>In a retrospective study of 46 subjects presenting with VT storm or incessant VT, 15 patients refractory to AAD underwent propofol-induced deep sedation. After propofol administration, a complete resolution of VT/VF within minutes to hours was achieved in 12 patients (80%), and partial resolution in 2 (13%), with no VA recurrence after 3 h.<sup>140</sup> Hypotension was the most common side effect managed primarily with norepinephrine infusion. One case of necrosis of the caecum was attributed to the complications of norepinephrine. Uncommon complications are hypertriglyceridaemia, pancreatitis, allergic reactions, and propofol-related infusion syndrome, which is an often lethal complication of high-dose propofol infusions, characterized by severe metabolic acidosis, bradyarrhythmias, acute renal failure, rhabdomyolysis, and hyperkalaemia.<sup>145</sup> Propofol may occasionally significantly prolong QT interval.<sup>146</sup></p>\n\nOpioids. Short-acting opioid agents are also considered first-line treatment because of their mild negative inotropic and potent analgesic effects.\\(^{74,147}\\) Fentanyl/remifentanil are used for the induction of general anaesthesia. The onset of action of fentanyl is <2 min, with a peak of 2–5 min after administration. The half-life is 90 min, and the duration of action is 30–60 min. Remifentanil has a distribution half-life of 2–4 min and elimination half-time of 10–20 min. Its offset of action (3–5 min) is not affected by the duration of drug infusion (no accumulation with repeated and prolonged administration), and its pharmacokinetics is not affected by renal nor hepatic impairment.\n\nDexmedetomidine. Dexmedetomidine is a highly selective \\(\\alpha2\\)-adrenoreceptor agonist with a short half-life (6 min) that reduces sympathetic activity by enhancing central vagal tone and inhibiting presynaptic catecholamine release. It provides both sedation and analgesia without respiratory depression and was shown to decrease the incidence of VT in critically ill patients.\\(^{148}\\) However, it should be used with caution as it may cause severe hypotension and bradycardia.\n\n## 8.2.5. Pharmacotherapy for the acute management of electrical storm\n\n### 8.2.5.1. Structural heart disease\n\nAnti-arrhythmic drugs are the cornerstone of therapy for the acute management of ES (Table 8). The specific AAD treatment depends on the type of VA, the (likely) underlying aetiology, patient’s\n\ncharacteristics, including comorbidities and patient-specific contraindications, and the availability of drugs. In patients with SHD, suppressing sympathetic tone with beta-blockers (BBs), preferably non-selective (e.g. propranolol), is the first-line treatment unless contraindicated. \\( ^{26} \\)  In a randomized controlled trial (RCT), the combination of i.v. amiodarone and oral propranolol was safe, effective, and superior to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients. \\( ^{149} \\)  In patients with an ES due to VT/VF after a recent (<3 months) MI, sympathetic blockade with i.v. esmolol or i.v. propranolol (160–320 mg/24 h) or left stellate ganglion blockade was superior to lidocaine i.v (followed by procainamide i.v. or bretylium, if not effective) for VT/VF suppression and survival. \\( ^{26} \\)  In patients with recurrent PVT in the early post-MI phase [but also post-coronary artery bypass grafting (CABG) and percutaneous coronary intervention (PCI)], quinidine has been reported to be effective after BB and amiodarone treatment failure. \\( ^{150,151} \\)  In patients with recurrent, haemodynamically unstable VT despite amiodarone, landiolol (ultra-short-acting β1-selective blocker) was effective for arrhythmia suppression in two smaller studies. \\( ^{152,153} \\)\n\n<p>Amiodarone i.v. (5 mg/kg/20 min) is frequently used in patients with SHD who present with an ES. It terminated haemodynamically tolerated VT in 38% of patients, the majority (80%) with SHD.<sup>154</sup> Effects of oral vs. intravenous loading with amiodarone may differ; combined i.v. and oral loading may shorten the time to VA control compared with oral loading alone and may lower the cumulative dose required.<sup>155</sup> Patients already on amiodarone therapy may benefit from acute reloading with this AAD.<sup>142</sup></p>\n\nIn patients with SHD and haemodynamically tolerated VT without acute ischaemia, procainamide can also be used. In the PROCAMIO trial, procainamide was superior to amiodarone in terminating haemodynamically tolerated VT of unknown aetiology, with fewer major adverse events.\\(^{154}\\) Lidocaine is only moderately effective (and worse than procainamide i.v.\\(^{156}\\) and sotalol i.v.\\(^{157}\\)) in stable MSVT but has been considered potentially useful in the context of acute ischaemia (bolus 1–1.5 mg/kg followed by infusion rate of 0.02 mg/kg/min).\\(^{158}\\) Its prophylactic use had little or no effect on mortality or VF in AMI patients in a meta-analysis of controlled RCTs.\\(^{159}\\) As negative inotropic effects of lidocaine have been demonstrated in animal studies,\\(^{160}\\) the drug needs to be used with caution in patients with impaired ventricular function. Ranolazine, an antianginal and anti-ischaemic drug, also exerts anti-arrhythmic properties, presumably due to the inhibition of the late sodium and the delayed rectifier potassium current.\\(^{161}\\) In a double-blind RCT including 1012 ICD patients with SHD (54% with cCAD), ranolazine significantly reduced the risk of recurrent VT or VF requiring ICD therapy (pre-specified secondary endpoint) without an impact on mortality during a mean follow-up of 28 ± 16 months.\\(^{162}\\) The use of other AADs depends on the underlying aetiology and the type of VA.\\(^{163}\\)\n\n### 8.2.5.2. Primary electrical disease\n\nIn patients with PED, treatment of an ES is disease specific. In LQTS, it involves the immediate elimination of eventual triggers [acquired LQTS (aLQTS) and congenital LQTS (cLQTS)], BBs, ideally non-selective (nadolol or propranolol), intravenous extracellular magnesium and potassium supplementation (aLQTS and cLQTS),\\(^{134,135,137}\\) isoproterenol (aLQTS), mexiletine (cLQTS), and temporary pacemaker therapy with supra-normal rates (aLQTS and cLQTS Type 2).\\(^{3}\\) Class III AADs should be avoided.\n\n<p>In BrS and IVF, an ES is best treated with isoproterenol i.v.<sup>164–166</sup> Quinidine with or without isoproterenol has also been used successfully in individual cases.<sup>167–172</sup> Class Ic drugs should be avoided. Short QT syndrome is very rare, and data regarding the treatment of ES are very limited; isoproterenol may be efficient in such cases.<sup>173</sup></p>\n\nIn CPVT, ES is rare and almost exclusively triggered by adrenergic stressors (including erroneous administration of epinephrine during resuscitation efforts). Treatment should therefore be directed towards\n\n**Table 7** Medication for sedation in ES patients\n\n<table><thead><tr><th colspan=\"3\">Sedation<sup>90–92</sup></th></tr><tr><th>Agents</th><th>Initial dose</th><th>Infusion rate</th></tr></thead><tbody><tr><th colspan=\"3\">Benzodiazepines</th></tr><tr><td>Midazolam</td><td>0.01–0.05 mg/kg, repeat q5–15 min</td><td>0.02–0.1 mg/kg/h, titrate up/down by 25–50%</td></tr><tr><td>Lorazepam</td><td>0.02–0.04 mg/kg</td><td>0.01–0.1 mg/kg/h (not exceed 10 mg/h)</td></tr><tr><td>Propofol</td><td>0.8–1.2 mg/kg</td><td>5–50 μg/kg/min (0.3–3 mg/kg/h)<br/>Up-titrate every 5–10 min by 5–10 μg/kg/h</td></tr><tr><th colspan=\"3\">Opioids</th></tr><tr><td>Fentanyl</td><td>1–2 μg/kg</td><td>1–2 μg/kg/h</td></tr><tr><td>Remifentanyl</td><td>0.5–1.5 μg/kg</td><td>0.05–2 μg/kg/min</td></tr><tr><td>Dexmedetomidine</td><td>1 μg/kg over 10 min</td><td>0.2–0.7 μg/kg/h</td></tr></tbody></table>\n\nES, electrical storm.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "a0d9d7786058007c0f47b18cf12043bfe4d24628a7cfdbed1f4e3ffa57f014bd",
+  "inputs": {
+    "chandra": "7ff5b2d999aa3ac005c171a7558846ec70108ec076031111b537df2edc1f99c7",
+    "miner": "5901123ccd660d1044e76c381f1ab50a61c171c0cc744fd054b28f9025d2d6df",
+    "paddle": "6c42848218ffac34f1910f28c09dee2575bc0c2d4cf9b1400625d00fedadc03a"
+  },
+  "layout_json": [
+    {
+      "box": [
+        75,
+        45,
+        411,
+        66
+      ],
+      "edited": false,
+      "id": "M1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1009,
+        45,
+        1033,
+        63
+      ],
+      "edited": true,
+      "id": "M2",
+      "text": "15",
+      "type": "header"
+    },
+    {
+      "box": [
+        72,
+        103,
+        540,
+        378
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "<p>In a retrospective study of 46 subjects presenting with VT storm or incessant VT, 15 patients refractory to AAD underwent propofol-induced deep sedation. After propofol administration, a complete resolution of VT/VF within minutes to hours was achieved in 12 patients (80%), and partial resolution in 2 (13%), with no VA recurrence after 3 h.<sup>140</sup> Hypotension was the most common side effect managed primarily with norepinephrine infusion. One case of necrosis of the caecum was attributed to the complications of norepinephrine. Uncommon complications are hypertriglyceridaemia, pancreatitis, allergic reactions, and propofol-related infusion syndrome, which is an often lethal complication of high-dose propofol infusions, characterized by severe metabolic acidosis, bradyarrhythmias, acute renal failure, rhabdomyolysis, and hyperkalaemia.<sup>145</sup> Propofol may occasionally significantly prolong QT interval.<sup>146</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        383,
+        542,
+        575
+      ],
+      "edited": false,
+      "id": "P4",
+      "text": "Opioids. Short-acting opioid agents are also considered first-line treatment because of their mild negative inotropic and potent analgesic effects.\\(^{74,147}\\) Fentanyl/remifentanil are used for the induction of general anaesthesia. The onset of action of fentanyl is <2 min, with a peak of 2–5 min after administration. The half-life is 90 min, and the duration of action is 30–60 min. Remifentanil has a distribution half-life of 2–4 min and elimination half-time of 10–20 min. Its offset of action (3–5 min) is not affected by the duration of drug infusion (no accumulation with repeated and prolonged administration), and its pharmacokinetics is not affected by renal nor hepatic impairment.",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        575,
+        542,
+        712
+      ],
+      "edited": false,
+      "id": "P5",
+      "text": "Dexmedetomidine. Dexmedetomidine is a highly selective \\(\\alpha2\\)-adrenoreceptor agonist with a short half-life (6 min) that reduces sympathetic activity by enhancing central vagal tone and inhibiting presynaptic catecholamine release. It provides both sedation and analgesia without respiratory depression and was shown to decrease the incidence of VT in critically ill patients.\\(^{148}\\) However, it should be used with caution as it may cause severe hypotension and bradycardia.",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        733,
+        503,
+        774
+      ],
+      "edited": false,
+      "id": "C6",
+      "text": "## 8.2.5. Pharmacotherapy for the acute management of electrical storm",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        776,
+        278,
+        798
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "### 8.2.5.1. Structural heart disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        799,
+        540,
+        859
+      ],
+      "edited": true,
+      "id": "C8",
+      "text": "Anti-arrhythmic drugs are the cornerstone of therapy for the acute management of ES (Table 8). The specific AAD treatment depends on the type of VA, the (likely) underlying aetiology, patient’s",
+      "type": "text"
+    },
+    {
+      "box": [
+        564,
+        108,
+        1034,
+        476
+      ],
+      "edited": false,
+      "id": "M12",
+      "text": "characteristics, including comorbidities and patient-specific contraindications, and the availability of drugs. In patients with SHD, suppressing sympathetic tone with beta-blockers (BBs), preferably non-selective (e.g. propranolol), is the first-line treatment unless contraindicated. \\( ^{26} \\)  In a randomized controlled trial (RCT), the combination of i.v. amiodarone and oral propranolol was safe, effective, and superior to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients. \\( ^{149} \\)  In patients with an ES due to VT/VF after a recent (<3 months) MI, sympathetic blockade with i.v. esmolol or i.v. propranolol (160–320 mg/24 h) or left stellate ganglion blockade was superior to lidocaine i.v (followed by procainamide i.v. or bretylium, if not effective) for VT/VF suppression and survival. \\( ^{26} \\)  In patients with recurrent PVT in the early post-MI phase [but also post-coronary artery bypass grafting (CABG) and percutaneous coronary intervention (PCI)], quinidine has been reported to be effective after BB and amiodarone treatment failure. \\( ^{150,151} \\)  In patients with recurrent, haemodynamically unstable VT despite amiodarone, landiolol (ultra-short-acting β1-selective blocker) was effective for arrhythmia suppression in two smaller studies. \\( ^{152,153} \\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        469,
+        1034,
+        629
+      ],
+      "edited": false,
+      "id": "C10",
+      "text": "<p>Amiodarone i.v. (5 mg/kg/20 min) is frequently used in patients with SHD who present with an ES. It terminated haemodynamically tolerated VT in 38% of patients, the majority (80%) with SHD.<sup>154</sup> Effects of oral vs. intravenous loading with amiodarone may differ; combined i.v. and oral loading may shorten the time to VA control compared with oral loading alone and may lower the cumulative dose required.<sup>155</sup> Patients already on amiodarone therapy may benefit from acute reloading with this AAD.<sup>142</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        564,
+        632,
+        1034,
+        1023
+      ],
+      "edited": false,
+      "id": "M14",
+      "text": "In patients with SHD and haemodynamically tolerated VT without acute ischaemia, procainamide can also be used. In the PROCAMIO trial, procainamide was superior to amiodarone in terminating haemodynamically tolerated VT of unknown aetiology, with fewer major adverse events.\\(^{154}\\) Lidocaine is only moderately effective (and worse than procainamide i.v.\\(^{156}\\) and sotalol i.v.\\(^{157}\\)) in stable MSVT but has been considered potentially useful in the context of acute ischaemia (bolus 1–1.5 mg/kg followed by infusion rate of 0.02 mg/kg/min).\\(^{158}\\) Its prophylactic use had little or no effect on mortality or VF in AMI patients in a meta-analysis of controlled RCTs.\\(^{159}\\) As negative inotropic effects of lidocaine have been demonstrated in animal studies,\\(^{160}\\) the drug needs to be used with caution in patients with impaired ventricular function. Ranolazine, an antianginal and anti-ischaemic drug, also exerts anti-arrhythmic properties, presumably due to the inhibition of the late sodium and the delayed rectifier potassium current.\\(^{161}\\) In a double-blind RCT including 1012 ICD patients with SHD (54% with cCAD), ranolazine significantly reduced the risk of recurrent VT or VF requiring ICD therapy (pre-specified secondary endpoint) without an impact on mortality during a mean follow-up of 28 ± 16 months.\\(^{162}\\) The use of other AADs depends on the underlying aetiology and the type of VA.\\(^{163}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        1051,
+        780,
+        1073
+      ],
+      "edited": false,
+      "id": "C12",
+      "text": "### 8.2.5.2. Primary electrical disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        566,
+        1078,
+        1035,
+        1215
+      ],
+      "edited": false,
+      "id": "P16",
+      "text": "In patients with PED, treatment of an ES is disease specific. In LQTS, it involves the immediate elimination of eventual triggers [acquired LQTS (aLQTS) and congenital LQTS (cLQTS)], BBs, ideally non-selective (nadolol or propranolol), intravenous extracellular magnesium and potassium supplementation (aLQTS and cLQTS),\\(^{134,135,137}\\) isoproterenol (aLQTS), mexiletine (cLQTS), and temporary pacemaker therapy with supra-normal rates (aLQTS and cLQTS Type 2).\\(^{3}\\) Class III AADs should be avoided.",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        1208,
+        1033,
+        1308
+      ],
+      "edited": false,
+      "id": "C14",
+      "text": "<p>In BrS and IVF, an ES is best treated with isoproterenol i.v.<sup>164–166</sup> Quinidine with or without isoproterenol has also been used successfully in individual cases.<sup>167–172</sup> Class Ic drugs should be avoided. Short QT syndrome is very rare, and data regarding the treatment of ES are very limited; isoproterenol may be efficient in such cases.<sup>173</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        1306,
+        1034,
+        1368
+      ],
+      "edited": false,
+      "id": "C15",
+      "text": "In CPVT, ES is rare and almost exclusively triggered by adrenergic stressors (including erroneous administration of epinephrine during resuscitation efforts). Treatment should therefore be directed towards",
+      "type": "text"
+    },
+    {
+      "box": [
+        84,
+        891,
+        410,
+        916
+      ],
+      "edited": false,
+      "id": "C16",
+      "text": "**Table 7** Medication for sedation in ES patients",
+      "type": "caption"
+    },
+    {
+      "box": [
+        84,
+        922,
+        526,
+        1312
+      ],
+      "edited": true,
+      "id": "C17",
+      "text": "<table><thead><tr><th colspan=\"3\">Sedation<sup>90–92</sup></th></tr><tr><th>Agents</th><th>Initial dose</th><th>Infusion rate</th></tr></thead><tbody><tr><th colspan=\"3\">Benzodiazepines</th></tr><tr><td>Midazolam</td><td>0.01–0.05 mg/kg, repeat q5–15 min</td><td>0.02–0.1 mg/kg/h, titrate up/down by 25–50%</td></tr><tr><td>Lorazepam</td><td>0.02–0.04 mg/kg</td><td>0.01–0.1 mg/kg/h (not exceed 10 mg/h)</td></tr><tr><td>Propofol</td><td>0.8–1.2 mg/kg</td><td>5–50 μg/kg/min (0.3–3 mg/kg/h)<br/>Up-titrate every 5–10 min by 5–10 μg/kg/h</td></tr><tr><th colspan=\"3\">Opioids</th></tr><tr><td>Fentanyl</td><td>1–2 μg/kg</td><td>1–2 μg/kg/h</td></tr><tr><td>Remifentanyl</td><td>0.5–1.5 μg/kg</td><td>0.05–2 μg/kg/min</td></tr><tr><td>Dexmedetomidine</td><td>1 μg/kg over 10 min</td><td>0.2–0.7 μg/kg/h</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        84,
+        1325,
+        190,
+        1346
+      ],
+      "edited": true,
+      "id": "C18",
+      "text": "ES, electrical storm.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        1050,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M19",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "9516b086508a529a22d8dd7118ec65fa4fdba85a60142dd9d5a74dcf20e38c84",
+  "printed_page": "15",
+  "raw_sha256": "3da87d235e2dacb62d37a462a79732e1c58fe114844ed7b3c78bb6eaddab6efc",
+  "repaired": false,
+  "section_path": [
+    "8.2.5. Pharmacotherapy for the acute management of electrical storm",
+    "8.2.5.1. Structural heart disease",
+    "8.2.5.2. Primary electrical disease"
+  ],
+  "source_ocr_sha256": "06fd95f8ce7779770d3ec44a3f9e17dc4dbe4f330a81599be183e2332cc60d47",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:35:37+00:00",
+  "word_count": 1061,
+  "words_sha256": "59f7eb94e2b2cfa9f2e456044dd121a654f0c770f3bba73595e276844a224e1b",
+  "zoom": null
+}

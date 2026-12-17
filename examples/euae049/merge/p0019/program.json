@@ -1,0 +1,38 @@
+{
+  "base": "M",
+  "blank": false,
+  "changes": [
+    {
+      "id": "M2",
+      "text": "19",
+      "type": "header"
+    },
+    {
+      "id": "M4",
+      "text": "<table>\n<thead>\n<tr><th colspan=\"3\"></th><th>Pros</th><th>Cons</th><th>Contraindications</th></tr>\n</thead>\n<tbody>\n<tr><td>IABP</td><td>Indirect LV support by aortic counterpulsation, with afterload reduction and diastolic aortic pressure augmentation</td><td>Percutaneous arterial access (7–8 Fr)<br/>Modest cardiac output increase (0.5–1.0 L/min)</td><td>Simple set-up<br/>Indirectly unloads LV<br/>Availability<br/>Affordable<br/>Low complication rate</td><td>Very limited LV support<br/>Requires stable rhythm</td><td>Moderate-severe aortic regurgitation<br/>Severe peripheral artery disease<br/>Aortic dissection</td></tr>\n<tr><td>Impella CP</td><td>Microaxial continuous anterograde flow pump LV aorta</td><td>Maximum average flow 3.7 L/min<br/>Percutaneous arterial access (femoral/axillary)<br/>Introducer diameter 14 Fr<br/>Pump motor 14 Fr</td><td>Relatively simple set-up and implantation<br/>Unloads LV<br/>Availability<br/>Percutaneous removal</td><td>Partial LV support<br/>Electromagnetic interference in mapping system.<br/>Difficult catheter manipulation during ablation<br/>May require transeptal access for CA<br/>High costs</td><td>Moderate-severe aortic regurgitation<br/>Mechanic aortic prosthesis<br/>LV thrombus<br/>Severe peripheral artery disease<br/>Severe RV failure</td></tr>\n<tr><td>Impella 5.5</td><td>Microaxial continuous anterograde flow pump LV aorta</td><td>Maximum average flow 5.5 L/min<br/>Surgical axillary cut-down<br/>Introducer diameter 23 Fr<br/>Pump motor 19 Fr</td><td>Full LV support<br/>Unloads LV<br/>Prolonged support duration<br/>Allows early mobilization</td><td>Requires surgical team/complex logistics<br/>Surgical insertion and removal<br/>High costs</td><td>Moderate-severe aortic regurgitation<br/>Mechanic aortic prosthesis<br/>LV thrombus<br/>Severe peripheral artery disease<br/>Severe RV failure</td></tr>\n<tr><td>Impella RP</td><td>Type of MCS</td><td>Main characteristics</td><td>Technical details</td><td>Anecdotical experience in ES or VT ablation<br/>Only available in selected sites<br/>High costs</td><td>Mechanical valves, severe valvular stenosis/regurgitation of the tricuspid or pulmonary valve<br/>Right atrium or vena cava thrombus<br/>Presence of a vena cava filter or caval interruption device</td></tr>\n<tr><td>TandemHeart</td><td>Left atrial-to-femoral artery bypass using external centrifugal pump</td><td>Percutaneous or surgical access<br/>Transseptal puncture required<br/>Generated output up to 5 L/min<br/>Inflow cannula 21 Fr<br/>Outflow cannula 15 Fr</td><td>LV support<br/>Indirectly unloads LV<br/>Prolonged support duration</td><td>Complex logistics.<br/>Multi-disciplinary team<br/>May impede transeptal approach for CA<br/>Large bore cannulas</td><td>Moderate-severe aortic regurgitation<br/>RV failure<br/>Ventricular septal defect<br/>Severe peripheral artery disease</td></tr>\n<tr><td>VA-ECMO</td><td>Cardiopulmonary support system integrated by a centrifugal pump and an oxygenation membrane</td><td>Percutaneous/surgical vascular access<br/>17–21 Fr outflow cannula<br/>19–25 Fr inflow cannula<br/>Maximum output up to 8 L/min</td><td>Full biventricular support<br/>Prolonged support duration<br/>Default choice in isolated RV failure<br/>May be percutaneously removed</td><td>Complex logistics.<br/>Multi-disciplinary team<br/>Requires often arterial distal perfusion cannula to prevent leg ischaemia<br/>High complication rates</td><td>Severe aortic regurgitation<br/>Aortic dissection<br/>Severe peripheral artery disease (in peripheral cannulation)<br/>Uncontrollable bleeding or contraindications to systemic anticoagulation</td></tr>\n</tbody>\n</table>",
+      "type": "table"
+    },
+    {
+      "id": "M5",
+      "text": "ES, electrical storm; IABP, intra-aortic balloon pump; LV, left ventricle; MCS, mechanical circulatory support; RV, right ventricle; VA-ECMO, veno-arterial extracorporeal membrane oxygenation; VT, ventricular tachycardia",
+      "type": "footnote"
+    },
+    {
+      "id": "M6",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "M2",
+    "C3",
+    "M4",
+    "M5",
+    "M6"
+  ],
+  "printed_page": "19",
+  "section_path": [],
+  "uncertainties": []
+}

@@ -1,0 +1,527 @@
+{
+  "@context": {
+    "@language": "en",
+    "@vocab": "https://schema.org/",
+    "citeAs": "cr:citeAs",
+    "column": "cr:column",
+    "conformsTo": "dct:conformsTo",
+    "cr": "http://mlcommons.org/croissant/",
+    "data": {
+      "@id": "cr:data",
+      "@type": "@json"
+    },
+    "dataType": {
+      "@id": "cr:dataType",
+      "@type": "@vocab"
+    },
+    "dct": "http://purl.org/dc/terms/",
+    "equivalentProperty": "cr:equivalentProperty",
+    "examples": {
+      "@id": "cr:examples",
+      "@type": "@json"
+    },
+    "extract": "cr:extract",
+    "field": "cr:field",
+    "fileObject": "cr:fileObject",
+    "fileProperty": "cr:fileProperty",
+    "fileSet": "cr:fileSet",
+    "format": "cr:format",
+    "includes": "cr:includes",
+    "isLiveDataset": "cr:isLiveDataset",
+    "jsonPath": "cr:jsonPath",
+    "key": "cr:key",
+    "md5": "cr:md5",
+    "parentField": "cr:parentField",
+    "path": "cr:path",
+    "rai": "http://mlcommons.org/croissant/RAI/",
+    "recordSet": "cr:recordSet",
+    "references": "cr:references",
+    "regex": "cr:regex",
+    "repeated": "cr:repeated",
+    "replace": "cr:replace",
+    "samplingRate": "cr:samplingRate",
+    "sc": "https://schema.org/",
+    "separator": "cr:separator",
+    "source": "cr:source",
+    "subField": "cr:subField",
+    "transform": "cr:transform"
+  },
+  "@type": "sc:Dataset",
+  "conformsTo": "http://mlcommons.org/croissant/1.0",
+  "name": "CardioCite",
+  "description": "Paired clinician and patient formulations of cardiology questions with gold answers and reference pages for evaluating evidence retrieval, citation and answering.",
+  "url": "https://github.com/SDM-TIB/CardioCite",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "version": "1.0.0",
+  "datePublished": "2026-12-17",
+  "inLanguage": "en",
+  "keywords": [
+    "cardiology",
+    "information retrieval",
+    "question answering",
+    "evidence attribution"
+  ],
+  "creator": [
+    {
+      "@type": "sc:Person",
+      "name": "Disha Purohit"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Yashrajsinh Chudasama"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Steffan Wolter"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Mahsa Forghani"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Diya Sudheer"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Batoul Khalil"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Omran Kassier"
+    },
+    {
+      "@type": "sc:Person",
+      "name": "Maria-Esther Vidal"
+    }
+  ],
+  "citeAs": "CardioCite, version 1.0.0. https://github.com/SDM-TIB/CardioCite",
+  "distribution": [
+    {
+      "@type": "cr:FileObject",
+      "@id": "development.csv",
+      "name": "development.csv",
+      "description": "101 development formulations for tuning.",
+      "contentUrl": "https://github.com/SDM-TIB/CardioCite/raw/main/benchmark/development.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "232eab3fff725c3a6aaad06113fae884f6c5cb29b70dce7aad27492e0b5cfd4c"
+    },
+    {
+      "@type": "cr:FileObject",
+      "@id": "test.csv",
+      "name": "test.csv",
+      "description": "112 test formulations: 92 answerable questions and 20 evidence gaps.",
+      "contentUrl": "https://github.com/SDM-TIB/CardioCite/raw/main/benchmark/test.csv",
+      "encodingFormat": "text/csv",
+      "sha256": "05d949371b1d96df6da20c9287321465935919054dcdda6e4207d28077c3a1e6"
+    }
+  ],
+  "recordSet": [
+    {
+      "@type": "cr:RecordSet",
+      "@id": "development",
+      "name": "development",
+      "description": "101 development formulations for tuning.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "development/question_id",
+          "name": "question_id",
+          "description": "Stable question identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "question_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/seed_id",
+          "name": "seed_id",
+          "description": "Pairs the expert and patient formulations of one task.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "seed_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/family_id",
+          "name": "family_id",
+          "description": "Groups related publications. No family occurs in both splits.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "family_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/source",
+          "name": "source",
+          "description": "Construction method.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/hops",
+          "name": "hops",
+          "description": "Recorded hop count (0, 1 or 2).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "hops"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/audience",
+          "name": "audience",
+          "description": "Intended audience: expert or patient.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "audience"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/question",
+          "name": "question",
+          "description": "English question.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/gold_answer",
+          "name": "gold_answer",
+          "description": "Formulation-specific reference answer. Evidence gaps use [insufficient evidence].",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "gold_answer"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/answerable",
+          "name": "answerable",
+          "description": "True or False. False marks an evidence gap.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "answerable"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "development/reference_pages",
+          "name": "reference_pages",
+          "description": "Page IDs separated by ' | ', blank for evidence gaps.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "development.csv"
+            },
+            "extract": {
+              "column": "reference_pages"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "@type": "cr:RecordSet",
+      "@id": "test",
+      "name": "test",
+      "description": "112 test formulations: 92 answerable questions and 20 evidence gaps.",
+      "field": [
+        {
+          "@type": "cr:Field",
+          "@id": "test/number",
+          "name": "number",
+          "description": "Test-only display number. Use question_id for joins.",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "number"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/question_id",
+          "name": "question_id",
+          "description": "Stable question identifier.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "question_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/seed_id",
+          "name": "seed_id",
+          "description": "Pairs the expert and patient formulations of one task.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "seed_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/family_id",
+          "name": "family_id",
+          "description": "Groups related publications. No family occurs in both splits.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "family_id"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/source",
+          "name": "source",
+          "description": "Construction method.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/hops",
+          "name": "hops",
+          "description": "Recorded hop count (0, 1 or 2).",
+          "dataType": "sc:Integer",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "hops"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/audience",
+          "name": "audience",
+          "description": "Intended audience: expert or patient.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "audience"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/question",
+          "name": "question",
+          "description": "English question.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "question"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/gold_answer",
+          "name": "gold_answer",
+          "description": "Formulation-specific reference answer. Evidence gaps use [insufficient evidence].",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "gold_answer"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/answerable",
+          "name": "answerable",
+          "description": "True or False. False marks an evidence gap.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "answerable"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/reference_pages",
+          "name": "reference_pages",
+          "description": "Page IDs separated by ' | ', blank for evidence gaps.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "reference_pages"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/complexity",
+          "name": "complexity",
+          "description": "Test-only complexity proxy: Complex or Non-complex.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "complexity"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/label_source",
+          "name": "label_source",
+          "description": "How the complexity label was assigned.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "label_source"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/medical_correctness",
+          "name": "medical_correctness",
+          "description": "Test-only physician review mark per formulation.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "medical_correctness"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/physician_selection",
+          "name": "physician_selection",
+          "description": "Selection status for BRINK expert questions.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "physician_selection"
+            }
+          }
+        },
+        {
+          "@type": "cr:Field",
+          "@id": "test/complex_votes",
+          "name": "complex_votes",
+          "description": "Positive model votes (0-3), blank for BRINK.",
+          "dataType": "sc:Text",
+          "source": {
+            "fileObject": {
+              "@id": "test.csv"
+            },
+            "extract": {
+              "column": "complex_votes"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

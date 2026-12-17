@@ -1,0 +1,74 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C3",
+      "text": "**Advice Table 4** ***Continued***"
+    },
+    {
+      "box": [
+        81,
+        104,
+        480,
+        401
+      ],
+      "id": "C4",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><td>Perform VT ablation in patients with recurrent MSVT despite optimal medical therapy, provided that an experienced team is available<sup>14,186</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr><tr><td>Perform CA in patients with recurrent episodes of VF triggered by a similar PVC despite optimal medical therapy, provided that an experienced team is available<sup>189,190</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr><tr><td>Transfer patients with recurrent MSVT or recurrent episodes of VF triggered by a similar PVC despite optimal medical therapy to a specialized centre for VA ablation, whenever possible<sup>18</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr><tr><th colspan=\"3\">Advice NOT TO DO</th></tr><tr><td>Do not apply invasive treatment in case of specific directive or ‘do not resuscitate’ orders</td><td>OPN</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"1 of 4 bars filled\">▂<span style=\"color:white\">▄▆█</span></span></td></tr></tbody></table>"
+    },
+    {
+      "id": "C5",
+      "text": "**Advice Table 5** Acute treatment of unstable ES in PED"
+    },
+    {
+      "box": [
+        81,
+        488,
+        480,
+        882
+      ],
+      "id": "C6",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Isoproterenol infusion is beneficial in BrS patients presenting with an ES<sup>164,166–169,172</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr><tr><td>Intravenous magnesium and potassium supplementation is useful in the acute phase of LQTS-associated TdP. Remove or correct external triggers (i.e. drugs, electrolyte imbalance).<sup>134,135,137</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>Isoproterenol or quinidine may be clinically useful to acutely treat an ES in patients with idiopathic VF<sup>194–196</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr><tr><td>Isoproterenol infusion may be appropriate in ERS patients presenting with ES<sup>197</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr><tr><td>Isoproterenol may be appropriate in SQTS patients with an ES<sup>173</sup></td><td>OPN</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"1 of 4 bars filled\">▂<span style=\"color:white\">▄▆█</span></span></td></tr><tr><td>Verapamil may be clinically useful to acutely treat an ES in patients with idiopathic VF<sup>195</sup></td><td>OPN</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr><tr><th colspan=\"3\">Advice NOT TO DO</th></tr><tr><td>Catecholamines such as epinephrine and isoproterenol are not appropriate in CPVT patients with an ES<sup>174</sup></td><td>OBS</td><td><span style=\"background-color:#cddfea;color:#104b70\" aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr></tbody></table>"
+    },
+    {
+      "id": "C7",
+      "text": "ultrasound and/or fluoroscopic guidance (*Figure 6*).<sup>205,206</sup> In several case series, pharmacological SGB reduced VT burden in patients with refractory VT or VT storm and was more effective than standard ACLS protocol using amiodarone, though prospective and randomized data are needed.<sup>26,205–208</sup> Continuous infusion of anaesthetic agents using a catheter placed near the stellate ganglion can provide better control of VA than a single bolus injection.<sup>209</sup> Of note, efficacy of cryoenergy-induced and radiofrequency-induced SGBs have been reported in small case series.<sup>210,211</sup> In a recent RCT in 26 patients with refractory ES, transcutaneous magnetic stimulation (a new, non-invasive method of modulating a patient’s nervous system activity) that targeted the left stellate ganglion was no better than a sham procedure in preventing VT recurrence within 24 h but was more effective in reducing VT burden (incidence rate ratio, 0.42; *P* < 0.001) and number of AADs.<sup>212</sup>"
+    },
+    {
+      "id": "C9",
+      "text": "Thoracic epidural anaesthesia provides greater sympatholysis, as administration of an anaesthetic in the C7-T4 epidural space can block sympathetic activity along the stellate and thoracic sympathetic ganglia bilaterally. This procedure is performed under fluoroscopic guidance. Contraindications include active infection, dual anti-platelet therapy, and the requirement for uninterrupted anticoagulation. Similar to SGB, TEA has been shown to reduce VT burden in small case series of patients with VT storm or refractory VT by ≥80%, though prospective and randomized data are lacking.<sup>213,214</sup> Notably, SGB and TEA are temporary measures used as a bridge to more definitive therapy, such as CA, CSD, or occasionally, heart transplantation."
+    },
+    {
+      "id": "C11",
+      "text": "The role of surgical CSD has been studied in patients with LQTS and CPVT (see Section 6.4.), as well as in those with refractory VT/VF storm and SHD.<sup>215</sup> Left CSD (LCSD) effectively reduces the burden of VT in LQTS and CPVT patients and has been used in cases of BB intolerance or refractoriness.<sup>216–220</sup> In a series of 147 high-risk LQTS patients, 75% of whom were symptomatic despite BB therapy, and the mean yearly number of cardiac events, including syncope, was reduced by 91% after CSD.<sup>219</sup> Bilateral CSD has shown better results in patients with SHD,<sup>221–225</sup> and in the largest multi-centre series of 121 patients (mean LVEF 30 ± 13%, 71% with NICM, 75% with VT storm, and 92% on BB combined with an AAD), bilateral CSD was associated with a 58% 1-year ICD shock/transplant-free survival and a >90% reduction in ICD shock burden in the year after compared with the year prior to CSD.<sup>224</sup> In another series of 21 patients of which >70% had presented with ES, 76.9% were free from recurrent ICD shocks and 38.5% were free from any VA during a mean follow-up of ∼9 months.<sup>215</sup> Notably, in patients with SHD, CSD may be efficacious in both monomorphic VT and PVT or VF,<sup>215</sup> and utilization of CSD at an early stage, compared with performing the procedure urgently or emergently, may lead to better outcomes.<sup>226</sup> Cardiac sympathetic denervation is currently being evaluated in randomized clinical trials to treat refractory VT (NCT01013714). A retrospective study of patients undergoing CSD suggested that CSD may also reduce the burden of PVCs, potentially playing a role in reducing triggers for VT/ES.<sup>227</sup>"
+    },
+    {
+      "id": "C13",
+      "text": "Renal denervation involves the ablation of renal nerves surrounding the renal arteries. This procedure can be performed under electroanatomic mapping and fluoroscopic guidance.<sup>228,229</sup> In several case"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "M14"
+  ],
+  "printed_page": "21",
+  "section_path": [
+    "8.2.8.2. Thoracic epidural anaesthesia",
+    "8.2.8.3. Surgical/thoracoscopic sympathetic cardiac denervation",
+    "8.2.8.4. Renal denervation"
+  ],
+  "uncertainties": []
+}

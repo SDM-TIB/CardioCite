@@ -1,0 +1,257 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0005",
+  "image_sha256": "0cf204461dff3f54056cbdfe5504a4a6ebf8dbfc9b354ab47b2b14551d21834a",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        74,
+        46,
+        411,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.84936,
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1019,
+        45,
+        1033,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.69432,
+      "text": "5",
+      "type": "number"
+    },
+    {
+      "box": [
+        108,
+        140,
+        130,
+        161
+      ],
+      "finish": "stop",
+      "score": 0.53248,
+      "text": "A",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        108,
+        161,
+        455,
+        424
+      ],
+      "score": 0.81723,
+      "type": "image"
+    },
+    {
+      "box": [
+        465,
+        139,
+        485,
+        160
+      ],
+      "finish": "stop",
+      "score": 0.52977,
+      "text": "B",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        465,
+        160,
+        1002,
+        421
+      ],
+      "score": 0.73311,
+      "type": "image"
+    },
+    {
+      "box": [
+        109,
+        434,
+        130,
+        456
+      ],
+      "finish": "stop",
+      "score": 0.53841,
+      "text": "C",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        105,
+        451,
+        433,
+        748
+      ],
+      "score": 0.76556,
+      "type": "image"
+    },
+    {
+      "box": [
+        439,
+        433,
+        458,
+        456
+      ],
+      "finish": "stop",
+      "score": 0.49541,
+      "text": "D",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        439,
+        456,
+        1000,
+        744
+      ],
+      "score": 0.46464,
+      "type": "image"
+    },
+    {
+      "box": [
+        439,
+        456,
+        1000,
+        744
+      ],
+      "finish": "stop",
+      "score": 0.67201,
+      "text": "Data Point | Value\n1 | 25\n2 | 45\n3 | 65\n4 | 85\n5 | 100\n6 | 95\n7 | 80\n8 | 60\n9 | 40\n10 | 20\n11 | 10\n12 | 5\n13 | 20\n14 | 45\n15 | 70\n16 | 85\n17 | 95\n18 | 80\n19 | 60\n20 | 40\n21 | 20\n22 | 10\n23 | 5\n24 | 25\n25 | 50\n26 | 65\n27 | 80\n28 | 90\n29 | 85\n30 | 75\n31 | 65\n32 | 55\n33 | 45\n34 | 35\n35 | 25\n36 | 15\n37 | 10\n38 | 5\n39 | 20\n40 | 40\n41 | 55\n42 | 70\n43 | 85\n44 | 95\n45 | 80\n46 | 60\n47 | 40\n48 | 20\n49 | 10\n50 | 5\n51 | 25\n52 | 45\n53 | 60\n54 | 75\n55 | 90\n56 | 85\n57 | 70\n58 | 55\n59 | 40\n60 | 20\n61 | 10\n62 | 5\n63 | 20\n64 | 40\n65 | 55\n66 | 70\n67 | 85\n68 | 95\n69 | 80\n70 | 60\n71 | 40\n72 | 20\n73 | 10\n74 | 5\n75 | 25\n76 | 45\n77 | 60\n78 | 75\n79 | 90\n80 | 85\n81 | 70\n82 | 55\n83 | 40\n84 | 20\n85 | 10\n86 | 5\n87 | 20\n88 | 40\n89 | 55\n90 | 70\n91 | 85\n92 | 95\n93 | 80\n94 | 60\n95 | 40\n96 | 20\n97 | 10\n98 | 5\n99 | 25\n100 | 45",
+      "type": "chart"
+    },
+    {
+      "box": [
+        89,
+        762,
+        1017,
+        804
+      ],
+      "finish": "stop",
+      "score": 0.89064,
+      "text": "Figure 1 Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        73,
+        847,
+        542,
+        1004
+      ],
+      "finish": "stop",
+      "score": 0.94543,
+      "text": "revascularization, and all-cause mortality], compared with patients with VT or VF but without ES.\\(^{20}\\) Clustered VA was also associated with a 2.7-fold increased risk of death compared with ICD recipients without arrhythmia, and mortality risk increased with higher VA burden (number of VA episodes in a cluster) and shorter cluster length (the time frame during which a specified number of VA events occurred).\\(^{2}\\) A 5-year survival free of death or heart transplant was 67 and 87%, respectively, in patients with and without clusters.\\(^{23}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        74,
+        1042,
+        461,
+        1070
+      ],
+      "finish": "stop",
+      "score": 0.86089,
+      "text": "6. Pathophysiological aspects",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        73,
+        1079,
+        541,
+        1137
+      ],
+      "finish": "stop",
+      "score": 0.92664,
+      "text": "The pathophysiological mechanisms leading to ES are difficult to study in humans and differ depending on the underlying structural or electrical heart disease.",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        1138,
+        542,
+        1373
+      ],
+      "finish": "stop",
+      "score": 0.95958,
+      "text": "In a rabbit model, a complex interplay among enhanced sympathetic tone, calcium-related signalling abnormalities, dysregulation of protein phosphorylation, and a susceptible arrhythmogenic substrate was shown to contribute to VF episodes.\\(^{24}\\) It has been suggested that three key factors are prerequisite or contribute to ES, namely (i) a ‘vulnerable’ heart—which is a ‘conditio sine qua non’ of ES (i.e. the presence of a pre-existing heart disease that creates the necessary anatomical or electrical ‘substrate’), (ii) external precipitating factors or triggers, and (iii) a disruption of autonomic nervous system activity, particularly sympathetic activation. Although several external factors may be involved (see Sections 6.3. and 8.2.2.), a likely initiating trigger has, however, only been identified in 13% of ICD recipients with SHD.\\(^{7,25}\\) The role",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        846,
+        1035,
+        1004
+      ],
+      "finish": "stop",
+      "score": 0.95444,
+      "text": "of the autonomic system in promoting and maintaining ES has been recognized.\\(^{26,27}\\) Genetic predisposition may play a role as well. Rare genetic variants in genes associated with inherited syndromes of sudden cardiac death may also predispose to ES in patients with cCAD.\\(^{28}\\) Early repolarization patterns have been described in patients with cCAD or NICM presenting with ES.\\(^{29}\\) A significant correlation between early repolarization patterns and VA recurrences in patients with idiopathic VF (IVF) could be observed.\\(^{30}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        1025,
+        988,
+        1075
+      ],
+      "finish": "stop",
+      "score": 0.88519,
+      "text": "6.1. The vulnerable heart—underlying structural heart disease",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        566,
+        1079,
+        1035,
+        1234
+      ],
+      "finish": "stop",
+      "score": 0.95837,
+      "text": "Most patients presenting with ES or clustered VA have SHD. The critical VA substrate is typically related to areas of heterogeneous fibrosis, which can be observed in patients with cCAD and different cardiomyopathy phenotypes, including arrhythmogenic right ventricular cardiomyopathy (ARVC), dilated cardiomyopathy (DCM), and hypertrophic cardiomyopathy (HCM). Ventricular arrhythmia due to a diseased conduction system (e.g. Purkinje system-related) also needs to be recognized.\\(^{31}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        1234,
+        1036,
+        1372
+      ],
+      "finish": "stop",
+      "score": 0.95742,
+      "text": "Patients with SHD presenting with an ES are older, more often male, with a lower LVEF, advanced HF, and higher cardiovascular comorbidities compared with those without ES.\\(^{32,33}\\) In an observational study of ICD patients, chronic renal failure, depressed LVEF, and MSVT as index arrhythmia were independent predictors of an ES.\\(^{33}\\) Among patients who underwent radiofrequency CA (RFCA) for MSVT, those with history of ES had failed more anti-arrhythmic drugs (AADs), had more",
+      "type": "text"
+    },
+    {
+      "box": [
+        1053,
+        331,
+        1073,
+        1133
+      ],
+      "finish": "stop",
+      "score": 0.82555,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "M2",
+      "text": "15",
+      "type": "header"
+    },
+    {
+      "id": "C8",
+      "text": "Anti-arrhythmic drugs are the cornerstone of therapy for the acute management of ES (Table 8). The specific AAD treatment depends on the type of VA, the (likely) underlying aetiology, patient’s"
+    },
+    {
+      "id": "C17",
+      "text": "<table><thead><tr><th colspan=\"3\">Sedation<sup>90–92</sup></th></tr><tr><th>Agents</th><th>Initial dose</th><th>Infusion rate</th></tr></thead><tbody><tr><th colspan=\"3\">Benzodiazepines</th></tr><tr><td>Midazolam</td><td>0.01–0.05 mg/kg, repeat q5–15 min</td><td>0.02–0.1 mg/kg/h, titrate up/down by 25–50%</td></tr><tr><td>Lorazepam</td><td>0.02–0.04 mg/kg</td><td>0.01–0.1 mg/kg/h (not exceed 10 mg/h)</td></tr><tr><td>Propofol</td><td>0.8–1.2 mg/kg</td><td>5–50 μg/kg/min (0.3–3 mg/kg/h)<br/>Up-titrate every 5–10 min by 5–10 μg/kg/h</td></tr><tr><th colspan=\"3\">Opioids</th></tr><tr><td>Fentanyl</td><td>1–2 μg/kg</td><td>1–2 μg/kg/h</td></tr><tr><td>Remifentanyl</td><td>0.5–1.5 μg/kg</td><td>0.05–2 μg/kg/min</td></tr><tr><td>Dexmedetomidine</td><td>1 μg/kg over 10 min</td><td>0.2–0.7 μg/kg/h</td></tr></tbody></table>"
+    },
+    {
+      "id": "C18",
+      "text": "ES, electrical storm.",
+      "type": "footnote"
+    },
+    {
+      "id": "M19",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "M2",
+    "C3",
+    "P4",
+    "P5",
+    "C6",
+    "C7",
+    "C8",
+    "M12",
+    "C10",
+    "M14",
+    "C12",
+    "P16",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "M19"
+  ],
+  "printed_page": "15",
+  "section_path": [
+    "8.2.5. Pharmacotherapy for the acute management of electrical storm",
+    "8.2.5.1. Structural heart disease",
+    "8.2.5.2. Primary electrical disease"
+  ],
+  "uncertainties": []
+}

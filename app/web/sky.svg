@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#75b9f4"/><stop offset=".64" stop-color="#d8eaff"/><stop offset="1" stop-color="#f8fbff"/></linearGradient>
+    <linearGradient id="shade" x2=".15" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#f0f7ff"/><stop offset="1" stop-color="#c1d9f3"/></linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="11"/></filter>
+    <path id="cloud" d="M-100 400V110q120-64 221 24c33-89 210-130 257 30q93-14 133 74c78-22 150 45 169 99l164 55Z" fill="url(#shade)"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1600v1000H0z"/>
+  <g filter="url(#soft)">
+    <use href="#cloud" transform="translate(-125 156) scale(1.5 .82)" opacity=".52"/>
+    <use href="#cloud" transform="translate(1715 220) scale(-1.6 1.15)" opacity=".66"/>
+    <use href="#cloud" transform="translate(1600 517) scale(-1.46 1.23)"/>
+    <use href="#cloud" transform="translate(-85 610) scale(1.9 1.14)"/>
+  </g>
+</svg>

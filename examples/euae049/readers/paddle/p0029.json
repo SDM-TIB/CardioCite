@@ -1,0 +1,613 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0029",
+  "image_sha256": "92c008fc6db5a04f77fd0f5d6c0b3383baed25c388a09acaa87ac9ebb12f3174",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        74,
+        47,
+        411,
+        66
+      ],
+      "finish": "stop",
+      "score": 0.87218,
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1008,
+        46,
+        1034,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.75742,
+      "text": "29",
+      "type": "number"
+    },
+    {
+      "box": [
+        73,
+        110,
+        543,
+        461
+      ],
+      "finish": "stop",
+      "score": 0.97022,
+      "text": "speaker fees, consultancy, Frontera Antonio – Abbott, Boston Scientific, Biosense Webster: speaker fees, consultancy, Tzeis Stylianos – Bayer, Pfizer: speaker fees, consultancy, Merino Jose Luis – Sanofi Aventis, Microport, Medtronic, Milestone Pharmaceutical, Biotronik, Zoll Medical: speaker fees, consultancy, Bayer: travel and meeting support, Daiichi Sankyo: Clinical Trial participation, Principal investigator, Milestone: Clinical trial participation, Principal investigator, Abbott: Fellow support, Principal investigator, Medtronic: Fellow support, Principal investigator, Soejima Kyoko – Abbott, Daiichi Sankyo, Medtronic, Johnson and Johnson: speaker fees, consultancy, de Hillou Christian – Abbott, Boston Scientific, Biosense Webster: speaker fees, consultancy, Tung Roderick – Biotronik, Medtronic, Abbott: speaker fees, consultancy, Eckardt Lars – nothing to declare, Maury Philippe – nothing to declare, Hlivak Peter – Pfizer, Boehringer-Ingelheim, Bayer, Novo-Nordisk: speaker fees, consultancy, Tereshchenko Larisa – nothing to declare, Kojodojo Pipin – nothing to declare, Atie Jacob – Johnson & Johnson: speaker fees, consultancy, Boston Scientific: travel and meeting support.",
+      "type": "text"
+    },
+    {
+      "box": [
+        76,
+        481,
+        203,
+        503
+      ],
+      "finish": "stop",
+      "score": 0.85873,
+      "text": "References",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        86,
+        513,
+        540,
+        1365
+      ],
+      "finish": "stop",
+      "score": 0.92577,
+      "text": "1. Zeppener, K., Hiet-Hansen, J., Riva P., Winkler BG, Bell ER, Blom NA et al. 2022 ESC guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. Eur Heart J 2022;43:3997–4126.\n2. Eloskari I, Parkash R, Tang A, Wells G, Doucette Y, Seitiser E, et al. Mortality risk increases with clustered ventricular arrhythmias in patients with implantable cardioverter-defibrillators. JACC Clin Electrophysiol 2020;6:327–37.\n3. Viskin S, Long QT syndromes and torsade de pointes. Lancet 1999;354:1625–33.\n4. Al-Khatib SM, Stevenson WG, Ackerman MJ, Bryant WJ, Callans DJ, Curtis AB et al. 2017 AHA/ACC/HRS guide for management of patients with ventricular arrhythmias and the prevention of sudden cardiac death: executive summary: a report of the American College of Cardiology/American Heart Association task force on clinical practice guidelines and the Heart Rhythm Society. Heart Rhythm 2018;15e:190–252.\n5. Könemann H, Ellermann C, Zeppenfeld K, Eckardt L, Management of ventricular arrhythmias worldwide: comparison of the latest ESC, AHA/ACC/HRS, and CCS/CHRS guidelines. JACC Clin Electrophysiol 2023;9:715–28.\n6. Cronin EM, Bogun FM, Maury P, Peichl P, Chen M, Namboodiri N et al. 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. Europace 2019;21:1143–4.\n7. Credner SC, Klingenheben T, Mauss O, Sticherling C, Hohnloser SH. Electrical storm in patients with transvenous implantable cardioverter-defibrillators: incidence, management and prognostic implications. J Am Coll Cardiol 1998;32:1909–15.\n8. Nedios S, Darma A, Stevanello C, Richter S, Doering M, Rolf S et al. Electrical storm in patients with implantable cardioverter-defibrillator in the era of catheter ablation: implications for better rhythm control. Heart Rhythm 2015;12:2419–25.\n9. Sesselberg HW, Moss AJ, McNitt S, Zareba W, Daubert JP, Andrews ML et al. Ventricular arrhythmia storms in postinfarction patients with implantable defibrillators for primary prevention indications: a MADIT-II substudy. Heart Rhythm 2007;4:1395–402.\n10. Streitner F, Kuschyk J, Dietrich C, Mahl E, Streitner I, Doesch C et al. Comparison of ventricular tachyarrhythmia characteristics in patients with idiopathic dilated or ischemic cardiomyopathy and defibrillators implanted for primary prevention. Clin Cardiol 2011;3:4604–9.\n11. Exner DV, Pinski SL, Wyse DG, Renfroe EG, Follmann D, Gold M et al. Electrical storm presages nonsudden death: the antiarrhythmic versus implantable defibrillators (AVID) trial. Circulation 2001;103:2066–71.\n12. Guerra F, Palmisano P, Dell'Era G, Ziacchi M, Ammendola E, Pongetti G et al. Cardiac resynchronization therapy and electrical storm: results of the OBSERVational registry on long-term outcome of ICD patients (OBSERVO-ICD). European 2018;20:979–85.\n13. Guerra F, Shkoza M, Scappini L, Flori M, Capucci A. Role of electrical storm as a mortality and morbidity risk factor and its clinical predictors: a meta-analysis. Europace 2014;16:347–53.\n14. Vergara P, Tung R, Vaseghi M, Brombin C, Frankel DS, Di Biase L et al. Successful ventricular tachycardia ablation in patients with electrical storm reduces recurrences and improves survival. Heart Rhythm 2018;15:48–55.\n15. Muller J, Behnes M, Ellugh D, Schupp T, Taton G, Reiser L et al. Prognostic impact of left ventricular ejection fraction in patients with electrical storm. J Interv Card Electrophysiol 2019;55:307–15.\n16. El-Battrawy I, Roterberg G, Kowitz J, Aweimer A, Lang S, Mugge A et al. Incidence, recurrence and management of electrical storm in Brugada syndrome. Front Cardiovasc Med 2022;9:981715.\n17. van der Werf C, Lieve KV, Bos JM, Lane CM, Denjoy I, Roses-Noguer F et al. Implantable cardioverter-defibrillators in previously undianosed patients with",
+      "type": "reference"
+    },
+    {
+      "box": [
+        87,
+        514,
+        541,
+        1367
+      ],
+      "finish": "stop",
+      "score": 0.6061,
+      "text": "ESC guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. Eur Heart J 2022;43:3997–4126.\n2. Eloskari I, Parkash R, Tang A, Wells G, Doucette Y, Seisier E et al. Mortality risk increases with clustered ventricular arrhythmias in patients with implantable cardioverter-defibrillators. JACC Clin Electrophysiol 2020;6:327–37.\n3. Viskin S. Long QT syndromes and torsade de pointes. Lancet 1999;354:1625–33.\n4. Al-Khatib SM, Stevenson WG, Ackerman MJ, Bryant WJ, Callans DJ, Curtis AB et al. 2017 AHA/ACC/HRS guide for management of patients with ventricular arrhythmias and the prevention of sudden cardiac death: executive summary: a report of the American College of Cardiology/American Heart Association task force on clinical practice guidelines and the Heart Rhythm Society. Heart Rhythm 2018;15:e190–252.\n5. Könemann H, Ellermann C, Zeppenfeld K, Eckardt L. Management of ventricular arrhythmias worldwide: comparison of the latest ESC, AHA/ACC/HRS, and CCS/CHRS guidelines. JACC Clin Electrophysiol 2023;9:715–28.\n6. Cronin EM, Bogun FM, Maury P, Peichl P, Chen M, Namboodiri N et al. 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. Europace 2019;21:1143–4.\n7. Credner SC, Klingenheben T, Mauss O, Sticherling C, Hohnloser SH. Electrical storm in patients with transvenous implantable cardioverter-defibrillators: incidence, management and prognostic implications. J Am Coll Cardiol 1998;32:1909–15.\n8. Nedios S, Darma A, Stevanello C, Richter S, Doering M, Rolf S et al. Electrical storm in patients with implantable cardioverter-defibrillator in the era of catheter ablation: implications for better rhythm control. Heart Rhythm 2015;12:2419–25.\n9. Sesselberg HW, Moss AJ, McNitt S, Zareba W, Daubert JP, Andrews ML et al. Ventricular arrhythmia storms in postinfarction patients with implantable defibrillators for primary prevention indications: a MADIT-II substudy. Heart Rhythm 2007;4:1395–402.\n10. Streitner F, Kuschyk J, Dietrich C, Mahl E, Streitner I, Doesch C et al. Comparison of ventricular tachyarrhythmia characteristics in patients with idiopathic dilated or ischemic cardiomyopathy and defibrillators implanted for primary prevention. Clin Cardiol 2011;34:604–9.\n11. Exner DV, Pinski SL, Wyse DG, Renfroe EG, Follmann D, Gold M et al. Electrical storm presages nonsudden death: the antiarrhythmic versus implantable defibrillators (AVID) trial. Circulation 2001;103:2066–71.\n12. Guerra F, Palmisano P, Dell'Era G, Ziacchi M, Ammendola E, Pongetti G et al. Cardiac resynchronization therapy and electrical storm: results of the OBSERVational registry on long-term outcome of ICD patients (OBSERVO-ICD). Europace 2018;20:979–85.\n13. Guerra F, Shkoza M, Scappini L, Flori M, Capucci A. Role of electrical storm as a mortality and morbidity risk factor and its clinical predictors: a meta-analysis. Europace 2014;16:347–53.\n14. Vergara P, Tung R, Vaseghi M, Brombin C, Frankel DS, Di Biase L et al. Successful ventricular tachycardia ablation in patients with electrical storm reduces recurrences and improves survival. Heart Rhythm 2018;15:48–55.\n15. Muller J, Behnes M, Ellugh D, Schupp T, Taton G, Reiser L et al. Prognostic impact of left ventricular ejection fraction in patients with electrical storm. J Interv Card Electrophysiol 2019;55:307–15.\n16. El-Battrawy I, Rotenberg G, Kowitz J, Aweimer A, Lang S, Mugge A et al. Incidence, recurrence and management of electrical storm in Brugada syndrome. Front Cardiovasc Med 2022;9:981715.\n17. van der Werf C, Lieve KV, Bos JM, Lane CM, Denjoy I, Roses-Noguer F et al. Implantable cardioverter-defibrillators in previously undiagnosed patients with",
+      "type": "reference"
+    },
+    {
+      "box": [
+        90,
+        507,
+        541,
+        555
+      ],
+      "finish": "stop",
+      "score": 0.93534,
+      "text": "1. Zeppenfeld K, Tfelt-Hansen J, de Riva M, Winkel BG, Behr ER, Blom NA et al. 2022 ESC guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death. Eur Heart J 2022;43:3997–4126.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        89,
+        557,
+        541,
+        604
+      ],
+      "finish": "stop",
+      "score": 0.94511,
+      "text": "2. Elsokkari I, Parkash R, Tang A, Wells G, Doucette S, Yetisir E et al. Mortality risk increases with clustered ventricular arrhythmias in patients with implantable cardioverter-defibrillators. JACC Clin Electrophysiol 2020;6:327–37.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        88,
+        606,
+        525,
+        621
+      ],
+      "finish": "stop",
+      "score": 0.89713,
+      "text": "3. Viskin S. Long QT syndromes and torsade de pointes. Lancet 1999;354:1625–33.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        90,
+        623,
+        541,
+        705
+      ],
+      "finish": "stop",
+      "score": 0.95366,
+      "text": "4. Al-Khatib SM, Stevenson WG, Ackerman MJ, Bryant WJ, Callans DJ, Curtis AB et al. 2017 AHA/ACC/HRS guideline for management of patients with ventricular arrhythmias and the prevention of sudden cardiac death: executive summary: a report of the American College of Cardiology/American Heart Association Task Force on Clinical Practice Guidelines and the Heart Rhythm Society. Heart Rhythm 2018;15:e190–252.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        90,
+        706,
+        540,
+        754
+      ],
+      "finish": "stop",
+      "score": 0.95718,
+      "text": "5. Könemann H, Ellermann C, Zeppenfeld K, Eckardt L. Management of ventricular arrhythmias worldwide: comparison of the latest ESC, AHA/ACC/HRS, and CCS/CHRS guidelines. JACC Clin Electrophysiol 2023;9:715–28.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        90,
+        756,
+        540,
+        804
+      ],
+      "finish": "stop",
+      "score": 0.95428,
+      "text": "6. Cronin EM, Bogun FM, Maury P, Peichl P, Chen M, Namboodiri N et al. 2019 HRS/EHRA/APHRS/LAHRS expert consensus statement on catheter ablation of ventricular arrhythmias. Europace 2019;21:1143–4.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        90,
+        806,
+        541,
+        854
+      ],
+      "finish": "stop",
+      "score": 0.95374,
+      "text": "7. Credner SC, Klingenheben T, Mauss O, Sticherling C, Hohnloser SH. Electrical storm in patients with transvenous implantable cardioverter-defibrillators: incidence, management and prognostic implications. J Am Coll Cardiol 1998;32:1909–15.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        89,
+        856,
+        540,
+        904
+      ],
+      "finish": "stop",
+      "score": 0.95034,
+      "text": "8. Nedios S, Darma A, Stevanello C, Richter S, Doering M, Rolf S et al. Electrical storm in patients with implantable cardioverter-defibrillator in the era of catheter ablation: implications for better rhythm control. Heart Rhythm 2015;12:2419–25.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        89,
+        906,
+        540,
+        970
+      ],
+      "finish": "stop",
+      "score": 0.95202,
+      "text": "9. Sesselberg HW, Moss AJ, McNitt S, Zareba W, Daubert JP, Andrews ML et al. Ventricular arrhythmia storms in postinfarction patients with implantable defibrillators for primary prevention indications: a MADIT-II substudy. Heart Rhythm 2007;4:1395–402.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        972,
+        541,
+        1036
+      ],
+      "finish": "stop",
+      "score": 0.9574,
+      "text": "10. Streitner F, Kuschyk J, Dietrich C, Mahl E, Streitner I, Doesch C et al. Comparison of ventricular tachyarrhythmia characteristics in patients with idiopathic dilated or ischemic cardiomyopathy and defibrillators implanted for primary prevention. Clin Cardiol 2011;34:604–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        83,
+        1039,
+        540,
+        1087
+      ],
+      "finish": "stop",
+      "score": 0.94705,
+      "text": "11. Exner DV, Pinski SL, Wyse DG, Renfroe EG, Follmann D, Gold M et al. Electrical storm presages nonsudden death: the antiarrhythmics versus implantable defibrillators (AVID) trial. Circulation 2001;103:2066–71.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        1089,
+        540,
+        1137
+      ],
+      "finish": "stop",
+      "score": 0.94441,
+      "text": "12. Guerra F, Palmisano P, Dell'Era G, Ziacchi M, Ammendola E, Pongetti G et al. Cardiac resynchronization therapy and electrical storm: results of the OBSERVational registry on long-term outcome of ICD patients (OBSERVO-ICD). Europace 2018;20:979–85.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        1139,
+        541,
+        1186
+      ],
+      "finish": "stop",
+      "score": 0.94277,
+      "text": "13. Guerra F, Shkoza M, Scappini L, Flori M, Capucci A. Role of electrical storm as a mortality and morbidity risk factor and its clinical predictors: a meta-analysis. Europace 2014;16:347–53.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        1188,
+        540,
+        1237
+      ],
+      "finish": "stop",
+      "score": 0.95122,
+      "text": "14. Vergara P, Tung R, Vaseghi M, Brombin C, Frankel DS, Di Biase L et al. Successful ventricular tachycardia ablation in patients with electrical storm reduces recurrences and improves survival. Heart Rhythm 2018;15:48–55.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        1239,
+        541,
+        1286
+      ],
+      "finish": "stop",
+      "score": 0.94538,
+      "text": "15. Muller J, Behnes M, Ellguth D, Schupp T, Taton G, Reiser L et al. Prognostic impact of left ventricular ejection fraction in patients with electrical storm. J Interv Card Electrophysiol 2019;55:307–15.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        1288,
+        540,
+        1334
+      ],
+      "finish": "stop",
+      "score": 0.95513,
+      "text": "16. El-Batrawy I, Roterberg G, Kowitz J, Aweimer A, Lang S, Mugge A et al. Incidence, recurrence and management of electrical storm in Brugada syndrome. Front Cardiovasc Med 2022;9:981715.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        84,
+        1338,
+        541,
+        1370
+      ],
+      "finish": "stop",
+      "score": 0.94644,
+      "text": "17. van der Werf C, Lieve KV, Bos JM, Lane CM, Denjoy I, Roses-Noguer F et al. Implantable cardioverter-defibrillators in previously undiagnosed patients with",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        574,
+        110,
+        1034,
+        1364
+      ],
+      "finish": "stop",
+      "score": 0.96118,
+      "text": "catecholaminergic polymorphic ventricular tachycardia resuscitated from sudden cardiac arrest. Eur Heart J 2019;40:2953–61.\n\n18. Della Bella P, Baratto F, Tsiachris D, Trevisi N, Vergara P, Bisceglia C et al. Management of ventricular tachycardia in the setting of a dedicated unit for the treatment of complex ventricular arrhythmias: long-term outcome after ablation. Circulation 2013;127:1359–68.\n\n19. Gadula-Gacek E, Tajstra M, Niedziela J, Pyka L, Gasior M. Characteristics and outcomes in patients with electrical storm. Am J Cardiol 2019;123:1637–42.\n\n20. Behnes M, Muller J, Elguth D, Schupp T, Taton G, Reiser L et al. Electrical storm is associated with impaired prognosis compared to ventricular tacharrhythmias. Int J Cardiol 2019;292:119–25.\n\n21. Muller J, Behnes M, Elguth D, Schupp T, Taton G, Reiser L et al. Prognostic impact of atrial fibrillation in electrical storm. Cardiology 2019;144:9–17.\n\n22. Jentzer JC, Noseworthy PA, Kashou AH, May AM, Chrispin J, Kabra R et al. Multidisciplinary critical care management of electrical storm: JACC state-of-the-art review. J Am Coll Cardiol 2023;81:2189–206.\n\n23. Stuber T, Eigenmann C, Delacretaz E. Characteristics and relevance of clustering ventricular arrhythmias in defibrillator recipients. Pacing Clin Electrophysiol 2005;28:702–74.\n\n24. Tsuji Y, Hojo M, Voigt N, El-Armouche A, Inden Y, Murohara T et al. Ca(2+)-related signaling and protein phosphorylation abnormalities play central roles in a new experimental model of electrical storm. Circulation 2011;123:2192–203.\n\n25. Hohnloser SH, Al-Khalidi HR, Pratt CM, Brum JM, Tatla DS, Tchou P et al. Electrical storm in patients with an implantable defibrillator: incidence, features, and preventive therapy: insights from a randomized trial. Eur Heart J 2006;27:3027–32.\n\n26. Nademanee K, Taylor R, Bailey WE, Rieders DE, Kosar EM. Treating electrical storm: sympathetic blockade versus advanced cardiac life support-guided therapy. Circulation 2000;102:742–7.\n\n27. Schwartz PJ, Billman GE, Stone HL. Autonomic mechanisms in ventricular fibrillation induced by myocardial ischemia during exercise in dogs with healed myocardial infarction. An experimental preparation for sudden cardiac death. Circulation 1984;69:790–800.\n\n28. Rangaraju A, Krishnan S, Aparna G, Sankaran S, Mannan AU, Rao BH. Genetic variants in post myocardial infarction patients presenting with electrical storm of unstable ventricular tachycardia. Indian Pacing Electrophysiol J 2018;18:91–4.\n\n29. Patel R, Ng J, Reddy V, Chokshi M, Parikh K, Subacius H et al. Early repolarization associated with ventricular arrhythmias in patients with chronic coronary artery disease. Circ Arrhythm Electrophysiol 2010;3:489–95.\n\n30. Rath B, Willy E, Ellermann C, Leitz P, Kobe J, Reinke F et al. Outcome of patients with idiopathic ventricular fibrillation and correlation with ECG markers of early repolarization. Clin Res Cardiol 2022;112:1748–53.\n\n31. Bansch D, Oyang F, Antz M, Arentz T, Weber R, Val-Meijas JE et al. Successful catheter ablation of electrical storm after myocardial infarction. Circulation 2003;108:3011–6.\n\n32. Kumar S, Fujii A, Kapur S, Romero J, Mehta NK, Tanigawa S et al. Beyond the storm: comparison of clinical factors, arrhythmogenic substrate, and catheter ablation outcomes in structural heart disease patients with versus those without a history of ventricular tachycardia storm. J Cardiovasc Electrophysiol 2017;28:56–67.\n\n33. Brigadeau F, Kouakam C, Klug D, Marquie C, Duhamel A, Mizon-Gerard F et al. Clinical predictors and prognostic significance of electrical storm in patients with implantable cardioverter defibrillators. Eur Heart J 2006;27:700–7.\n\n34. Wasmer K, Reinecke H, Heitmann M, Dechering DG, Reinke F, Lange PS et al. Clinical, procedural and long-term outcome of ischemic VT ablation in patients with previous anterior versus inferior myocardial infarction. Clin Res Cardiol 2020;109:1282–91.\n\n35. Frommeyer G, Eckardt L. Drug-induced proarrhythmia: risk factors and electrophysiological mechanisms. Nat Rev Cardiol 2016;13:36–47.\n\n36. Shimizu W, Alba T, Antzelevitch C. Specific therapy based on the genotype and cellular mechanism in inherited cardiac arrhythmias. Long QT syndrome and Brugada syndrome. Curr Pharm Des 2005;11:1561–72.\n\n37. Han W, Wang Z, Nattel S. Slow delayed rectifier current and repolarization in canine cardiac Purkinje cells. Am J Physiol Heart Circ Physiol 2001;280:H1075–80.\n\n38. Abi-Gerges N, Small BG, Lawrence CL, Hammond TG, Valentin JP, Pollard CE. Gender differences in the slow delayed (IKs) but not in inward (IK1) rectifier K+ currents of canine Purkinje fibre cardiac action potential: key roles for IKs, beta-adrenoreceptor stimulation, pacing rate and gender. Br J Pharmacol 2006;147:653–60.\n\n39. Liu GX, Choi BR, Ziv O, Li W, de Lange E, Qu Z et al. Differential conditions for early after-depolarizations and triggered activity in cardiomyocytes derived from transgenic LQT1 and LQT2 rabbits. J Physiol 2012;590:1171–80.\n\n40. Novak A, Barad L, Zeev-Levin N, Shick R, Shtrichman R, Lorber A et al. Cardiomyocytes generated from CPVTD307H patients are arrhythmogenic in response to β-adrenergic stimulation. J Cell Mol Med 2012;16:468–82.\n\n41. Willis BC, Pandit SV, Ponce-Balbuena D, Zarzoso M, Guerrero-Serna G, Limbu B et al. Constitutive intracellular na+ excess in Purkinje cells promotes arrhythmogenesis at lower levels of stress than ventricular myocytes from mice with catecholaminergic polymorphic ventricular tachycardia. Circulation 2016;133:248–59.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        591,
+        111,
+        1032,
+        143
+      ],
+      "finish": "stop",
+      "score": 0.93549,
+      "text": "catecholaminergic polymorphic ventricular tachycardia resuscitated from sudden cardiac arrest. Eur Heart J 2019;40:2953–61.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        145,
+        1033,
+        211
+      ],
+      "finish": "stop",
+      "score": 0.96359,
+      "text": "18. Della Bella P, Baratto F, Tsiachris D, Trevisi N, Vergara P, Bisceglia C et al. Management of ventricular tachycardia in the setting of a dedicated unit for the treatment of complex ventricular arrhythmias: long-term outcome after ablation. Circulation 2013;127:1359–68.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        214,
+        1033,
+        248
+      ],
+      "finish": "stop",
+      "score": 0.91705,
+      "text": "19. Gadula-Gacek E, Tajstra M, Niedziela J, Pyka L, Gasior M. Characteristics and outcomes in patients with electrical storm. Am J Cardiol 2019;123:1637–42.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        249,
+        1033,
+        298
+      ],
+      "finish": "stop",
+      "score": 0.9416,
+      "text": "20. Behnes M, Muller J, Ellguth D, Schupp T, Taton G, Reiser L et al. Electrical storm is associated with impaired prognosis compared to ventricular tachyarrhythmias. Int J Cardiol 2019;292:119–25.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        300,
+        1034,
+        333
+      ],
+      "finish": "stop",
+      "score": 0.9088,
+      "text": "21. Muller J, Behnes M, Ellguth D, Schupp T, Taton G, Reiser L et al. Prognostic impact of atrial fibrillation in electrical storm. Cardiology 2019;144:9–17.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        335,
+        1032,
+        385
+      ],
+      "finish": "stop",
+      "score": 0.93079,
+      "text": "22. Jentzer JC, Noseworthy PA, Kashou AH, May AM, Chrispin J, Kabra R et al. Multidisciplinary critical care management of electrical storm: JACC state-of-the-art review. J Am Coll Cardiol 2023;81:2189–206.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        387,
+        1033,
+        420
+      ],
+      "finish": "stop",
+      "score": 0.90768,
+      "text": "23. Stuber T, Eigenmann C, Delacretaz E. Characteristics and relevance of clustering ventricular arrhythmias in defibrillator recipients. Pacing Clin Electrophysiol 2005;28:702–7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        421,
+        1033,
+        470
+      ],
+      "finish": "stop",
+      "score": 0.92682,
+      "text": "24. Tsuji Y, Hojo M, Voigt N, El-Armouche A, Inden Y, Murohara T et al. Ca(2+)-related signaling and protein phosphorylation abnormalities play central roles in a new experimental model of electrical storm. Circulation 2011;123:2192–203.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        472,
+        1034,
+        522
+      ],
+      "finish": "stop",
+      "score": 0.93132,
+      "text": "25. Hohnloser SH, Al-Khalidi HR, Pratt CM, Brum JM, Tatla DS, Tchou P et al. Electrical storm in patients with an implantable defibrillator: incidence, features, and preventive therapy: insights from a randomized trial. Eur Heart J 2006;27:3027–32.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        525,
+        1033,
+        573
+      ],
+      "finish": "stop",
+      "score": 0.93925,
+      "text": "26. Nademanee K, Taylor R, Bailey WE, Rieders DE, Kosar EM. Treating electrical storm: sympathetic blockade versus advanced cardiac life support-guided therapy. Circulation 2000;102:742–7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        576,
+        1033,
+        642
+      ],
+      "finish": "stop",
+      "score": 0.95995,
+      "text": "27. Schwartz PJ, Billman GE, Stone HL. Autonomic mechanisms in ventricular fibrillation induced by myocardial ischemia during exercise in dogs with healed myocardial infarction. An experimental preparation for sudden cardiac death. Circulation 1984;69:790–800.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        646,
+        1033,
+        696
+      ],
+      "finish": "stop",
+      "score": 0.95556,
+      "text": "28. Rangaraju A, Krishnan S, Aparna G, Sankaran S, Mannan AU, Rao BH. Genetic variants in post myocardial infarction patients presenting with electrical storm of unstable ventricular tachycardia. Indian Pacing Electrophysiol J 2018;18:91–4.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        698,
+        1032,
+        747
+      ],
+      "finish": "stop",
+      "score": 0.95306,
+      "text": "29. Patel RB, Ng J, Reddy V, Chokshi M, Parikh K, Subacius H et al. Early repolarization associated with ventricular arrhythmias in patients with chronic coronary artery disease. Circ Arrhythm Electrophysiol 2010;3:489–95.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        749,
+        1032,
+        798
+      ],
+      "finish": "stop",
+      "score": 0.95703,
+      "text": "30. Rath B, Willy K, Ellermann C, Leitz P, Köbe J, Reinke F et al. Outcome of patients with idiopathic ventricular fibrillation and correlation with ECG markers of early repolarization. Clin Res Cardiol 2022;112:1748–53.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        801,
+        1033,
+        834
+      ],
+      "finish": "stop",
+      "score": 0.93866,
+      "text": "31. Bansch D, Oyang F, Antz M, Arentz T, Weber R, Val-Mejias JE et al. Successful catheter ablation of electrical storm after myocardial infarction. Circulation 2003;108:3011–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        836,
+        1032,
+        902
+      ],
+      "finish": "stop",
+      "score": 0.96184,
+      "text": "32. Kumar S, Fujii A, Kapur S, Romero J, Mehta NK, Tanigawa S et al. Beyond the storm: comparison of clinical factors, arrhythmogenic substrate, and catheter ablation outcomes in structural heart disease patients with versus those without a history of ventricular tachycardia storm. J Cardiovasc Electrophysiol 2017;28:56–67.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        904,
+        1033,
+        955
+      ],
+      "finish": "stop",
+      "score": 0.94435,
+      "text": "33. Brigadeau F, Kouakam C, Klug D, Marquie C, Duhamel A, Mizon-Gerard F et al. Clinical predictors and prognostic significance of electrical storm in patients with implantable cardioverter defibrillators. Eur Heart J 2006;27:700–7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        957,
+        1033,
+        1006
+      ],
+      "finish": "stop",
+      "score": 0.94232,
+      "text": "34. Wasmer K, Reinecke H, Heitmann M, Dechering DG, Reinke F, Lange PS et al. Clinical, procedural and long-term outcome of ischemic VT ablation in patients with previous anterior versus inferior myocardial infarction. Clin Res Cardiol 2020;109:1282–91.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        1008,
+        1033,
+        1041
+      ],
+      "finish": "stop",
+      "score": 0.90763,
+      "text": "35. Frommeyer G, Eckardt L. Drug-induced proarrhythmia: risk factors and electrophysiological mechanisms. Nat Rev Cardiol 2016;13:36–47.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        577,
+        1043,
+        1033,
+        1092
+      ],
+      "finish": "stop",
+      "score": 0.9342,
+      "text": "36. Shimizu W, Aiba T, Antzelevitch C. Specific therapy based on the genotype and cellular mechanism in inherited cardiac arrhythmias. Long QT syndrome and Brugada syndrome. Curr Pharm Des 2005;11:1561–72.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        1094,
+        1033,
+        1127
+      ],
+      "finish": "stop",
+      "score": 0.90974,
+      "text": "37. Han W, Wang Z, Nattel S. Slow delayed rectifier current and repolarization in canine cardiac Purkinje cells. Am J Physiol Heart Circ Physiol 2001;280:H1075–80.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        1129,
+        1034,
+        1195
+      ],
+      "finish": "stop",
+      "score": 0.95512,
+      "text": "38. Abi-Gerges N, Small BG, Lawrence CL, Hammond TG, Valentin JP, Pollard CE. Gender differences in the slow delayed (IKs) but not in inward (IK1) rectifier K+ currents of canine Purkinje fibre cardiac action potential: key roles for IKs, beta-adrenoceptor stimulation, pacing rate and gender. Br J Pharmacol 2006;147:653–60.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        575,
+        1198,
+        1034,
+        1248
+      ],
+      "finish": "stop",
+      "score": 0.94791,
+      "text": "39. Liu GX, Choi BR, Ziv O, Li W, de Lange E, Qu Z et al. Differential conditions for early after-depolarizations and triggered activity in cardiomyocytes derived from transgenic LQT1 and LQT2 rabbits. J Physiol 2012;590:1171–80.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        576,
+        1249,
+        1034,
+        1299
+      ],
+      "finish": "stop",
+      "score": 0.95486,
+      "text": "40. Novak A, Barad L, Zeevi-Levin N, Shick R, Shtrichman R, Lorber A et al. Cardiomyocytes generated from CPVTD307H patients are arrhythmogenic in response to \\(\\beta\\)-adrenergic stimulation. J Cell Mol Med 2012;16:468–82.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        575,
+        1301,
+        1035,
+        1370
+      ],
+      "finish": "stop",
+      "score": 0.95518,
+      "text": "41. Willis BC, Pandit SV, Ponce-Balbuena D, Zarzoso M, Guerrero-Serna G, Limbu B et al. Constitutive intracellular na⁺ excess in Purkinje cells promotes arrhythmogenesis at lower levels of stress than ventricular myocytes from mice with catecholaminergic polymorphic ventricular tachycardia. Circulation 2016;133:2348–59.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        1054,
+        329,
+        1072,
+        1134
+      ],
+      "finish": "stop",
+      "score": 0.82596,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

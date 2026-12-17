@@ -1,0 +1,76 @@
+{
+  "qwen4": {
+    "model": "qwen/qwen4-35b-a3b",
+    "effort": null,
+    "seed": 20261213,
+    "budget": {
+      "version": 1,
+      "wall_clock_s": 900,
+      "kill_grace_s": 10,
+      "search": {
+        "calls": 12,
+        "top_k": 10,
+        "timeout_s": 120
+      },
+      "rag": {
+        "text_pages": 10,
+        "image_pages": 3
+      },
+      "read_page": {
+        "max_neighbors": 2
+      },
+      "images": {
+        "max_side_px": 2000,
+        "format": "png"
+      },
+      "bash": {
+        "default_timeout_s": 60,
+        "max_timeout_s": 300,
+        "max_output_chars": 20000,
+        "max_attached_images": 4,
+        "max_file_bytes": 268435456
+      }
+    },
+    "jobs": 20,
+    "seconds": 88.43661665916443,
+    "sha256": "1f86ff89a439aa396eb0dd9e299818358fa85d52c59c0f7e9826c1402bb048a7",
+    "top10_hash": "37944ce22905752ba1bc03539af70de86a9aa0cb503051dbbb2a7f402becbc2c"
+  },
+  "astra": {
+    "model": "gpt-6.3-astra",
+    "effort": "high",
+    "seed": 20261213,
+    "budget": {
+      "version": 1,
+      "wall_clock_s": 900,
+      "kill_grace_s": 10,
+      "search": {
+        "calls": 12,
+        "top_k": 10,
+        "timeout_s": 120
+      },
+      "rag": {
+        "text_pages": 10,
+        "image_pages": 3
+      },
+      "read_page": {
+        "max_neighbors": 2
+      },
+      "images": {
+        "max_side_px": 2000,
+        "format": "png"
+      },
+      "bash": {
+        "default_timeout_s": 60,
+        "max_timeout_s": 300,
+        "max_output_chars": 20000,
+        "max_attached_images": 4,
+        "max_file_bytes": 268435456
+      }
+    },
+    "jobs": 6,
+    "seconds": 695.6749770641327,
+    "sha256": "0f7bf4cf92f14d7d5ca244e63b853dadadf9a80a74c7246d8189e780705b474f",
+    "top10_hash": "37944ce22905752ba1bc03539af70de86a9aa0cb503051dbbb2a7f402becbc2c"
+  }
+}

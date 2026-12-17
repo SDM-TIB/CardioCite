@@ -1,0 +1,34 @@
+CardioCite benchmark data
+
+The CardioCite contributors license their original benchmark questions, gold
+answers, annotations, split assignments, selection labels and compilation in
+benchmark/development.csv, benchmark/test.csv, benchmark/selection/selection.csv
+and benchmark/CardioCite.xlsx
+under Creative Commons Attribution 4.0 International (CC BY 4.0), to the extent
+that they hold rights in those materials.
+
+https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+You may share and adapt the licensed material for any purpose, including
+commercial use. Credit the CardioCite contributors, link to the source and
+license, retain applicable notices and indicate changes. Suggested credit:
+
+CardioCite contributors, CardioCite benchmark, https://github.com/SDM-TIB/CardioCite,
+CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ (identify any changes).
+
+This grant excludes third-party material, including guideline wording, figures,
+tables and upstream data. References to a work or page confer no rights in it.
+No license to distribute guideline PDFs, OCR text, scans, or model weights is
+provided. Model outputs and evaluation workbooks outside benchmark/ are outside
+this grant. The software license in LICENSE applies to project code. Rights
+in the banner, portrait and institutional marks remain with their owners.
+Nothing here restricts rights under an original license or applicable law.
+
+The separate example in examples/euae049/ includes Lenarczyk et al. (2024),
+https://doi.org/10.1093/europace/euae049, under the authors' CC BY 4.0
+license. See examples/euae049/README.md for attribution and modifications.
+
+The publication license does not cover every processing artifact. Chandra
+OCR 2 outputs and derivatives of those outputs are subject to the Modified
+AI Pubs Open RAIL-M license, reproduced in THIRD_PARTY.md with attribution
+and model links. This includes the Chandra readings in examples/euae049/.

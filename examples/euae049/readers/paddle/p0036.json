@@ -1,0 +1,253 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0036",
+  "image_sha256": "2f93495604082c91961a2de5572c0b013e50c649f03ebb1b87c6165c17fd62eb",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        66,
+        46,
+        91,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.76315,
+      "text": "36",
+      "type": "number"
+    },
+    {
+      "box": [
+        906,
+        48,
+        1023,
+        66
+      ],
+      "finish": "stop",
+      "score": 0.84813,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        66,
+        110,
+        531,
+        507
+      ],
+      "finish": "stop",
+      "score": 0.9659,
+      "text": "331. Pedersen SS, Wehberg S, Nielsen JC, Riahi S, Larroude C, Philbert BT et al. Patients with an implantable cardioverter defibrillator at risk of poorer psychological health during 24 months of follow-up (results from the Danish national DEFIB-WOMEN study). Gen Hosp Psychiatry 2023;80:54–61.\n332. Gathright EC, Goldstein CM, Josephson RA, Hughes JW. Depression increases the risk of mortality in patients with heart failure: a meta-analysis. J Psychosom Res 2017;94:82–9.\n333. Habibovic M, Pedersen SS, van den Broek KC, Theuns DA, Jordæns L, van der Voort PH et al. Anxiety and risk of ventricular arrhythmias or mortality in patients with an implantable cardioverter defibrillator. Psychosom Med 2013;75:36–41.\n334. Baldi E, Conte G, Zeppenfeld K, Lenarczyk R, Guerra JM, Farkowski MM et al. Contemporary management of ventricular electrical storm in Europe: results of a European Heart Rhythm Association survey. Europace 2023;25:1277–83.\n335. Kohn CS, Petrucci RJ, Baessler C, Soto DM, Movsowitz C. The effect of psychological intervention on patients' long-term adjustment to the ICD: a prospective study. Pacing Clin Electrophysiol 2000;23:450–6.\n336. Miller LW PF, Russell SD, John R, Boyle AJ, Aaronson KD, Conte JV et al. Use of a continuous-flow device in patients awaiting heart transplantation. N Engl J Med 2017;357:885–96.\n337. Cantillon DJ, Taraki KG, Kumbhani DJ, Smedira NG, Starling RC, Wilkoff BL Improved survival among ventricular assist device recipients with a concomitant implantable cardioverter-defibrillator. Heart Rhythm 2010;7:466–71.\n338. Martins RP, Leclercq C, Bourenane H, Auffret V, Boule S, Loobuyck V et al. Incidence, predictors, and clinical impact of electrical storm in patients with left ventricular assist devices: new insights from the ASSIST-ICD study. Heart Rhythm 2019;16:1506–12.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        66,
+        110,
+        530,
+        175
+      ],
+      "finish": "stop",
+      "score": 0.96099,
+      "text": "331. Pedersen SS, Wehberg S, Nielsen JC, Riahi S, Larroude C, Philbert BT et al. Patients with an implantable cardioverter defibrillator at risk of poorer psychological health during 24 months of follow-up (results from the Danish national DEFIB-WOMEN study). Gen Hosp Psychiatry 2023;80:54–61.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        66,
+        177,
+        529,
+        209
+      ],
+      "finish": "stop",
+      "score": 0.93101,
+      "text": "332. Gathright EC, Goldstein CM, Josephson RA, Hughes JW. Depression increases the risk of mortality in patients with heart failure: a meta-analysis. J Psychosom Res 2017;94:82–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        210,
+        530,
+        258
+      ],
+      "finish": "stop",
+      "score": 0.94441,
+      "text": "333. Habibovic M, Pedersen SS, van den Broek KC, Theuns DA, Jordaens L, van der Voort PH et al. Anxiety and risk of ventricular arrhythmias or mortality in patients with an implantable cardioverter defibrillator. Psychosom Med 2013;75:36–41.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        260,
+        529,
+        308
+      ],
+      "finish": "stop",
+      "score": 0.93592,
+      "text": "334. Baldi E, Conte G, Zeppenfeld K, Lenarczyk R, Guerra JM, Farkowski MM et al. Contemporary management of ventricular electrical storm in Europe: results of a European Heart Rhythm Association survey. Europace 2023;25:1277–83.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        310,
+        530,
+        357
+      ],
+      "finish": "stop",
+      "score": 0.948,
+      "text": "335. Kohn CS, Petrucci RJ, Baessler C, Soto DM, Movsowitz C. The effect of psychological intervention on patients' long-term adjustment to the ICD: a prospective study. Pacing Clin Electrophysiol 2000;23:450–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        360,
+        529,
+        407
+      ],
+      "finish": "stop",
+      "score": 0.94728,
+      "text": "336. Miller LW PF, Russell SD, John R, Boyle AJ, Aaronson KD, Conte JV et al. Use of a continuous-flow device in patients awaiting heart transplantation. N Engl J Med 2017;357:885–96.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        66,
+        410,
+        530,
+        458
+      ],
+      "finish": "stop",
+      "score": 0.94967,
+      "text": "337. Cantillon DJ, Tarakji KG, Kumbhani DJ, Smedira NG, Starling RC, Wilkoff BL. Improved survival among ventricular assist device recipients with a concomitant implantable cardioverter-defibrillator. Heart Rhythm 2010;7:466–71.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        558,
+        106,
+        1023,
+        504
+      ],
+      "finish": "stop",
+      "score": 0.95357,
+      "text": "339. Greet BD, Pujara D, Burkland D, Pollet M, Sudhakar D, Rojas F et al. Incidence, predictors, and significance of ventricular arrhythmias in patients with continuous-flow left ventricular assist devices: a 15-year institutional experience. JACC Clin Electrophysiol 2018;4:257–64.\n340. Galand V, Flecher E, Auffret V, Pichard C, Boule S, Vincentelli A et al. Early ventricular arrhythmias after LVAD implantation is the strongest predictor of 30-day postoperative mortality. JACC Clin Electrophysiol 2019;5:944–54.\n341. Sacher F, Reichlin T, Zado ES, Field ME, Viles-Gonzalez JF, Peichl P et al. Characteristics of ventricular tachycardia ablation in patients with continuous-flow left ventricular assist devices. Circ Arrhythm Electrophysiol 2015;8:592–7.\n342. Moss JD, Flatley EE, Beaser AD, Shin JH, Nayak HM, Upadhyay GA et al. Characterization of ventricular tachycardia after left ventricular assist device implantation as destination therapy: a single-center ablation experience. JACC Clin Electrophysiol 2017;3:1412–24.\n343. Nof E, Peichl P, Stojadinovic P, Arceluz M, Maury P, Katz M et al. HeartMate 3: new challenges in ventricular tachycardia ablation. Eurospace 2022;24:598–605.\n344. Saxon LA, Bristow MR, Boehmer J, Krueger S, Kass DA, De Marco T et al. Predictors of sudden cardiac death and appropriate shock in the comparison of medical therapy, pacing, and defibrillation in heart failure (COMPANION) trial. Circulation 2006;114:2766–72.\n345. Tzou WS, Tung R, Frankel DS, Vaseghi M, Bunch TJ, Di Biase L et al. Ventricular tachycardia ablation in severe heart failure: an international ventricular tachycardia ablation center collaboration analysis. Circ Arrhythm Electrophysiol 2017;10:e004494.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        67,
+        460,
+        530,
+        507
+      ],
+      "finish": "stop",
+      "score": 0.94709,
+      "text": "338. Martins RP, Leclercq C, Bourenane H, Auffret V, Boule S, Loobuyck V et al. Incidence, predictors, and clinical impact of electrical storm in patients with left ventricular assist devices: new insights from the ASSIST-ICD study. Heart Rhythm 2019;16:1506–12.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        111,
+        1023,
+        174
+      ],
+      "finish": "stop",
+      "score": 0.96201,
+      "text": "339. Greet BD, Pujara D, Burkland D, Pollet M, Sudhakar D, Rojas F et al. Incidence, predictors, and significance of ventricular arrhythmias in patients with continuous-flow left ventricular assist devices: a 15-year institutional experience. JACC Clin Electrophysiol 2018;4:257–64.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        177,
+        1022,
+        226
+      ],
+      "finish": "stop",
+      "score": 0.94897,
+      "text": "340. Galand V, Flecher E, Auffret V, Pichard C, Boule S, Vincentelli A et al. Early ventricular arrhythmias after LVAD implantation is the strongest predictor of 30-day postoperative mortality. JACC Clin Electrophysiol 2019;5:944–54.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        227,
+        1022,
+        275
+      ],
+      "finish": "stop",
+      "score": 0.94601,
+      "text": "341. Sacher F, Reichlin T, Zado ES, Field ME, Viles-Gonzalez JF, Peichl P et al. Characteristics of ventricular tachycardia ablation in patients with continuous flow left ventricular assist devices. Circ Arrhythm Electrophysiol 2015;8:592–7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        277,
+        1023,
+        341
+      ],
+      "finish": "stop",
+      "score": 0.95159,
+      "text": "342. Moss JD, Flatley EE, Beaser AD, Shin JH, Nayak HM, Upadhyay GA et al. Characterization of ventricular tachycardia after left ventricular assist device implantation as destination therapy: a single-center ablation experience. JACC Clin Electrophysiol 2017;3:1412–24.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        343,
+        1023,
+        374
+      ],
+      "finish": "stop",
+      "score": 0.92743,
+      "text": "343. Nof E, Peichl P, Stojadinovic P, Arceluz M, Maury P, Katz M et al. HeartMate 3: new challenges in ventricular tachycardia ablation. Europace 2022;24:598–605.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        376,
+        1023,
+        440
+      ],
+      "finish": "stop",
+      "score": 0.9486,
+      "text": "344. Saxon LA, Bristow MR, Boehmer J, Krueger S, Kass DA, De Marco T et al. Predictors of sudden cardiac death and appropriate shock in the comparison of medical therapy, pacing, and defibrillation in heart failure (COMPANION) trial. Circulation 2006;114:2766–72.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        443,
+        1023,
+        505
+      ],
+      "finish": "stop",
+      "score": 0.94852,
+      "text": "345. Tzou WS, Tung R, Frankel DS, Vaseghi M, Bunch TJ, Di Biase L et al. Ventricular tachycardia ablation in severe heart failure: an international ventricular tachycardia ablation center collaboration analysis. Circ Arrhythm Electrophysiol 2017;10:e004494.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        1053,
+        327,
+        1073,
+        1133
+      ],
+      "finish": "stop",
+      "score": 0.80947,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

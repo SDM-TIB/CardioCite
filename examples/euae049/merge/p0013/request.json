@@ -1,0 +1,433 @@
+{
+  "effort": "low",
+  "images": [
+    "24c295700dec823d34d06fb7387cc82bdc1e39874db7c8430e2efcd46c4f75ac"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "50bd2dba2a42ddb9c0d310762539c0faad4a3c148eb6227c018948512dbefb80",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0013",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        65,
+        28,
+        372,
+        43
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        911,
+        27,
+        939,
+        42
+      ],
+      "13"
+    ],
+    [
+      "C3",
+      "diagram",
+      [
+        65,
+        71,
+        932,
+        572
+      ],
+      "<p><b>Flowchart 1</b> ICD interrogation and reprogramming—appropriate therapy suspected.<sup>139</sup>*Cardiac oversensing: T-wave oversensing (most common cause of inappropriate shocks in S-ICD); P-wave oversensing; R-wave double counting. #Lead-related oversensing: conductor fracture; insulation breaches; connection problems; lead-lead interaction; air entrapment in the header. @Extracardiac oversensing: myopotentials from skeletal muscle activity (diaphragmatic, pectoral, intercostal rarely); electromagnetic interference (alternating current line breakdown, interference from medical sources). AAD, anti-arrhythmic drug; AF, atrial fibrillation; ATP, anti-tachycardia pacing; CA, catheter ablation; ECG, electrocardiogram; ICD, implantable cardioverter-defibrillator; SVT, supraventricular tachycardia; S-ICD, subcutaneous ICD; TWO, T-wave oversensing.</p>"
+    ],
+    [
+      "C4",
+      "text",
+      [
+        65,
+        711,
+        490,
+        752
+      ],
+      "<p>hyperadrenergic state may trigger recurrent episodes. Accordingly, patient sedation (see Section 8.2.4.) and inactivation of unnecessary ICD shocks, even if appropriate, may mitigate the ES<sup>105,106</sup></p>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        65,
+        751,
+        490,
+        845
+      ],
+      "<p>In addition, and depending on the mode of VA initiation, increasing the lower rate thresholds for anti-bradycardic pacing to avoid bradycardia and short-long-short sequences may prevent VA episodes<sup>101</sup> (—see Flowcharts 1 and 2; Section 8.2.9.). Although adequate LV or biventricular pacing of CRT is desirable, recently initiated effective LV stimulation may be arrhythmogenic, and disabling LV pacing may sometimes terminate or mitigate the ES.<sup>138</sup></p>"
+    ],
+    [
+      "C6",
+      "section_header",
+      [
+        65,
+        862,
+        413,
+        877
+      ],
+      "### 8.2.4. Deep sedation and mechanical ventilation"
+    ],
+    [
+      "C7",
+      "text",
+      [
+        65,
+        877,
+        490,
+        933
+      ],
+      "<p>In conscious patients with recurrent ICD shocks or symptomatic VTs, mild-to-moderate sedation is essential for patient comfort and to reduce sympathetic tone (Table 7). Deep sedation and mechanical ventilation have successfully controlled drug-refractory ES.<sup>140,141</sup> An acute</p>"
+    ],
+    [
+      "C8",
+      "text",
+      [
+        513,
+        711,
+        939,
+        766
+      ],
+      "<p>response, defined as the termination of ES within 15 min without recurrent episodes over the following 24 h, occurred in 47% of a mixed cohort of 116 ES patients who were refractory to AADs. Response to deep sedation was an independent predictor of in-hospital survival.<sup>141</sup></p>"
+    ],
+    [
+      "C9",
+      "section_header",
+      [
+        513,
+        783,
+        747,
+        798
+      ],
+      "#### 8.2.4.1. Agents used for (deep) sedation"
+    ],
+    [
+      "C10",
+      "text",
+      [
+        513,
+        798,
+        939,
+        853
+      ],
+      "<p><b>Benzodiazepines.</b> Short-acting agents like midazolam are commonly used in patients with an ES. With no negative inotropic effect, benzodiazepines are considered first-line sedation drugs, often used for initial mild sedation.<sup>140,142</sup></p>"
+    ],
+    [
+      "C11",
+      "text",
+      [
+        513,
+        852,
+        939,
+        933
+      ],
+      "<p><b>Propofol.</b> Propofol is a potent intravenous hypnotic agent used for deep sedation in the context of an ES.<sup>140,143</sup> Propofol may substantially inhibit sympathetic nerve activity;<sup>144</sup> it has a rapid onset of action within 2–3 min, a short half-life of 1–3 h, and good amnestic potential. This agent must be used cautiously in patients with SHD because of its negative inotropic effect.</p>"
+    ],
+    [
+      "C12",
+      "page_footer",
+      [
+        952,
+        222,
+        973,
+        771
+      ],
+      "Downloaded from https://academic.oup.com/eurheartj/article/26/4/eauead49/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "header",
+      [
+        68,
+        31,
+        374,
+        45
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "M2",
+      "page_number",
+      [
+        917,
+        31,
+        939,
+        44
+      ],
+      "13"
+    ],
+    [
+      "M3",
+      "image",
+      [
+        86,
+        90,
+        924,
+        570
+      ],
+      "```mermaid\ngraph TD\n  A[\"ATP/ICD shock in response to atrial fibrillation/SVT with rapid conduction on telemetry/ECG\\nATP/ICD shock in the absence of ventricular arrhythmia on telemetry/ECG\\nICD shocks in the absence of symptoms consistent with VA and/or inappropriate ICD therapy evident from ICD interrogation\"] --> B[\"Inappropriate ICD shock suspected\"]\n  B --> C[\"Admit to hospital, monitor with telemetry\\nWithout delay disable device with magnet or programmer\"]\n  C --> D[\"Review 12-lead ECG\\ne.g. broad QRS with potential R wave double counting\"]\n  C --> E[\"Review ICD settings (detection and treatment)\\nEvaluate lead position and integrity (including chest X-ray, if lead malfunction suspected)\"]\n  C --> F[\"Review of all episodes\\n(e.g. appropriate and inappropriate ICD therapy?)\"]\n  D --> G[\"Cause of inappropriate ICD shock identified\"]\n  E --> G\n  F --> G\n  G --> H[\"Transvenous ICD\"]\n  H --> I[\"Subcutaneous ICD\"]\n  H --> J[\"AF/SVT\"]\n  H --> K[\"Cardiac oversensing*\"]\n  J --> L[\"Lead-related oversensing*\"]\n  K --> M[\"Cardiac oversensing*\"]\n  L --> N[\"Optimize programming:\\n- Rate & duration (prolonged detection setting, high rate thresholds)\\n- Multiple zones\\n- Program non-therapy zone\\n- Switch off SVT discriminator timeout\\nImplement remote monitoring\"]\n  M --> O[\"Optimized programming:\\n- Enable SMART pass filter\\n- Conditional and nonconditional shock zones\\n- Change vector if indicated\\nImplement remote monitoring\"]\n  N --> P[\"Treat arrhythmia:\\n- Efficient rate and/or rhythm control\\n- CA for SVT\\n- AAD/CA for AF\"]\n  P --> Q[\"Recover SVT/VT discrimination\"]\n  Q --> R[\"Reduce oversensing:\\n- Enable specific algorithms\\n- Activate,, noise algorithm*\"]\n  R --> S[\"Recover SVT/VT discrimination\"]\n  S --> T[\"Reposition lead or implant new lead if indicated\"]\n  T --> U[\"Persistent oversensing?\"]\n  U --> V[\"Recurrent inappropriate S-ICD shocks despite optimized programming & medication?\"]\n  V --> W[\"Implant transvenous ICD\"]\n  W --> X[\"Follow-up\"]\n```"
+    ],
+    [
+      "M4",
+      "image_caption",
+      [
+        80,
+        576,
+        927,
+        661
+      ],
+      "Flowchart 1 ICD interrogation and reprogramming—inappropriate therapy suspected. \\( ^{[139]} \\)  Cardiac oversensing: T-wave oversensing (most common cause of inappropriate shocks in S-ICD); P-wave oversensing; R-wave double counting. #Lead-related oversensing: conductor fracture; insulation breaches; connection problems; lead–lead interaction; air entrapment in the header. @Extracardiac oversensing: myopotentials from skeletal muscle activity (diaphragmatic, pectoral, intercostal rarely); electromagnetic interference (alternating current line breakdown, interference from medical sources). AAD, anti-arrhythmic drug; AF, atrial fibrillation; ATP, anti-tachycardia pacing; CA, catheter ablation; ECG, electrocardiogram; ICD, implantable cardioverter-defibrillator; SVT, supraventricular tachycardia; S-ICD, subcutaneous ICD; TWO, T-wave oversensing."
+    ],
+    [
+      "M5",
+      "text",
+      [
+        66,
+        714,
+        492,
+        754
+      ],
+      "hyperadrenergic state may trigger recurrent episodes. Accordingly, patient sedation (see Section 8.2.4.) and inactivation of unnecessary ICD shocks, even if appropriate, may mitigate the ES. \\( ^{105,106} \\)"
+    ],
+    [
+      "M6",
+      "text",
+      [
+        66,
+        754,
+        491,
+        848
+      ],
+      "In addition, and depending on the mode of VA initiation, increasing the lower rate thresholds for anti-bradycardic pacing to avoid bradycardia and short-long-short sequences may prevent VA episodes \\( ^{101} \\) —(see Flowcharts 1 and 2; Section 8.2.9.). Although adequate LV or biventricular pacing of CRT is desirable, recently initiated effective LV stimulation may be arrhythmogenic, and disabling LV pacing may sometimes terminate or mitigate the ES. \\( ^{138} \\)"
+    ],
+    [
+      "M7",
+      "title",
+      [
+        67,
+        866,
+        414,
+        880
+      ],
+      "8.2.4. Deep sedation and mechanical ventilation"
+    ],
+    [
+      "M8",
+      "text",
+      [
+        66,
+        881,
+        492,
+        935
+      ],
+      "In conscious patients with recurrent ICD shocks or symptomatic VTs, mild-to-moderate sedation is essential for patient comfort and to reduce sympathetic tone (Table 7). Deep sedation and mechanical ventilation have successfully controlled drug-refractory ES. \\( ^{140,141} \\)  An acute"
+    ],
+    [
+      "M9",
+      "text",
+      [
+        513,
+        714,
+        940,
+        768
+      ],
+      "response, defined as the termination of ES within 15 min without recurrent episodes over the following 24 h, occurred in 47% of a mixed cohort of 116 ES patients who were refractory to AADs. Response to deep sedation was an independent predictor of in-hospital survival. \\( ^{141} \\)"
+    ],
+    [
+      "M10",
+      "title",
+      [
+        514,
+        786,
+        747,
+        800
+      ],
+      "8.2.4.1. Agents used for (deep) sedation"
+    ],
+    [
+      "M11",
+      "text",
+      [
+        513,
+        801,
+        939,
+        854
+      ],
+      "Benzodiazepines. Short-acting agents like midazolam are commonly used in patients with an ES. With no negative inotropic effect, benzodiazepines are considered first-line sedation drugs, often used for initial mild sedation. \\( ^{140,142} \\)"
+    ],
+    [
+      "M12",
+      "text",
+      [
+        513,
+        855,
+        940,
+        935
+      ],
+      "Propofol. Propofol is a potent intravenous hypnotic agent used for deep sedation in the context of an ES. \\( ^{140,143} \\)  Propofol may substantially inhibit sympathetic nerve activity, \\( ^{144} \\)  it has a rapid onset of action within 2–3 min, a short half-life of 1–3 h, and good amnestic potential. This agent must be used cautiously in patients with SHD because of its negative inotropic effect."
+    ],
+    [
+      "M13",
+      "aside_text",
+      [
+        955,
+        225,
+        976,
+        773
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "header",
+      [
+        67,
+        31,
+        374,
+        46
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "P2",
+      "number",
+      [
+        917,
+        31,
+        939,
+        44
+      ],
+      "13"
+    ],
+    [
+      "P3",
+      "image",
+      [
+        84,
+        88,
+        919,
+        568
+      ],
+      ""
+    ],
+    [
+      "P4",
+      "figure_title",
+      [
+        83,
+        577,
+        925,
+        661
+      ],
+      "Flowchart 1 ICD interrogation and reprogramming—inappropriate therapy suspected. \\(^{139}\\)Cardiac oversensing: T-wave oversensing (most common cause of inappropriate shocks in S-ICD); P-wave oversensing; R-wave double counting. #Lead-related oversensing: conductor fracture; insulation breaches; connection problems; lead-lead interaction; air entrapment in the header. @Extracardiac oversensing: myopotentials from skeletal muscle activity (diaphragmatic, pectoral, intercostal rarely); electromagnetic interference (alternating current line breakdown, interference from medical sources). AAD, anti-arrhythmic drug; AF, atrial fibrillation; ATP, anti-tachycardia pacing; CA, catheter ablation; ECG, electrocardiogram; ICD, implantable cardioverter-defibrillator; SVT, supraventricular tachycardia; S-ICD, subcutaneous ICD; TWO, T-wave oversensing."
+    ],
+    [
+      "P5",
+      "text",
+      [
+        66,
+        715,
+        492,
+        754
+      ],
+      "hyperadrenergic state may trigger recurrent episodes. Accordingly, patient sedation (see Section 8.2.4.) and inactivation of unnecessary ICD shocks, even if appropriate, may mitigate the ES.\\(^{105,106}\\)"
+    ],
+    [
+      "P6",
+      "text",
+      [
+        66,
+        755,
+        493,
+        848
+      ],
+      "In addition, and depending on the mode of VA initiation, increasing the lower rate thresholds for anti-bradycardic pacing to avoid bradycardia and short-long-short sequences may prevent VA episodes\\(^{101}\\)—(see Flowcharts 1 and 2; Section 8.2.9.). Although adequate LV or biventricular pacing of CRT is desirable, recently initiated effective LV stimulation may be arrhythmogenic, and disabling LV pacing may sometimes terminate or mitigate the ES.\\(^{138}\\)"
+    ],
+    [
+      "P7",
+      "paragraph_title",
+      [
+        66,
+        866,
+        415,
+        880
+      ],
+      "8.2.4. Deep sedation and mechanical ventilation"
+    ],
+    [
+      "P8",
+      "text",
+      [
+        65,
+        881,
+        493,
+        936
+      ],
+      "In conscious patients with recurrent ICD shocks or symptomatic VTs, mild-to-moderate sedation is essential for patient comfort and to reduce sympathetic tone (Table 7). Deep sedation and mechanical ventilation have successfully controlled drug-refractory ES.\\(^{140,141}\\) An acute"
+    ],
+    [
+      "P9",
+      "text",
+      [
+        514,
+        714,
+        941,
+        769
+      ],
+      "response, defined as the termination of ES within 15 min without recurrent episodes over the following 24 h, occurred in 47% of a mixed cohort of 116 ES patients who were refractory to AADs. Response to deep sedation was an independent predictor of in-hospital survival.\\(^{141}\\)"
+    ],
+    [
+      "P10",
+      "paragraph_title",
+      [
+        516,
+        787,
+        749,
+        801
+      ],
+      "8.2.4.1. Agents used for (deep) sedation"
+    ],
+    [
+      "P11",
+      "text",
+      [
+        515,
+        802,
+        941,
+        855
+      ],
+      "Benzodiazepines. Short-acting agents like midazolam are commonly used in patients with an ES. With no negative inotropic effect, benzodiazepines are considered first-line sedation drugs, often used for initial mild sedation.\\(^{140,142}\\)"
+    ],
+    [
+      "P12",
+      "text",
+      [
+        515,
+        855,
+        941,
+        936
+      ],
+      "Propofol. Propofol is a potent intravenous hypnotic agent used for deep sedation in the context of an ES.\\(^{140,143}\\) Propofol may substantially inhibit sympathetic nerve activity;\\(^{144}\\) it has a rapid onset of action within 2–3 min, a short half-life of 1–3 h, and good amnestic potential. This agent must be used cautiously in patients with SHD because of its negative inotropic effect."
+    ],
+    [
+      "P13",
+      "aside_text",
+      [
+        956,
+        226,
+        975,
+        774
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ]
+  ]
+}

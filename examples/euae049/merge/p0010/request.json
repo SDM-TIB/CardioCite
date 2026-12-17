@@ -1,0 +1,532 @@
+{
+  "effort": "low",
+  "images": [
+    "1291221e56b30844445733b6c6757f1541585dcc8ebc688a04e1ba209b90eba9"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "379f4d941f9a5da0df47301055e4f3d9af7f1f089f828d34a027c4c3737ec54c",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0010",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        58,
+        27,
+        82,
+        42
+      ],
+      "10"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        815,
+        28,
+        929,
+        43
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "C3",
+      "caption",
+      [
+        66,
+        79,
+        304,
+        95
+      ],
+      "**Table 6** Twelve-lead ECG during VT"
+    ],
+    [
+      "C4",
+      "table",
+      [
+        64,
+        100,
+        912,
+        503
+      ],
+      "<table>\n<thead>\n<tr>\n<th>ECG during VT</th>\n<th>Description</th>\n<th>Suggestive cause of ES/site of origin</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>TdP</td>\n<td>PVT with 'QRS twisting'</td>\n<td>Acquired or congenital LQT</td>\n</tr>\n<tr>\n<td>PVT</td>\n<td>VT with continually changing QRS morphology</td>\n<td>Acute ischaemia, primary electrical disease (BrS, SQT, IVF, CPVT, ERS)</td>\n</tr>\n<tr>\n<td>Bidirectional VT</td>\n<td>Alternating QRS morphology (beat-to-beat)</td>\n<td>CPVT, digitalis intoxication, Andersen–Tawil syndrome</td>\n</tr>\n<tr>\n<td>LBBB-like and inferior axis<sup>a</sup></td>\n<td></td>\n<td>ARVC, idiopathic VT from the RVOT (normal heart)</td>\n</tr>\n<tr>\n<td>RBBB-like VT with left superior axis (LAH-like, less frequently right inferior axis LPH-like)<sup>83</sup></td>\n<td>Narrow QRS (100–140 ms), short RS interval (onset of R wave to nadir of S wave of 60–80 ms), <math>r &lt; r'</math> in V1</td>\n<td>Left ventricular fascicular VT (usually normal heart)</td>\n</tr>\n<tr>\n<td></td>\n<td>QRS broad (<math>\\geq 150</math> ms), absence of <math>rsR'</math> in V1</td>\n<td>Papillary muscle VT</td>\n</tr>\n<tr>\n<td></td>\n<td>QRS broad (<math>\\geq 155</math> ms), <math>R \\geq s</math> in V5, may be positive QRS concordance</td>\n<td>Peri-mitral VT</td>\n</tr>\n<tr>\n<td>Fast (<math>&gt;200</math> b.p.m.) LBBB-like VT, with rapid downstroke of S wave in the anterior precordial leads, QRS during sinus rhythm (usually broad) may be identical to QRS during<sup>a</sup> VT<sup>84,85</sup></td>\n<td>Short QRS onset—the R-wave peak time (R-wave peak time) and fast downstroke of S wave in V1–V2</td>\n<td>Bundle branch re-entrant tachycardia (SHD)</td>\n</tr>\n<tr>\n<td>RBBB-like VT with pseudo-delta wave and broad RS interval,<sup>4</sup> absence of q waves in inferior leads and presence in Lead<sup>a</sup> I<sup>86–88</sup></td>\n<td>Pseudo-delta wave <math>\\geq 34</math> ms (interval from the earliest ventricular activation to the earliest fast deflection in any precordial lead)<br/>R-wave peak time in V2 <math>\\geq 85</math> ms<br/>Shortest RS complex <math>\\geq 121</math> ms (in any precordial lead)</td>\n<td>VT with epicardial origin (SHD)</td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        66,
+        510,
+        850,
+        523
+      ],
+      "<p><sup>a</sup>LBBB-like pattern is characterized by a negative net amplitude of QRS complexes in leads V1 and/or V2 and RBBB-like by a positive net QRS amplitude in these leads.</p>"
+    ],
+    [
+      "C6",
+      "text",
+      [
+        66,
+        521,
+        920,
+        568
+      ],
+      "ARVC, arrhythmogenic right ventricular cardiomyopathy; BrS, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; ERS, early repolarization syndrome; IVF, idiopathic ventricular fibrillation; LAH, left anterior hemiblock; LBBB, left bundle branch block; LPH, left posterior hemiblock; LQT, long QT; PVT, polymorphic ventricular tachycardia; RBBB, right bundle branch block; RVOT, right ventricular outflow tract; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VT, ventricular tachycardia."
+    ],
+    [
+      "C7",
+      "text",
+      [
+        56,
+        600,
+        480,
+        628
+      ],
+      "provide important diagnostic information on circumstances that require prompt treatment."
+    ],
+    [
+      "C8",
+      "text",
+      [
+        56,
+        627,
+        482,
+        787
+      ],
+      "<p>Initial lab testing should also include serum troponin, even though following ES, the diagnostic performance of cardiac injury markers alone is limited. In general, VA, in particular, if poorly haemodynamically tolerated, can cause myocardial injury and may lead to an increase in these markers.<sup>93</sup> Therefore, troponin should be monitored sequentially and interpreted in the context of symptoms (angina pectoris), and ECG changes to identify and treat acute coronary syndrome (ACS). Toxicology screening for cocaine, alcohol, and other drugs may be appropriate in selected cases as abuse of those agents may lead to VA and even SCD.<sup>94,95</sup> According to ESC guidelines, blood should be collected for potential later analysis.<sup>1</sup></p>"
+    ],
+    [
+      "C9",
+      "section_header",
+      [
+        56,
+        794,
+        480,
+        824
+      ],
+      "### 8.1.5. Coronary angiogram, cardiac imaging, and additional diagnostic studies"
+    ],
+    [
+      "C10",
+      "text",
+      [
+        56,
+        824,
+        482,
+        933
+      ],
+      "<p>Transthoracic echocardiography (TTE) should be performed early to assess cardiac function, dimensions, and disease progression in patients with known cardiac disease and to identify SHD in those without prior history of cardiac disease. Urgent coronary angiography (CAG) is essential in case of STEMI or electrical instability with suspicion of ongoing myocardial ischaemia.<sup>96</sup> Of note, termination of incessant VT with intracoronary administration of radiographic contrast media, with subsequent haemodynamic</p>"
+    ],
+    [
+      "C11",
+      "text",
+      [
+        504,
+        600,
+        930,
+        721
+      ],
+      "<p>stabilization, has been reported.<sup>97</sup> If acute myocarditis is suspected, endomyocardial biopsy (EMB) is the gold standard for the diagnosis, which has important implications in cases of, e.g. giant cell myocarditis.<sup>98</sup> 18F-fluorodeoxyglucose positron emission tomography can be useful in diagnosing arrhythmic myocarditis or cardiac sarcoidosis (CS), particularly when cardiac magnetic resonance (CMR) is contraindicated and is unsuitable because of irregular rhythm or ICD-related artefacts or when there is a diagnostic mismatch between CMR and EMB.<sup>99,100</sup></p>"
+    ],
+    [
+      "C12",
+      "section_header",
+      [
+        504,
+        737,
+        661,
+        756
+      ],
+      "## 8.2. Treatment"
+    ],
+    [
+      "C13",
+      "section_header",
+      [
+        504,
+        756,
+        890,
+        772
+      ],
+      "### 8.2.1. Electrical storm with haemodynamic instability"
+    ],
+    [
+      "C14",
+      "text",
+      [
+        504,
+        771,
+        930,
+        906
+      ],
+      "<p>In case of haemodynamic instability, initiation of immediate ACLS is indicated.<sup>1,102</sup> Unstable patients need to be managed by an interdisciplinary team, including a cardiologist with expertise in cardiac electrophysiology and cardiac implantable devices, an anaesthesiologist or intensive care specialist, and, in selected cases, a HF specialist or a cardiac surgeon. Patients may be haemodynamically unstable because of frequent episodes of VT or incessant VT with haemodynamic compromise. Haemodynamical instability may also persist after VT termination due to a delayed recovery after long episodes of VT and/or several ICD shocks or CVs, in particular in patients with poor cardiac function.</p>"
+    ],
+    [
+      "C15",
+      "text",
+      [
+        504,
+        904,
+        930,
+        933
+      ],
+      "Patients with ES and ongoing haemodynamically unstable VT or VF should be managed according to the general principles of ACLS"
+    ],
+    [
+      "C16",
+      "page_footer",
+      [
+        952,
+        222,
+        973,
+        771
+      ],
+      "Downloaded from https://academic.oup.com/eurheart/article/26/4/leuaa049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "page_number",
+      [
+        61,
+        30,
+        83,
+        43
+      ],
+      "10"
+    ],
+    [
+      "M2",
+      "header",
+      [
+        824,
+        31,
+        930,
+        45
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "M3",
+      "table_caption",
+      [
+        69,
+        82,
+        307,
+        97
+      ],
+      "Table 6 Twelve-lead ECG during VT"
+    ],
+    [
+      "M4",
+      "table",
+      [
+        68,
+        103,
+        925,
+        506
+      ],
+      "<table><tr><td>ECG during VT</td><td>Description</td><td>Suggestive cause of ES/site of origin</td></tr><tr><td>TdP</td><td>PVT with 'QRS twisting'</td><td>Acquired or congenital LQT</td></tr><tr><td>PVT</td><td>VT with continually changing QRS morphology</td><td>Acute ischaemia, primary electrical disease (BrS, SQT, IVF, CPVT, ERS)</td></tr><tr><td>Bidirectional VT</td><td>Alternating QRS morphology (beat-to-beat)</td><td>CPVT, digitalis intoxication, Andersen-Tawil syndrome</td></tr><tr><td>LBBB-like and inferior axis\\( ^{a} \\)</td><td></td><td>ARVC, idiopathic VT from the RVOT (normal heart)</td></tr><tr><td rowspan=\"3\">RBBB-like VT with left superior axis (LAH-like, less frequently right inferior axis LPH-like\\( ^{a} \\))\\( ^{83} \\)</td><td>Narrow QRS (100-140 ms), short RS interval (onset of R wave to nadir of S wave of 60-80 ms), r &lt; R' in V1</td><td>Left ventricular fascicular VT (usually normal heart)</td></tr><tr><td>QRS broad (≥150 ms), absence of rsR' in V1</td><td>Papillary muscle VT</td></tr><tr><td>QRS broad (≥155 ms), R ≥ s in V5, may be positive QRS concordance</td><td>Peri-mitral VT</td></tr><tr><td>Fast (&gt;200 b.p.m.) LBBB-like VT, with rapid downstroke of S wave in the anterior precordial leads, QRS during sinus rhythm (usually broad) may be identical to QRS during\\( ^{a} \\) VT\\( ^{84,85} \\)</td><td>Short QRS onset—the R-wave peak time (R-wave peak time) and fast downstroke of S wave in V1-V2</td><td>Bundle branch re-entrant tachycardia (SHD)</td></tr><tr><td>RBBB-like VT with pseudo-delta wave and broad RS interval,\\( ^{4} \\)absence of q waves in inferior leads and presence in Lead\\( ^{a} \\) \\( ^{86-88} \\)</td><td>Pseudo-delta wave ≥34 ms (interval from the earliest ventricular activation to the earliest fast deflection in any precordial lead)R-wave peak time in V2 ≥85 msShortest RS complex ≥121 ms (in any precordial lead)</td><td>VT with epicardial origin (SHD)</td></tr></table>"
+    ],
+    [
+      "M5",
+      "table_footnote",
+      [
+        66,
+        512,
+        923,
+        571
+      ],
+      "\\( ^{a} \\) LBBB-like pattern is characterized by a negative net amplitude of QRS complexes in leads V1 and/or V2 and RBBB-like by a positive net QRS amplitude in these leads. ARVC, arrhythmogenic right ventricular cardiomyopathy; BrS, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; ERS, early repolarization syndrome; IVF, idiopathic ventricular fibrillation; LAH, left anterior hemiblock; LBBB, left bundle branch block; LPH, left posterior hemiblock; LQT, long QT; PVT, polymorphic ventricular tachycardia; RBBB, right bundle branch block; RVOT, right ventricular outflow tract; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VT, ventricular tachycardia."
+    ],
+    [
+      "M6",
+      "text",
+      [
+        57,
+        603,
+        482,
+        629
+      ],
+      "provide important diagnostic information on circumstances that require prompt treatment."
+    ],
+    [
+      "M7",
+      "text",
+      [
+        57,
+        630,
+        482,
+        789
+      ],
+      "Initial lab testing should also include serum troponin, even though following ES, the diagnostic performance of cardiac injury markers alone is limited. In general, VA, in particular, if poorly haemodynamically tolerated, can cause myocardial injury and may lead to an increase in these markers. \\( ^{93} \\)  Therefore, troponin should be monitored sequentially and interpreted in the context of symptoms (angina pectoris), and ECG changes to identify and treat acute coronary syndrome (ACS). Toxicology screening for cocaine, alcohol, and other drugs may be appropriate in selected cases as abuse of those agents may lead to VA and even SCD. \\( ^{94,95} \\)  According to ESC guidelines, blood should be collected for potential later analysis. \\( ^{1} \\)"
+    ],
+    [
+      "M8",
+      "title",
+      [
+        57,
+        798,
+        482,
+        826
+      ],
+      "8.1.5. Coronary angiogram, cardiac imaging, and additional diagnostic studies"
+    ],
+    [
+      "M9",
+      "text",
+      [
+        57,
+        828,
+        482,
+        935
+      ],
+      "Transthoracic echocardiography (TTE) should be performed early to assess cardiac function, dimensions, and disease progression in patients with known cardiac disease and to identify SHD in those without prior history of cardiac disease. Urgent coronary angiography (CAG) is essential in case of STEMI or electrical instability with suspicion of ongoing myocardial ischaemia. \\( ^{96} \\)  Of note, termination of incessant VT with intracoronary administration of radiographic contrast media, with subsequent haemodynamic"
+    ],
+    [
+      "M10",
+      "text",
+      [
+        504,
+        602,
+        931,
+        723
+      ],
+      "stabilization, has been reported. \\( ^{97} \\)  If acute myocarditis is suspected, endomyocardial biopsy (EMB) is the gold standard for the diagnosis, which has important implications in cases of, e.g. giant cell myocarditis. \\( ^{98} \\)  18F-fluorodeoxyglucose positron emission tomography can be useful in diagnosing arrhythmic myocarditis or cardiac sarcoidosis (CS), particularly when cardiac magnetic resonance (CMR) is contraindicated and is unsuitable because of irregular rhythm or ICD-related artefacts or when there is a diagnostic mismatch between CMR and EMB. \\( ^{99,100} \\)"
+    ],
+    [
+      "M11",
+      "title",
+      [
+        505,
+        742,
+        663,
+        757
+      ],
+      "8.2. Treatment"
+    ],
+    [
+      "M12",
+      "title",
+      [
+        505,
+        760,
+        890,
+        774
+      ],
+      "8.2.1. Electrical storm with haemodynamic instability"
+    ],
+    [
+      "M13",
+      "text",
+      [
+        504,
+        775,
+        931,
+        907
+      ],
+      "In case of haemodynamic instability, initiation of immediate ACLS is indicated. \\( ^{[1,109]} \\)  Unstable patients need to be managed by an interdisciplinary team, including a cardiologist with expertise in cardiac electrophysiology and cardiac implantable devices, an anaesthesiologist or intensive care specialist, and, in selected cases, a HF specialist or a cardiac surgeon. Patients may be haemodynamically unstable because of frequent episodes of VT or incessant VT with haemodynamic compromise. Haemodynamical instability may also persist after VT termination due to a delayed recovery after long episodes of VT and/or several ICD shocks or CVs, in particular in patients with poor cardiac function."
+    ],
+    [
+      "M14",
+      "text",
+      [
+        505,
+        908,
+        931,
+        935
+      ],
+      "Patients with ES and ongoing haemodynamically unstable VT or VF should be managed according to the general principles of ACLS"
+    ],
+    [
+      "M15",
+      "aside_text",
+      [
+        955,
+        225,
+        976,
+        773
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "number",
+      [
+        60,
+        31,
+        84,
+        44
+      ],
+      "10"
+    ],
+    [
+      "P2",
+      "header",
+      [
+        823,
+        31,
+        930,
+        46
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "P3",
+      "figure_title",
+      [
+        68,
+        82,
+        307,
+        98
+      ],
+      "Table 6 Twelve-lead ECG during VT"
+    ],
+    [
+      "P4",
+      "table",
+      [
+        67,
+        97,
+        915,
+        505
+      ],
+      "<table><tr><td>ECG during VT</td><td>Description</td><td>Suggestive cause of ES/site of origin</td></tr><tr><td>TdP</td><td>PVT with 'QRS twisting'</td><td>Acquired or congenital LQT</td></tr><tr><td>PVT</td><td>VT with continually changing QRS morphology</td><td>Acute ischaemia, primary electrical disease (BrS, SQT, IVF, CPVT, ERS)</td></tr><tr><td>Bidirectional VT</td><td>Alternating QRS morphology (beat-to-beat)</td><td>CPVT, digitalis intoxication, Andersen-Tawil syndrome</td></tr><tr><td>LBBB-like and inferior axis\\(^{{a}}\\)</td><td></td><td>ARVC, idiopathic VT from the RVOT (normal heart)</td></tr><tr><td>RBBB-like VT with left superior axis (LAH-like, less frequently right inferior axis LPH-like)\\(^{{83}}\\)</td><td>Narrow QRS (100–140 ms), short RS interval (onset of R wave to nadir of S wave of 60–80 ms), \\(r &lt; R'\\) in V1\\nQRS broad (\\(\\ge 150\\) ms), absence of rsR' in V1\\nQRS broad (\\(\\ge 155\\) ms), \\(R \\ge s\\) in V5, may be positive QRS concordance</td><td>Left ventricular fascicular VT (usually normal heart)</td></tr><tr><td>Fast (&gt;200 b.p.m.) LBBB-like VT, with rapid downstroke of S wave in the anterior precordial leads, QRS during sinus rhythm (usually broad) may be identical to QRS during\\(^{{a}}\\) VT\\(^{{84,85}}\\)</td><td>Short QRS onset—the R-wave peak time (R-wave peak time) and fast downstroke of S wave in V1–V2</td><td>Bundle branch re-entrant tachycardia (SHD)</td></tr><tr><td>RBBB-like VT with pseudo-delta wave and broad RS interval,\\(^{{4}}\\) absence of q waves in inferior leads and presence in Lead\\(^{{a}}\\) I\\(^{{86–88}}\\)</td><td>Pseudo-delta wave \\(\\ge 34\\) ms (interval from the earliest ventricular activation to the earliest fast deflection in any precordial lead)\\nR-wave peak time in V2 \\(\\ge 85\\) ms\\nShortest RS complex \\(\\ge 121\\) ms (in any precordial lead)</td><td>VT with epicardial origin (SHD)</td></tr></table>"
+    ],
+    [
+      "P5",
+      "vision_footnote",
+      [
+        68,
+        512,
+        855,
+        527
+      ],
+      "\\(^{a}\\)LBBB-like pattern is characterized by a negative net amplitude of QRS complexes in leads V1 and/or V2 and RBBB-like by a positive net QRS amplitude in these leads."
+    ],
+    [
+      "P6",
+      "vision_footnote",
+      [
+        66,
+        514,
+        923,
+        572
+      ],
+      "\\(^{a}\\)LBBB-like pattern is characterized by a negative net amplitude of QRS complexes in leads V1 and/or V2 and RBBB-like by a positive net QRS amplitude in these leads. ARVC, arrhythmogenic right ventricular cardiomyopathy; BrS, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; ERS, early repolarization syndrome; IVF, idiopathic ventricular fibrillation; LAH, left anterior hemiblock; LBBB, left bundle branch block; LPH, left posterior hemiblock; LQT, long QT; PVT, polymorphic ventricular tachycardia; RBBB, right bundle branch block; RVOT, right ventricular outflow tract; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VT, ventricular tachycardia."
+    ],
+    [
+      "P7",
+      "text",
+      [
+        57,
+        604,
+        483,
+        630
+      ],
+      "provide important diagnostic information on circumstances that require prompt treatment."
+    ],
+    [
+      "P8",
+      "text",
+      [
+        57,
+        631,
+        484,
+        789
+      ],
+      "Initial lab testing should also include serum troponin, even though following ES, the diagnostic performance of cardiac injury markers alone is limited. In general, VA, in particular, if poorly haemodynamically tolerated, can cause myocardial injury and may lead to an increase in these markers.\\(^{93}\\) Therefore, troponin should be monitored sequentially and interpreted in the context of symptoms (angina pectoris), and ECG changes to identify and treat acute coronary syndrome (ACS). Toxicology screening for cocaine, alcohol, and other drugs may be appropriate in selected cases as abuse of those agents may lead to VA and even SCD.\\(^{94,95}\\) According to ESC guidelines, blood should be collected for potential later analysis.\\(^{1}\\)"
+    ],
+    [
+      "P9",
+      "paragraph_title",
+      [
+        57,
+        799,
+        482,
+        827
+      ],
+      "8.1.5. Coronary angiogram, cardiac imaging, and additional diagnostic studies"
+    ],
+    [
+      "P10",
+      "text",
+      [
+        56,
+        829,
+        484,
+        937
+      ],
+      "Transthoracic echocardiography (TTE) should be performed early to assess cardiac function, dimensions, and disease progression in patients with known cardiac disease and to identify SHD in those without prior history of cardiac disease. Urgent coronary angiography (CAG) is essential in case of STEMI or electrical instability with suspicion of ongoing myocardial ischaemia.\\(^{96}\\) Of note, termination of incessant VT with intracoronary administration of radiographic contrast media, with subsequent haemodynamic"
+    ],
+    [
+      "P11",
+      "text",
+      [
+        505,
+        603,
+        932,
+        724
+      ],
+      "stabilization, has been reported.\\(^{97}\\) If acute myocarditis is suspected, endomyocardial biopsy (EMB) is the gold standard for the diagnosis, which has important implications in cases of, e.g. giant cell myocarditis.\\(^{98}\\) 18F-fluorodeoxyglucose positron emission tomography can be useful in diagnosing arrhythmic myocarditis or cardiac sarcoidosis (CS), particularly when cardiac magnetic resonance (CMR) is contraindicated and is unsuitable because of irregular rhythm or ICD-related artefacts or when there is a diagnostic mismatch between CMR and EMB.\\(^{99,100}\\)"
+    ],
+    [
+      "P12",
+      "paragraph_title",
+      [
+        506,
+        743,
+        664,
+        759
+      ],
+      "8.2. Treatment"
+    ],
+    [
+      "P13",
+      "paragraph_title",
+      [
+        505,
+        761,
+        892,
+        774
+      ],
+      "8.2.1. Electrical storm with haemodynamic instability"
+    ],
+    [
+      "P14",
+      "text",
+      [
+        505,
+        776,
+        933,
+        909
+      ],
+      "In case of haemodynamic instability, initiation of immediate ACLS is indicated.\\(^{1,109}\\) Unstable patients need to be managed by an interdisciplinary team, including a cardiologist with expertise in cardiac electrophysiology and cardiac implantable devices, an anaesthesiologist or intensive care specialist, and, in selected cases, a HF specialist or a cardiac surgeon. Patients may be haemodynamically unstable because of frequent episodes of VT or incessant VT with haemodynamic compromise. Haemodynamical instability may also persist after VT termination due to a delayed recovery after long episodes of VT and/or several ICD shocks or CVs, in particular in patients with poor cardiac function."
+    ],
+    [
+      "P15",
+      "text",
+      [
+        505,
+        909,
+        933,
+        936
+      ],
+      "Patients with ES and ongoing haemodynamically unstable VT or VF should be managed according to the general principles of ACLS"
+    ],
+    [
+      "P16",
+      "aside_text",
+      [
+        956,
+        225,
+        975,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ]
+  ]
+}

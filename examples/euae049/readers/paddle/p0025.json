@@ -1,0 +1,61 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0025",
+  "image_sha256": "00b6124e8e94f07d1db8ae76825c61e92676acb4d59f8dcd070b5694c4fd6a1c",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        75,
+        45,
+        412,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.83197,
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1009,
+        44,
+        1033,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.75777,
+      "text": "25",
+      "type": "number"
+    },
+    {
+      "box": [
+        163,
+        124,
+        1024,
+        1360
+      ],
+      "finish": "stop",
+      "score": 0.91279,
+      "text": "<fcel>Chronic treatment<lcel><lcel><lcel><lcel><lcel><lcel><lcel><lcel><lcel><nl><fcel>Vaughan Williams class<fcel>Drug<fcel>Channels effected<fcel>Dose (p.o.)<fcel>Half-life<fcel>Metabolism<fcel>Specific use<fcel>Adverse effect<fcel>Monitoring<fcel>Counter indications/warnings<nl><fcel>Class II<fcel>Metoprolol<fcel>\\(\\beta_1\\)receptor<fcel>25–400mg<fcel>Tartarate: 3–4 h Succinate: 3–7 h<fcel>Hepatic<fcel>VT, PVCs<fcel>Bradycardia, AV block, hypotension, nausea, dizziness<fcel>Heart rate, blood pressure<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis<nl><ucel><fcel>Propranolol<fcel>Non-selective BB<fcel>80–320 mg<fcel>3–6 h<fcel>Hepatic<fcel>VT, PVCs, LQTS<fcel>Bradycardia, AV block, hypotension, nausea, dizziness bronchospasm<ecel><fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis<nl><ucel><fcel>Nadolol<fcel>Non-selective BB<fcel>40–120 mg<fcel>20–24 h<fcel>Renal<fcel>VT, PVC, LQTS, CPVT<fcel>Bradycardia, AV block, hypotension, nausea, dizziness, bronchospasm<ecel><fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis<nl><fcel>Class III<fcel>Amiodarone<fcel>\\(I_{100}\\), \\(I_{C30}\\), \\(I_{C31}\\), \\(I_{C45}\\), \\(I_{C50}\\), \\(\\alpha\\), \\(\\beta\\)<fcel>200–400 mg Loading dose: 600–1200 mg/24 h 8–10 days<fcel>4–14 weeks<fcel>Hepatic<fcel>VT, VF, PVCs<fcel>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis<fcel>Heart rate, blood pressure, ECG (QT interval), hepatic function<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock<nl><ucel><fcel>Sotalol<fcel>\\(I_{C50}\\), \\(\\beta\\)<fcel>160–640 mg<fcel>12 h<fcel>Renal<fcel>VT, VF, PVCs<fcel>Bradycardia, AV block, QT prolongation, TdP, hypotension, nausea, dizziness, bronchospasm<fcel>Heart rate, blood pressure, ECG (QT interval)<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock<nl><fcel>Class IV<fcel>Verapamil<fcel>\\(I_{C50}\\)<fcel>120–480 mg<fcel>3–7 h<ecel><fcel>Fascicular VT<fcel>Bradycardia, AV block, negative inotrope, hypotension<fcel>Heart rate, blood pressure, hepatic function<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        978,
+        121,
+        1024,
+        1373
+      ],
+      "finish": "stop",
+      "score": 0.6372,
+      "text": "BB, beta-blocker; BrS, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; HF, heart failure; IVF, idiopathic ventricular fibrillation; LQT, long QT; LQTS, LQT syndrome; PVC, premature ventricular complex; QTc, corrected QT; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia.",
+      "type": "vision_footnote"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

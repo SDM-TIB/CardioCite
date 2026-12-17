@@ -1,0 +1,673 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0032",
+  "image_sha256": "ff60bad2f65228197f31604c070e52378fd03cdc3f3d4b90878e775b07dab165",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        67,
+        46,
+        92,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.77881,
+      "text": "32",
+      "type": "number"
+    },
+    {
+      "box": [
+        906,
+        47,
+        1022,
+        66
+      ],
+      "finish": "stop",
+      "score": 0.85983,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        67,
+        113,
+        531,
+        1352
+      ],
+      "finish": "stop",
+      "score": 0.96908,
+      "text": "141. Martins RP, Urien JM, Barbarot N, Rieul G, Sellal JM, Borella L et al. Effectiveness of deep sedation for patients with intractable electrical storm refractory to antiarrhythmic drugs. Circulation 2020;142:1599–601.\n142. Muser D, Santangeli P, Liang JJ. Management of ventricular tachycardia storm in patients with structural heart disease. World J Cardiol 2017;9:521–30.\n143. Mulpuru SK, Patel DV, Wilbur SL, Vasavada BC, Furqan T. Electrical storm and termination with propofol therapy: a case report. Int J Cardiol 2008;128:e6–8.\n144. Ebert TJ, Muzi M, Berens R, Goff D, Kampine JP. Sympathetic responses to induction of anesthesia in humans with propofol or etomidate. Anesthesiology 1992;76:725–33.\n145. Smith H, Sinson G, Varelas P. Vasopressors and propofol infusion syndrome in severe head trauma. Neurocrit Care 2009;10:166–72.\n146. Sakabe M, Fujiki A, Inoue H. Propofol induced marked prolongation of QT interval in a patient with acute myocardial infarction. Anesthesiology 2002;97:265–6.\n147. Mandel JE, Hutchinson MD, Marchlinski FE. Remifentanil-midazolam sedation provides hemodynamic stability and comfort during epicardial ablation of ventricular tachycardia. J Cardiovasc Electrophysiol 2011;22:464–6.\n148. Zhong Q, Kumar A, Deshmukh A, Bennett C. Dexmedetomidine reduces incidences of ventricular arrhythmias in adult patients: a meta-analysis. Cardiol Res Pract 2022;2022:5158362.\n149. Chatzidou S, Kontogiannis C, Tsilimigras DI, Georgiopoulos G, Kosmopoulos M, Papadopoulou E et al. Propranolol versus metoprolol for treatment of electrical storm in patients with implantable cardioverter-defibrillator. J Am Coll Cardiol 2018;71:1897–906.\n150. Viskin S, Chorin E, Viskin D, Hochstadt A, Halkin A, Tovia-Brodie O et al. Quinidine-responsive polymorphic ventricular tachycardia in patients with coronary heart disease. Circulation 2019;139:2304–14.\n151. Viskin S, Hochstadt A, Chorin E, Viskin D, Havakuk O, Khoury S et al. Quinidine-responsive out-of-hospital polymorphic ventricular tachycardia in patients with coronary heart disease. Europace 2020;22:265–73.\n152. Ikeda T, Shiga T, Shimizu W, Kingawa K, Sakamoto A, Nagai R et al. Efficacy and safety of the ultra-short-acting beta1-selective blocker landiolol in patients with recurrent hemodynamically unstable ventricular tachyarrhythmias—outcomes of J-Land II study. Circ J 2019;83:1456–62.\n153. Miwa Y, Ikeda T, Mera H, Miyakoshi M, Hoshida K, Yanagisawa R et al. Effects of landiolol, an ultra-short-acting beta1-selective blocker, on electrical storm refractory to class III antiarrhythmic drugs. Circ J 2010;74:856–63.\n154. Ortiz M, Martin A, Arribas F, Coll-Vinent B, Del Arco C, Peinado R et al. Randomized comparison of intravenous procainamide vs. intravenous amiodarone for the acute treatment of tolerated wide QRS tachycardia: the PROCAMIO study. Eur Heart J 2017;38:1329–35.\n155. Kerin NZ, Blevins RD, Frumin H, Faitel K, Rubenfire M. Intravenous and oral loading versus oral loading alone with amiodarone for chronic refractory ventricular arrhythmias. Am J Cardiol 1985;55:89–91.\n156. Gorgels AP, van den Dool A, Hofs A, Mulleneers R, Smeets JL, Vos MA et al. Comparison of procainamide and lidocaine in terminating sustained monomorphic ventricular tachycardia. Am J Cardiol 1996;78:43–6.\n157. Ho DS, Zecchin RP, Richards DA, Uther JB, Ross DL. Double-blind trial of lignocaine versus sotalol for acute termination of spontaneous sustained ventricular tachycardia. Lancet 1994;344:18–23.\n158. Lie KI, Wellens HJ, van Capelle FJ, Durrer D. Lidocaine in the prevention of primary ventricular fibrillation. A double-blind, randomized study of 212 consecutive patients. N Engl J Med 1974;291:1324–6.\n159. Marti-Carvajal AJ, Simancas-Racines D, Anand V, Bangdiwala S. Prophylactic lidocaine for myocardial infarction. Cochrane Database Syst Rev 2015;2015:CD008553.\n160. Tsuboi M, Chiba S. Effects of lidocaine on isolated, blood-perfused ventricular contractility in the dog. Heart Vessels 1999;14:289–94.\n161. Antzelevitch C, Burashnikov A, Sicouri S, Belardinelli L. Electrophysiologic basis for the antiarrhythmic actions of ranolazine. Heart Rhythm 2011;8:1281–90.\n162. Zareba W, Daubert JP, Beck CA, Huang DT, Alexis JD, Brown MW et al. Ranolazine in high-risk patients with implanted cardioverter-defibrillators: the RAID trial. J Am Coll Cardiol 2018;72:636–45.\n163. Greene M, Newman D, Geist M, Paquette M, Heng D, Dorian P. Is electrical storm in ICD patients the sign of a dying heart? Outcome of patients with clusters of ventricular tachyarhythmias. Europace 2000;2:263–9.\n164. Ohgo T, Okamura H, Noda T, Satomi K, Suyama K, Kurita T et al. Acute and chronic management in patients with Brugada syndrome associated with electrical storm of ventricular fibrillation. Heart Rhythm 2007;4:695–700.\n165. Ten Sande JN, Postema PG, Boekholdt SM, Tan HL, van der Heijden JF, de Groot NM et al. Detailed characterization of familial idiopathic ventricular fibrillation linked to the DPP6 locus. Heart Rhythm 2016;13:905–12.\n166. Watanabe A, Fukushima Kusano K, Morita H, Miura D, Sumida W, Hiramatsu S et al. Low-dose isoproterenol for repetitive ventricular arrhythmia in patients with Brugada syndrome. Eur Heart J 2006;27:1579–83.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        66,
+        110,
+        531,
+        159
+      ],
+      "finish": "stop",
+      "score": 0.95955,
+      "text": "141. Martins RP, Urien JM, Barbarot N, Rieul G, Sellal JM, Borella L et al. Effectiveness of deep sedation for patients with intractable electrical storm refractory to antiarrhythmic drugs. Circulation 2020;142:1599–601.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        66,
+        162,
+        530,
+        194
+      ],
+      "finish": "stop",
+      "score": 0.94788,
+      "text": "142. Muser D, Santangeli P, Liang JJ. Management of ventricular tachycardia storm in patients with structural heart disease. World J Cardiol 2017;9:521–30.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        196,
+        529,
+        228
+      ],
+      "finish": "stop",
+      "score": 0.9369,
+      "text": "143. Mulpuru SK, Patel DV, Wilbur SL, Vasavada BC, Furqan T. Electrical storm and termination with propofol therapy: a case report. Int J Cardiol 2008;128:e6–8.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        230,
+        530,
+        262
+      ],
+      "finish": "stop",
+      "score": 0.9341,
+      "text": "144. Ebert TJ, Muzi M, Berens R, Goff D, Kampine JP. Sympathetic responses to induction of anesthesia in humans with propofol or etomidate. Anesthesiology 1992;76:725–33.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        263,
+        529,
+        295
+      ],
+      "finish": "stop",
+      "score": 0.91926,
+      "text": "145. Smith H, Sinson G, Varelas P. Vasopressors and propofol infusion syndrome in severe head trauma. Neurocrit Care 2009;10:166–72.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        298,
+        530,
+        330
+      ],
+      "finish": "stop",
+      "score": 0.92938,
+      "text": "146. Sakabe M, Fujiki A, Inoue H. Propofol induced marked prolongation of QT interval in a patient with acute myocardial infarction. Anesthesiology 2002;97:265–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        331,
+        530,
+        380
+      ],
+      "finish": "stop",
+      "score": 0.94762,
+      "text": "147. Mandel JE, Hutchinson MD, Marchlinski FE. Remifentanil-midazolam sedation provides hemodynamic stability and comfort during epicardial ablation of ventricular tachycardia. J Cardiovasc Electrophysiol 2011;22:464–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        381,
+        530,
+        430
+      ],
+      "finish": "stop",
+      "score": 0.94415,
+      "text": "148. Zhong Q, Kumar A, Deshmukh A, Bennett C. Dexmedetomidine reduces incidences of ventricular arrhythmias in adult patients: a meta-analysis. Cardiol Res Pract 2022;2022:5158362.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        68,
+        433,
+        530,
+        498
+      ],
+      "finish": "stop",
+      "score": 0.95536,
+      "text": "149. Chatzidou S, Kontogiannis C, Tsilimigras DI, Georgiopoulos G, Kosmopoulos M, Papadopoulou E et al. Propranolol versus metoprolol for treatment of electrical storm in patients with implantable cardioverter-defibrillator. J Am Coll Cardiol 2018;71:1897–906.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        501,
+        530,
+        551
+      ],
+      "finish": "stop",
+      "score": 0.95102,
+      "text": "150. Viskin S, Chorin E, Viskin D, Hochstadt A, Halkin A, Tovia-Brodie O et al. Quinidine-responsive polymorphic ventricular tachycardia in patients with coronary heart disease. Circulation 2019;139:2304–14.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        552,
+        531,
+        601
+      ],
+      "finish": "stop",
+      "score": 0.95099,
+      "text": "151. Viskin S, Hochstadt A, Chorin E, Viskin D, Havakuk O, Khoury S et al. Quinidine-responsive out-of-hospital polymorphic ventricular tachycardia in patients with coronary heart disease. Europace 2020;22:265–73.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        68,
+        603,
+        530,
+        669
+      ],
+      "finish": "stop",
+      "score": 0.9664,
+      "text": "152. Ikeda T, Shiga T, Shimizu W, Kinugawa K, Sakamoto A, Nagai R et al. Efficacy and safety of the ultra-short-acting beta1-selective blocker landiolol in patients with recurrent hemodynamically unstable ventricular tachyarrhythmias- outcomes of J-Land II study. Circ J 2019;83:1456–62.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        672,
+        530,
+        721
+      ],
+      "finish": "stop",
+      "score": 0.95792,
+      "text": "153. Miwa Y, Ikeda T, Mera H, Miyakoshi M, Hoshida K, Yanagisawa R et al. Effects of land-\niolol, an ultra-short-acting beta1-selective blocker, on electrical storm refractory to\nclass III antiarrhythmic drugs. Circ J 2010;74:856–63.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        68,
+        723,
+        530,
+        788
+      ],
+      "finish": "stop",
+      "score": 0.96464,
+      "text": "154. Ortiz M, Martin A, Arribas F, Coll-Vinent B, Del Arco C, Peinado R et al. Randomized comparison of intravenous procainamide vs. intravenous amiodarone for the acute treatment of tolerated wide QRS tachycardia: the PROCAMIO study. Eur Heart J 2017;38:1329–35.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        791,
+        530,
+        840
+      ],
+      "finish": "stop",
+      "score": 0.95421,
+      "text": "155. Kerin NZ, Blevins RD, Frumin H, Faitel K, Rubenfire M. Intravenous and oral loading versus oral loading alone with amiodarone for chronic refractory ventricular arrhythmias. Am J Cardiol 1985;55:89–91.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        68,
+        843,
+        529,
+        891
+      ],
+      "finish": "stop",
+      "score": 0.94928,
+      "text": "156. Gorgels AP, van den Dool A, Hofs A, Mulleneers R, Smeets JL, Vos MA et al. Comparison of procainamide and lidocaine in terminating sustained monomorphic ventricular tachycardia. Am J Cardiol 1996;78:43–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        893,
+        529,
+        942
+      ],
+      "finish": "stop",
+      "score": 0.94615,
+      "text": "157. Ho DS, Zecchin RP, Richards DA, Uther JB, Ross DL. Double-blind trial of lignocaine versus sotalol for acute termination of spontaneous sustained ventricular tachycardia. Lancet 1994;344:18–23.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        68,
+        944,
+        529,
+        993
+      ],
+      "finish": "stop",
+      "score": 0.95309,
+      "text": "158. Lie KI, Wellens HJ, van Capelle FJ, Durrer D. Lidocaine in the prevention of primary ventricular fibrillation. A double-blind, randomized study of 212 consecutive patients. N Engl J Med 1974;291:1324–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        66,
+        995,
+        529,
+        1028
+      ],
+      "finish": "stop",
+      "score": 0.92981,
+      "text": "159. Marti-Carvajal AJ, Simancas-Racines D, Anand V, Bangdiwala S. Prophylactic lidocaine for myocardial infarction. Cochrane Database Syst Rev 2015;2015:CD008553.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        68,
+        1030,
+        529,
+        1061
+      ],
+      "finish": "stop",
+      "score": 0.92441,
+      "text": "160. Tsuboi M, Chiba S. Effects of lidocaine on isolated, blood-perfused ventricular contractility in the dog. Heart Vessels 1999;14:289–94.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        1063,
+        530,
+        1094
+      ],
+      "finish": "stop",
+      "score": 0.91778,
+      "text": "161. Antzelevitch C, Burashnikov A, Sicouri S, Belardinelli L. Electrophysiologic basis for the antiarrhythmic actions of ranolazine. Heart Rhythm 2011;8:1281–90.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        1096,
+        530,
+        1145
+      ],
+      "finish": "stop",
+      "score": 0.94496,
+      "text": "162. Zareba W, Daubert JP, Beck CA, Huang DT, Alexis JD, Brown MW et al. Ranolazine in high-risk patients with implanted cardioverter-defibrillators: the RAID trial. J Am Coll Cardiol 2018;72:636–45.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        1148,
+        530,
+        1197
+      ],
+      "finish": "stop",
+      "score": 0.95304,
+      "text": "163. Greene M, Newman D, Geist M, Paquette M, Heng D, Dorian P. Is electrical storm in ICD patients the sign of a dying heart? Outcome of patients with clusters of ventricular tachyarrhythmias. Europace 2000;2:263–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        111,
+        1023,
+        1344
+      ],
+      "finish": "stop",
+      "score": 0.95456,
+      "text": "167. Furniss G. Isoprenaline and quinidine to calm Brugada VF storm. BMJ Case Rep 2012; 2012:bcr0420114156.\n168. Jongman JK, Jepkes-Bruin N, Ramdat Misier AR, Beukema WP, Delnoy PP, Oude Lutttikhuis H et al. Electrical storms in Brugada syndrome successfully treated with isoproterenol infusion and quinidine orally. Neth Heart J 2007;15:151–5.\n169. Maury P, Couderc P, Delay M, Boveda S, Brugada J. Electrical storm in Brugada syndrome successfully treated using isoprenaline. Europace 2004;6:130–3.\n170. Mok NS, Chan NY, Chiu AC. Successful use of quinidine in treatment of electrical storm in Brugada syndrome. Pacing Clin Electrophysiol 2004;27:821–3.\n171. Pellegrino PL, Di Biase M, Brunetti ND. Quinidine for the management of electrical storm in an old patient with Brugada syndrome and syncope. Acta Cardiol 2013;68:201–3.\n172. Sharif-Kazemi MB, Emkanjoo Z, Tavoosi A, Kafi M, Kheirkhah J, Alizadeh A et al. Electrical storm in Brugada syndrome during pregnancy. Pacing Clin Electrophysiol 2011;34:e18–21.\n173. Bun SS, Maury P, Giustetto C, Deharo JC. Electrical storm in short-QT syndrome successfully treated with isoproterenol. J Cardiovasc Electrophysiol 2012;23:1028–30.\n174. Bellamy D, Nuthall G, Dalziel S, Skinner JR. Catecholaminergic polymorphic ventricular tachycardia: the cardiac arrest where epinephrine is contraindicated. Pediatr Crit Care Med 2019;20:262–8.\n175. Yannopoulos D, Bartos J, Raveendran G, Walser E, Connett J, Murray TA et al. Advanced reperfusion strategies for patients with out-of-hospital cardiac arrest and refractory ventricular fibrillation (ARREST): a phase 2, single centre, open-label, randomised controlled trial. Lancet 2020;396:1807–16.\n176. Belohlavek J, Smalcova J, Rob D, Franek O, Smid O, Pokorna M et al. Effect of intra-arrest transport, extracorporeal cardiopulmonary resuscitation, and immediate invasive assessment and treatment on functional neurologic outcome in refractory out-of-hospital cardiac arrest: a randomized clinical trial. JAMA 2022;327:737–47.\n177. Suverein MM, Delnoij TSR, Lorusso R, Brandon Bravo Bruinsma GJ, Otterspoor L, Elzo Kraemer CV et al. Early extracorporeal CPR for refractory out-of-hospital cardiac arrest. N Engl J Med 2023;388:299–309.\n178. Santangeli P, Muser D, Zado ES, Magnani S, Khetpal S, Hutchinson MD et al. Acute hemodynamic decompensation during catheter ablation of scar-related ventricular tachycardia: incidence, predictors, and impact on mortality. Circ Arrhythm Electrophysiol 2015;8:68–75.\n179. Chung FP, Liao YC, Lin YJ, Chang SL, Lo LW, Hu YF et al. Outcome of rescue ablation in patients with refractory ventricular electrical storm requiring mechanical circulation support. J Cardiovasc Electrophysiol 2020;31:9–17.\n180. Enriquez A, Liang J, Gentile J, Schaller RD, Supple GE, Frankel DS et al. Outcomes of rescue cardiopulmonary support for periprocedural acute hemodynamic decompensation in patients undergoing catheter ablation of electrical storm. Heart Rhythm 2018;15:75–80.\n181. Mathuria N, Wu G, Rojas-Delgado F, Shuraih M, Razavi M, Civitello A et al. Outcomes of pre-emptive and rescue use of percutaneous left ventricular assist device in patients with structural heart disease undergoing catheter ablation of ventricular tachycardia. J Interv Card Electrophysiol 2017;48:27–34.\n182. Muser D, Liang JJ, Castro SA, Hayashi T, Enriquez A, Troutman GS et al. Outcomes with prophylactic use of percutaneous left ventricular assist devices in high-risk patients undergoing catheter ablation of scar-related ventricular tachycardia: a propensity-score matched analysis. Heart Rhythm 2018;15:1500–6.\n183. Sroubek J, Vajapey R, Sipko JJ, Soltesz EG, Weiss AJ, Bhargava M et al. First-in-human experience with Impella 5.0/5.5 for high-risk patients with advanced heart failure undergoing VT ablation. J Am Coll Cardiol 2023;82:469–71.\n184. Luni FK, Zungsontiporn N, Farid T, Malik SA, Khan S, Daniels J et al. Percutaneous left ventricular assist device support during ablation of ventricular tachycardia: a meta-analysis of current evidence. J Cardiovasc Electrophysiol 2019;30:886–95.\n185. Tung R, Xue Y, Chen M, Jiang C, Shatz DY, Besser SA et al. First-line catheter ablation of monomorphic ventricular tachycardia in cardiomyopathy concurrent with defibrillator implantation: the PAUSE-SCD randomized trial. Circulation 2022;145:1839–49.\n186. Carbuicchio C, Santamaria M, Trevisi N, Maccabelli G, Giraldi F, Fassini G et al. Catheter ablation for the treatment of electrical storm in patients with implantable cardioverter-defibrillators: short- and long-term outcomes in a prospective single-center study. Circulation 2008;17:462–9.\n187. Jiménez Candil J, Castro JC, Hernández J, Fernández-Portales J, Durán M, Durán O et al. Timing of ablation and prognosis of patients with electrical storm and scar-related left ventricular dysfunction. Am J Cardiol 2020;136:87–93.\n188. Komatsu Y, Hocini M, Nogami A, Maury P, Peichl P, Iwasaki YK et al. Catheter ablation of refractory ventricular fibrillation storm after myocardial infarction. Circulation 2019;139:2315–25.\n189. Knecht S, Sacher F, Wright M, Hocini M, Nogami A, Arentz T et al. Long-term follow-up of idiopathic ventricular fibrillation ablation: a multicenter study. J Am Coll Cardiol 2009;54:522–8.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        67,
+        1198,
+        531,
+        1248
+      ],
+      "finish": "stop",
+      "score": 0.94954,
+      "text": "164. Ohgo T, Okamura H, Noda T, Satomi K, Suyama K, Kurita T et al. Acute and chronic management in patients with Brugada syndrome associated with electrical storm of ventricular fibrillation. Heart Rhythm 2007;4:695–700.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        1250,
+        530,
+        1298
+      ],
+      "finish": "stop",
+      "score": 0.95465,
+      "text": "165. Ten Sande JN, Postema PG, Boekholdt SM, Tan HL, van der Heijden JF, de Groot NM et al. Detailed characterization of familial idiopathic ventricular fibrillation linked to the DPP6 locus. Heart Rhythm 2016;13:905–12.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        67,
+        1301,
+        530,
+        1351
+      ],
+      "finish": "stop",
+      "score": 0.95893,
+      "text": "166. Watanabe A, Fukushima Kusano K, Morita H, Miura D, Sumida W, Hiramatsu S et al. Low-dose isoproterenol for repetitive ventricular arrhythmia in patients with Brugada syndrome. Eur Heart J 2006;27:1579–83.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        110,
+        1023,
+        143
+      ],
+      "finish": "stop",
+      "score": 0.94491,
+      "text": "167. Furniss G. Isoprenaline and quinidine to calm Brugada VF storm. BMJ Case Rep 2012;2012:bcr0420114156.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        145,
+        1023,
+        194
+      ],
+      "finish": "stop",
+      "score": 0.95911,
+      "text": "168. Jongman JK, Jepkes-Bruin N, Ramdat Misier AR, Beukema WP, Delnoy PP, Oude Lutttikhuis H et al. Electrical storms in Brugada syndrome successfully treated with isoproterenol infusion and quinidine orally. Neth Heart J 2007;15:151–5.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        561,
+        196,
+        1022,
+        230
+      ],
+      "finish": "stop",
+      "score": 0.93336,
+      "text": "169. Maury P, Couderc P, Delay M, Boveda S, Brugada J. Electrical storm in Brugada syndrome successfully treated using isoprenaline. Europace 2004;6:130–3.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        231,
+        1023,
+        263
+      ],
+      "finish": "stop",
+      "score": 0.91816,
+      "text": "170. Mok NS, Chan NY, Chiu AC. Successful use of quinidine in treatment of electrical storm in Brugada syndrome. Pacing Clin Electrophysiol 2004;27:821–3.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        563,
+        267,
+        1021,
+        328
+      ],
+      "finish": "stop",
+      "score": 0.47246,
+      "text": "171. Pellegrino PL, Di Biase M, Brunetti ND. Quinidine for the management of electrical storm in an old patient with Brugada syndrome and syncope. Acta Cardiol 2013;68:201-3.\n172. Sharif-Kazemi MB. Emkanioo Z. Tavoosi A. Kafi M. Kheirkhah I. Alizadeh A et al.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        263,
+        1023,
+        315
+      ],
+      "finish": "stop",
+      "score": 0.7523,
+      "text": "171. Pellegrino PL, Di Biase M, Brunetti ND. Quinidine for the management of electrical storm in an old patient with Brugada syndrome and syncope. Acta Cardiol 2013;68:201-3.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        316,
+        1023,
+        366
+      ],
+      "finish": "stop",
+      "score": 0.93642,
+      "text": "172. Sharif-Kazemi MB, Emkanjoo Z, Tavoosi A, Kafi M, Kheirkhah J, Alizadeh A et al. Electrical storm in Brugada syndrome during pregnancy. Pacing Clin Electrophysiol 2011;34:e18–21.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        368,
+        1023,
+        401
+      ],
+      "finish": "stop",
+      "score": 0.92096,
+      "text": "173. Bun SS, Maury P, Giustetto C, Deharo JC. Electrical storm in short-QT syndrome successfully treated with isoproterenol. J Cardiovasc Electrophysiol 2012;23:1028–30.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        561,
+        403,
+        1024,
+        451
+      ],
+      "finish": "stop",
+      "score": 0.93875,
+      "text": "174. Bellamy D, Nuthall G, Dalziel S, Skinner JR. Catecholaminergic polymorphic ventricular tachycardia: the cardiac arrest where epinephrine is contraindicated. Pediatr Crit Care Med 2019;20:262–8.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        561,
+        454,
+        1023,
+        521
+      ],
+      "finish": "stop",
+      "score": 0.94741,
+      "text": "175. Yannopoulos D, Bartos J, Raveendran G, Walser E, Connett J, Murray TA et al. Advanced reperfusion strategies for patients with out-of-hospital cardiac arrest and refractory ventricular fibrillation (ARREST): a phase 2, single centre, open-label, randomised controlled trial. Lancet 2020;396:1807–16.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        523,
+        1024,
+        591
+      ],
+      "finish": "stop",
+      "score": 0.94719,
+      "text": "176. Belohlavek J, Smalcova J, Rob D, Franek O, Smid O, Pokorna M et al. Effect of intra-arrest transport, extracorporeal cardiopulmonary resuscitation, and immediate invasive assessment and treatment on functional neurologic outcome in refractory out-of-hospital cardiac arrest: a randomized clinical trial. JAMA 2022;327:737–47.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        561,
+        593,
+        1023,
+        643
+      ],
+      "finish": "stop",
+      "score": 0.95265,
+      "text": "177. Suverein MM, Delnoij TSR, Lorusso R, Brandon Bravo Bruinsma GJ, Otterspoor L, Elzo Kraemer CV et al. Early extracorporeal CPR for refractory out-of-hospital cardiac arrest. N Engl J Med 2023;388:299–309.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        561,
+        645,
+        1023,
+        711
+      ],
+      "finish": "stop",
+      "score": 0.96556,
+      "text": "178. Santangeli P, Muser D, Zado ES, Magnani S, Khetpal S, Hutchinson MD et al. Acute hemodynamic decompensation during catheter ablation of scar-related ventricular tachycardia: incidence, predictors, and impact on mortality. Circ Arrhythm Electrophysiol 2015;8:68–75.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        714,
+        1023,
+        763
+      ],
+      "finish": "stop",
+      "score": 0.9552,
+      "text": "179. Chung FP, Liao YC, Lin YJ, Chang SL, Lo LW, Hu YF et al. Outcome of rescue ablation in patients with refractory ventricular electrical storm requiring mechanical circulation support. J Cardiovasc Electrophysiol 2020;31:9–17.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        561,
+        765,
+        1023,
+        831
+      ],
+      "finish": "stop",
+      "score": 0.96381,
+      "text": "180. Enriquez A, Liang J, Gentile J, Schaller RD, Supple GE, Frankel DS et al. Outcomes of rescue cardiopulmonary support for periprocedural acute hemodynamic decompensation in patients undergoing catheter ablation of electrical storm. Heart Rhythm 2018;15:75–80.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        834,
+        1023,
+        902
+      ],
+      "finish": "stop",
+      "score": 0.96206,
+      "text": "181. Mathuria N, Wu G, Rojas-Delgado F, Shuraih M, Razavi M, Civitello A et al. Outcomes of pre-emptive and rescue use of percutaneous left ventricular assist device in patients with structural heart disease undergoing catheter ablation of ventricular tachycardia. J Interv Card Electrophysiol 2017;48:27–34.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        904,
+        1023,
+        972
+      ],
+      "finish": "stop",
+      "score": 0.95434,
+      "text": "182. Muser D, Liang JJ, Castro SA, Hayashi T, Enriquez A, Troutman GS et al. Outcomes with prophylactic use of percutaneous left ventricular assist devices in high-risk patients undergoing catheter ablation of scar-related ventricular tachycardia: a propensity-score matched analysis. Heart Rhythm 2018;15:1500–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        973,
+        1023,
+        1022
+      ],
+      "finish": "stop",
+      "score": 0.93554,
+      "text": "183. Sroubek J, Vajapey R, Sipko JJ, Soltesz EG, Weiss AJ, Bhargava M et al. First-in-human experience with Impella 5.0/5.5 for high-risk patients with advanced heart failure undergoing VT ablation. J Am Coll Cardiol 2023;82:469–71.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        1024,
+        1023,
+        1075
+      ],
+      "finish": "stop",
+      "score": 0.93241,
+      "text": "184. Luni FK, Zungsontiporn N, Farid T, Malik SA, Khan S, Daniels J et al. Percutaneous left ventricular assist device support during ablation of ventricular tachycardia: a meta-analysis of current evidence. J Cardiovasc Electrophysiol 2019;30:886–95.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        1076,
+        1022,
+        1126
+      ],
+      "finish": "stop",
+      "score": 0.93615,
+      "text": "185. Tung R, Xue Y, Chen M, Jiang C, Shatz DY, Besser SA et al. First-line catheter ablation of monomorphic ventricular tachycardia in cardiomyopathy concurrent with defibrillator implantation: the PAUSE-SCD randomized trial. Circulation 2022;145:1839–49.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        1128,
+        1023,
+        1195
+      ],
+      "finish": "stop",
+      "score": 0.95045,
+      "text": "186. Carbucicchio C, Santamaria M, Trevisi N, Maccabelli G, Giraldi F, Fassini G et al. Catheter ablation for the treatment of electrical storm in patients with implantable cardioverter-defibrillators: short- and long-term outcomes in a prospective single-center study. Circulation 2008;117:462–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        1196,
+        1023,
+        1247
+      ],
+      "finish": "stop",
+      "score": 0.95588,
+      "text": "187. Jiménez Candil J, Castro JC, Hernández J, Fernández-Portales J, Durán M, Durán O et al. Timing of ablation and prognosis of patients with electrical storm and scar-related left ventricular dysfunction. Am J Cardiol 2020;136:87–93.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        560,
+        1249,
+        1024,
+        1297
+      ],
+      "finish": "stop",
+      "score": 0.95286,
+      "text": "188. Komatsu Y, Hocini M, Nogami A, Maury P, Peichl P, Iwasaki YK et al. Catheter ablation of refractory ventricular fibrillation storm after myocardial infarction. Circulation 2019;139:2315–25.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        559,
+        1300,
+        1024,
+        1349
+      ],
+      "finish": "stop",
+      "score": 0.94396,
+      "text": "189. Knecht S, Sacher F, Wright M, Hocini M, Nogami A, Arentz T et al. Long-term follow-up of idiopathic ventricular fibrillation ablation: a multicenter study. J Am Coll Cardiol 2009;54:522–8.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1073,
+        1133
+      ],
+      "finish": "stop",
+      "score": 0.82062,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

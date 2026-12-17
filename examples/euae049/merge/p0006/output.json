@@ -1,0 +1,262 @@
+{
+  "base": "C",
+  "changes": 5,
+  "content_md": "6\n\nR. Lenarczyk et al.\n\n<p>inducible VTs, and required longer procedure times and radiofrequency delivery time to control VT, suggesting a more complex or advanced VA substrate.<sup>14</sup> In a study of patients with cCAD, ES patients had more diseased LV segments and more often anterior, septal, and apical endocardial LV scar. In contrast, a recent observational study of 152 consecutive patients with cCAD (43% with ES) undergoing VT ablation found no differences in the incidence of ES between patients after anterior and inferior AMI.<sup>34</sup> In patients with NICM, the overall extent of the electroanatomical scar was similar, but lateral LV endocardial scar was more frequently observed in ES patients than in non-ES patients.<sup>32</sup></p>\n\n## 6.2. The vulnerable heart—underlying primary electrical disease\n\n<p>All inherited arrhythmia syndromes carry a significant risk of SCD secondary to malignant VAs. In patients with long QT syndromes (LQTS) (acquired or congenital), torsade de pointes (TdP), with or without deterioration into VF, is the signature arrhythmia, and in the other arrhythmia syndromes, rapid PVT or VF is pertinent.<sup>35</sup></p>\n\nIn LQTS, adrenergic stimulation exerts genotype-specific effects. \\( ^{36} \\)  In LQT1, in which most arrhythmic events are triggered by exercise, sustained  \\( \\beta \\)  stimulation enhances  \\( Ca^{2+} \\)  L-type inward current ( \\( I_{CaL} \\) ), which is not counterbalanced by a slowly rectifying  \\( I_{Ks} \\)  potassium current, due to a dysfunctional pore-forming  \\( \\alpha \\) -subunit. This results in the prolongation of action potential duration (APD). Sudden adrenergic surges (like during arousal) do not induce this effect due to the protective role of intact fast rectifying  \\( I_{Kr} \\)  current. \\( ^{37,38} \\)  On the contrary, in LQT2, in which VA is evoked commonly by sudden arousal (e.g. loud noise, startle), abrupt adrenergic drive causes imbalance between APD-prolonging  \\( I_{CaL} \\)  and dysfunctional  \\( I_{Kr} \\)  currents, with resulting prolongation in APD, whereas more sustained adrenergic stimulation (like during exercise) does not have such an effect due to the protective role of the intact countervailing  \\( I_{Ks} \\)  current. \\( ^{39} \\)  In CPVT, adrenergic stimulation plays an essential role in increasing calcium leak through ryanodine receptor Type 2, triggering delayed afterdepolarizations, and VAs, \\( ^{40} \\)  especially from Purkinje cells. \\( ^{41} \\)\n\n<p>In contrast, in Brugada syndrome (BrS) and early repolarization syndrome (ERS), bradycardia, beta-adrenergic blockade, or vagal stimulation and fever are considered pro-arrhythmic.<sup>42–46</sup> Conventionally, an epicardial to endocardial repolarization gradient was assumed as one of the underlying mechanisms for arrhythmia initiation.<sup>36,47,48</sup> More recently, microstructural abnormalities of the extracellular matrix (fibrosis), particularly within right ventricular subepicardial myocardium, manifesting as epicardial regions of abnormal, fractionated potentials, were found in patients with BrS and less frequently in ERS and IVF.<sup>49–51</sup> This suggests the presence of subtle subepicardial cardiomyopathy, rather than purely electric disease.<sup>52–56</sup>. Subepicardial conduction in right ventricular outflow tract (RVOT) epicardial regions can be further compromised by impaired Na<sup>+</sup> current due to the SCN5A pathogenic variant, Na<sup>+</sup> channel blockade, or pacing, leading to slow/asynchronous conduction, areas of localized block, and creating large potential difference relative to the body of the right ventricle (RV; depolarization theory).<sup>57</sup> Excitation failure due to current-to-load mismatch and localized RV epicardial activation delay may manifest as J-point/ST-segment elevation and predispose to re-entry and PVT/VF.<sup>58</sup> Short QT (SQT) syndrome is a rare arrhythmogenic syndrome associated with several genetic mutations, including gain-of-function mutations of potassium channels and loss-of-function mutations of calcium and sodium channels, resulting in a shortened repolarization phase of the action potential and transmural repolarization dispersion.<sup>59,60</sup></p>\n\n<p>The diagnosis of idiopathic VF requires exclusion of an underlying structural, channelopathic, metabolic, or toxicological aetiology.<sup>1</sup> Detailed invasive mapping studies have revealed subtle microstructural changes, leading to depolarization abnormalities that allow for re-entry and VF in a subset of patients diagnosed with idiopathic VF.<sup>51,54</sup> In</p>\n\n<p>patients with idiopathic VF, ES can be triggered by premature ventricular complexes (PVCs), originating from the Purkinje system, RVOT, or the papillary muscle.<sup>61</sup> Of importance, overlapping mechanism may exist that contribute to arrhythmogenicity. For example, in Purkinje-related idiopathic VF, repolarization abnormalities may play an important role, such as in overexpression of dipeptidyl peptidase-like protein-6.<sup>62,63</sup></p>\n\n## 6.3. External precipitation factors or triggers\n\n<p>External and reversible factors that may provoke an ES (see Section 8.2.2.) include acute myocardial ischaemia, electrolyte imbalance (e.g. hypokalaemia), fever (e.g. in BrS), hypothermia (e.g. in ERS), hormonal factors (e.g. hyperthyirodism), sepsis, starvation, decompensated HF, physical exertion or emotional stress, and non-compliance to medical advices/or medications. However, a specific trigger is only identified in the minority of cases.<sup>25</sup></p>\n\n## 6.4. The autonomic nervous system\n\n<p>Structural heart disease is associated with an imbalance between the sympathetic and parasympathetic limbs of the autonomic nervous systems. Myocardial infarction (MI) and HF result in neural remodelling. In animal models and humans post-MI, sympathetic remodelling occurs due to injury and denervation of sympathetic fibres within scar areas, subsequent localized nerve sprouting in the border zone regions, and loss of efferent sympathetic nerves in non-infarcted areas, distal (apical) to the infarcted area.<sup>64–66</sup> This remodelling is followed by increased systemic but decreased cardiac levels of catecholamines and regional super-sensitivity to catecholamines in the scarred (denervated) areas.<sup>66</sup> Changes in the parasympathetic limb are less well defined, with diminished acetylcholine release at the nerve–myocyte interface caused by the high norepinephrine levels and other sympathetic cotransmitters (galanin and neuropeptide Y) as one of the suspected mechanisms.<sup>67,68</sup> The sympathetic/parasympathetic imbalance promotes arrhythmogenesis in many ways: by both shortening and creating heterogeneities of APD, by increasing dispersion of repolarization (and consequently of refractoriness), and by promoting early and late afterdepolarizations.<sup>69</sup></p>\n\nIn PED patients, the role of the autonomic system is crucial and disease -specific (see Sections 6.2. and 9.2.2.).\n\n## 7. Clinical presentation\n\n<p>Patients with clustered VA or ES, according to the definition used, can be asymptomatic or can present with a broad spectrum of symptoms. Symptoms can range from palpitations due to tolerated VT [often with VT cycle length (CL) below ICD detection] or VT terminated by anti-tachycardia pacing (ATP), through pre-syncope or syncope despite VT termination by ATP or ICD shocks, to haemodynamically unstable VT or VF, requiring advanced cardiovascular life support (ACLS), multiple external cardioversions (CVs)/defibrillations (DFs), or even arrhythmic death.<sup>70</sup> Arrhythmias responsible for an ES are MSVT in the majority of cases (86–97%), followed by primary VF (1–21%), both MSVT/VF (3–14%) and PVT (2–8%) (<i>Table 3</i> and <i>Figure 1</i>). In more than half of patients with an ES, the intervals between VT/VF episodes are shorter than 1 h.<sup>7,9,11,25,33,71–73</sup></p>\n\n<p>The clinical presentation depends on multiple factors, including the underling cardiac disease, biventricular function, the type and CL of the VA, and the time to and mode of termination.<sup>74</sup> Both cardiac function and non-cardiac comorbidities (including renal impairment, chronic pulmonary disease, and sepsis) influence the clinical presentation, electrical stability, and prognosis.<sup>75–78</sup> Identification of patients at high risk and early transfer to a dedicated unit allowing for mechanical ventilation and mechanical circulatory support (MCS) is important.</p>\n\nPatients with ICDs, in whom the VA episode is terminated promptly by ATP, are likely to improve earlier than patients with prolonged VT\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "050a880f7e1f51e13cac2c1bf248918ed376ce44a7bc3ec26de15b80566d46a8",
+  "inputs": {
+    "chandra": "9f99d85fc967cf057161c433a2416d97c38b59188a5c29e6c150dbf7410f1352",
+    "miner": "d80e9f55416f68ca8b69618f47b148d45254be2ded292c7f915ca5a78a0158b7",
+    "paddle": "c45fa4d531d13185d6a8bff801318238f0756bab8e72c3706106932546fde8ac"
+  },
+  "layout_json": [
+    {
+      "box": [
+        64,
+        41,
+        79,
+        62
+      ],
+      "edited": false,
+      "id": "C1",
+      "text": "6",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        898,
+        43,
+        1022,
+        63
+      ],
+      "edited": false,
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        62,
+        104,
+        530,
+        302
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "<p>inducible VTs, and required longer procedure times and radiofrequency delivery time to control VT, suggesting a more complex or advanced VA substrate.<sup>14</sup> In a study of patients with cCAD, ES patients had more diseased LV segments and more often anterior, septal, and apical endocardial LV scar. In contrast, a recent observational study of 152 consecutive patients with cCAD (43% with ES) undergoing VT ablation found no differences in the incidence of ES between patients after anterior and inferior AMI.<sup>34</sup> In patients with NICM, the overall extent of the electroanatomical scar was similar, but lateral LV endocardial scar was more frequently observed in ES patients than in non-ES patients.<sup>32</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        321,
+        483,
+        375
+      ],
+      "edited": false,
+      "id": "C4",
+      "text": "## 6.2. The vulnerable heart—underlying primary electrical disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        62,
+        377,
+        530,
+        475
+      ],
+      "edited": false,
+      "id": "C5",
+      "text": "<p>All inherited arrhythmia syndromes carry a significant risk of SCD secondary to malignant VAs. In patients with long QT syndromes (LQTS) (acquired or congenital), torsade de pointes (TdP), with or without deterioration into VF, is the signature arrhythmia, and in the other arrhythmia syndromes, rapid PVT or VF is pertinent.<sup>35</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        476,
+        530,
+        806
+      ],
+      "edited": false,
+      "id": "M6",
+      "text": "In LQTS, adrenergic stimulation exerts genotype-specific effects. \\( ^{36} \\)  In LQT1, in which most arrhythmic events are triggered by exercise, sustained  \\( \\beta \\)  stimulation enhances  \\( Ca^{2+} \\)  L-type inward current ( \\( I_{CaL} \\) ), which is not counterbalanced by a slowly rectifying  \\( I_{Ks} \\)  potassium current, due to a dysfunctional pore-forming  \\( \\alpha \\) -subunit. This results in the prolongation of action potential duration (APD). Sudden adrenergic surges (like during arousal) do not induce this effect due to the protective role of intact fast rectifying  \\( I_{Kr} \\)  current. \\( ^{37,38} \\)  On the contrary, in LQT2, in which VA is evoked commonly by sudden arousal (e.g. loud noise, startle), abrupt adrenergic drive causes imbalance between APD-prolonging  \\( I_{CaL} \\)  and dysfunctional  \\( I_{Kr} \\)  currents, with resulting prolongation in APD, whereas more sustained adrenergic stimulation (like during exercise) does not have such an effect due to the protective role of the intact countervailing  \\( I_{Ks} \\)  current. \\( ^{39} \\)  In CPVT, adrenergic stimulation plays an essential role in increasing calcium leak through ryanodine receptor Type 2, triggering delayed afterdepolarizations, and VAs, \\( ^{40} \\)  especially from Purkinje cells. \\( ^{41} \\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        803,
+        530,
+        1271
+      ],
+      "edited": true,
+      "id": "C7",
+      "text": "<p>In contrast, in Brugada syndrome (BrS) and early repolarization syndrome (ERS), bradycardia, beta-adrenergic blockade, or vagal stimulation and fever are considered pro-arrhythmic.<sup>42–46</sup> Conventionally, an epicardial to endocardial repolarization gradient was assumed as one of the underlying mechanisms for arrhythmia initiation.<sup>36,47,48</sup> More recently, microstructural abnormalities of the extracellular matrix (fibrosis), particularly within right ventricular subepicardial myocardium, manifesting as epicardial regions of abnormal, fractionated potentials, were found in patients with BrS and less frequently in ERS and IVF.<sup>49–51</sup> This suggests the presence of subtle subepicardial cardiomyopathy, rather than purely electric disease.<sup>52–56</sup>. Subepicardial conduction in right ventricular outflow tract (RVOT) epicardial regions can be further compromised by impaired Na<sup>+</sup> current due to the SCN5A pathogenic variant, Na<sup>+</sup> channel blockade, or pacing, leading to slow/asynchronous conduction, areas of localized block, and creating large potential difference relative to the body of the right ventricle (RV; depolarization theory).<sup>57</sup> Excitation failure due to current-to-load mismatch and localized RV epicardial activation delay may manifest as J-point/ST-segment elevation and predispose to re-entry and PVT/VF.<sup>58</sup> Short QT (SQT) syndrome is a rare arrhythmogenic syndrome associated with several genetic mutations, including gain-of-function mutations of potassium channels and loss-of-function mutations of calcium and sodium channels, resulting in a shortened repolarization phase of the action potential and transmural repolarization dispersion.<sup>59,60</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        1268,
+        530,
+        1368
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "<p>The diagnosis of idiopathic VF requires exclusion of an underlying structural, channelopathic, metabolic, or toxicological aetiology.<sup>1</sup> Detailed invasive mapping studies have revealed subtle microstructural changes, leading to depolarization abnormalities that allow for re-entry and VF in a subset of patients diagnosed with idiopathic VF.<sup>51,54</sup> In</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        104,
+        1023,
+        223
+      ],
+      "edited": false,
+      "id": "C9",
+      "text": "<p>patients with idiopathic VF, ES can be triggered by premature ventricular complexes (PVCs), originating from the Purkinje system, RVOT, or the papillary muscle.<sup>61</sup> Of importance, overlapping mechanism may exist that contribute to arrhythmogenicity. For example, in Purkinje-related idiopathic VF, repolarization abnormalities may play an important role, such as in overexpression of dipeptidyl peptidase-like protein-6.<sup>62,63</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        242,
+        961,
+        296
+      ],
+      "edited": false,
+      "id": "C10",
+      "text": "## 6.3. External precipitation factors or triggers",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        556,
+        296,
+        1023,
+        435
+      ],
+      "edited": true,
+      "id": "C11",
+      "text": "<p>External and reversible factors that may provoke an ES (see Section 8.2.2.) include acute myocardial ischaemia, electrolyte imbalance (e.g. hypokalaemia), fever (e.g. in BrS), hypothermia (e.g. in ERS), hormonal factors (e.g. hyperthyirodism), sepsis, starvation, decompensated HF, physical exertion or emotional stress, and non-compliance to medical advices/or medications. However, a specific trigger is only identified in the minority of cases.<sup>25</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        454,
+        953,
+        482
+      ],
+      "edited": false,
+      "id": "C12",
+      "text": "## 6.4. The autonomic nervous system",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        556,
+        482,
+        1023,
+        833
+      ],
+      "edited": false,
+      "id": "C13",
+      "text": "<p>Structural heart disease is associated with an imbalance between the sympathetic and parasympathetic limbs of the autonomic nervous systems. Myocardial infarction (MI) and HF result in neural remodelling. In animal models and humans post-MI, sympathetic remodelling occurs due to injury and denervation of sympathetic fibres within scar areas, subsequent localized nerve sprouting in the border zone regions, and loss of efferent sympathetic nerves in non-infarcted areas, distal (apical) to the infarcted area.<sup>64–66</sup> This remodelling is followed by increased systemic but decreased cardiac levels of catecholamines and regional super-sensitivity to catecholamines in the scarred (denervated) areas.<sup>66</sup> Changes in the parasympathetic limb are less well defined, with diminished acetylcholine release at the nerve–myocyte interface caused by the high norepinephrine levels and other sympathetic cotransmitters (galanin and neuropeptide Y) as one of the suspected mechanisms.<sup>67,68</sup> The sympathetic/parasympathetic imbalance promotes arrhythmogenesis in many ways: by both shortening and creating heterogeneities of APD, by increasing dispersion of repolarization (and consequently of refractoriness), and by promoting early and late afterdepolarizations.<sup>69</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        554,
+        836,
+        1023,
+        875
+      ],
+      "edited": false,
+      "id": "M14",
+      "text": "In PED patients, the role of the autonomic system is crucial and disease -specific (see Sections 6.2. and 9.2.2.).",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        897,
+        865,
+        931
+      ],
+      "edited": false,
+      "id": "C15",
+      "text": "## 7. Clinical presentation",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        556,
+        938,
+        1023,
+        1167
+      ],
+      "edited": true,
+      "id": "C16",
+      "text": "<p>Patients with clustered VA or ES, according to the definition used, can be asymptomatic or can present with a broad spectrum of symptoms. Symptoms can range from palpitations due to tolerated VT [often with VT cycle length (CL) below ICD detection] or VT terminated by anti-tachycardia pacing (ATP), through pre-syncope or syncope despite VT termination by ATP or ICD shocks, to haemodynamically unstable VT or VF, requiring advanced cardiovascular life support (ACLS), multiple external cardioversions (CVs)/defibrillations (DFs), or even arrhythmic death.<sup>70</sup> Arrhythmias responsible for an ES are MSVT in the majority of cases (86–97%), followed by primary VF (1–21%), both MSVT/VF (3–14%) and PVT (2–8%) (<i>Table 3</i> and <i>Figure 1</i>). In more than half of patients with an ES, the intervals between VT/VF episodes are shorter than 1 h.<sup>7,9,11,25,33,71–73</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        1170,
+        1023,
+        1328
+      ],
+      "edited": true,
+      "id": "C17",
+      "text": "<p>The clinical presentation depends on multiple factors, including the underling cardiac disease, biventricular function, the type and CL of the VA, and the time to and mode of termination.<sup>74</sup> Both cardiac function and non-cardiac comorbidities (including renal impairment, chronic pulmonary disease, and sepsis) influence the clinical presentation, electrical stability, and prognosis.<sup>75–78</sup> Identification of patients at high risk and early transfer to a dedicated unit allowing for mechanical ventilation and mechanical circulatory support (MCS) is important.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        1325,
+        1023,
+        1368
+      ],
+      "edited": false,
+      "id": "C18",
+      "text": "Patients with ICDs, in whom the VA episode is terminated promptly by ATP, are likely to improve earlier than patients with prolonged VT",
+      "type": "text"
+    },
+    {
+      "box": [
+        1050,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M19",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "ea4afdd280bb468514112f5d0ce50d1c43e0dfc683f5fb0df298622b2f854d78",
+  "printed_page": "6",
+  "raw_sha256": "a53905b2d78031fab3b179570114d31c267c4018e75d48be6a998ab5058cf1c4",
+  "repaired": false,
+  "section_path": [
+    "6.2. The vulnerable heart—underlying primary electrical disease",
+    "6.3. External precipitation factors or triggers",
+    "6.4. The autonomic nervous system",
+    "7. Clinical presentation"
+  ],
+  "source_ocr_sha256": "328cf081a1428e3cd75b7b649706ef10f81d8e0e3828d8cae82345dd87ceae7d",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:29:50+00:00",
+  "word_count": 1159,
+  "words_sha256": "37956a63bbde3b7cb50be1639992971c6787fa6d2e4467e9fd4f6f69891464e3",
+  "zoom": null
+}

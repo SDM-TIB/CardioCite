@@ -1,0 +1,5 @@
+# Encode queries on the CPU and keep the GPU available for local generation with the open example.
+services:
+  search:
+    gpus: !reset []
+    command: ["--example", "/example", "--socket", "/search/search.sock", "--socket-owner", "1000", "--device", "cpu"]

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#e2effd"><meta name="robots" content="noindex,nofollow">
+<title>Luna | CardioCite</title>
+<link rel="preload" as="image" href="/sky.svg"><link rel="icon" type="image/svg+xml" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script>
+</head><body>
+<div class="sky" aria-hidden="true"></div>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2.5 7M3 5v6h6M12 7v5l3 2"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q8 3 2 5v14q6-2 10 1 4-3 10-1V5q-6-2-10 1v14"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 18 18 5M6 5h12v12"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+<symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="3"/><path d="M15 5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9q0 2 2 2"/></symbol>
+</svg>
+<header><a class="brand" href="/"><img src="/mark.svg" width="38" height="38" alt="">CardioCite</a>
+</header>
+<main>
+
+<section id="gate" hidden>
+<img class="portrait" src="/luna.svg" alt="" width="88" height="88">
+<h1>Meet Luna</h1>
+<p>Explore cardiology publications and open the original pages behind each result.</p>
+<form id="signin">
+<label class="optIn"><input type="checkbox" required autocomplete="off" id="accept">
+<span>I understand that this installation may send my questions, chat context and source pages to a configured model provider. I have read the <a href="/privacy.html" target="_blank" rel="noopener">privacy notice</a>.</span></label>
+<button class="primary" disabled>Start Luna <svg><use href="#arrow"/></svg></button><small id="issue" role="alert"></small></form>
+<small class="privacy">Research demo only. Please use fictional examples and keep personal and patient details private.</small>
+<nav class="legalLinks" aria-label="Legal"><a href="/privacy.html" target="_blank" rel="noopener">Privacy</a><a href="/imprint.html" target="_blank" rel="noopener">About</a></nav>
+</section>
+</main>
+<div id="workspace" hidden></div>
+<dialog id="viewer" aria-labelledby="pageTitle">
+<div class="bar"><div id="tabs" role="group" aria-label="Sources for this statement"></div>
+<button class="x" aria-label="Back to answer"><svg><use href="#close"/></svg></button></div>
+<div class="pageHeading"><div><h2 id="pageTitle"></h2><p id="pageMeta"></p></div>
+<div class="viewerTools"><button id="zoom">Zoom in</button></div></div>
+<div id="paper" tabindex="0" aria-label="Guideline page"><img id="image" alt="Original guideline page"></div>
+<small id="sourceHint" role="status" hidden></small>
+</dialog>
+<noscript>Enable JavaScript to use CardioCite.</noscript>
+</body></html>

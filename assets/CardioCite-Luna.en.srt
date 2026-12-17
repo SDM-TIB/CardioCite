@@ -1,0 +1,107 @@
+1
+00:00:00,160 --> 00:00:03,457
+Meet Luna, powered by the
+CardioCite Harness.
+
+2
+00:00:03,950 --> 00:00:07,433
+How do you check a clinical answer,
+one claim at a time?
+
+3
+00:00:09,150 --> 00:00:13,900
+Luna searches cardiology guidelines and
+examines the original pages.
+
+4
+00:00:14,250 --> 00:00:19,538
+Electrical storm and clustered ventricular
+arrhythmias have different definitions.
+
+5
+00:00:19,538 --> 00:00:21,086
+Look at the time window.
+
+6
+00:00:21,650 --> 00:00:26,526
+Select a statement. The line leads directly to
+the passage that supports it.
+
+7
+00:00:27,150 --> 00:00:30,538
+Select the next claim, and the
+citation takes you
+
+8
+00:00:30,538 --> 00:00:33,304
+to the exact row in the
+consensus table.
+
+9
+00:00:35,000 --> 00:00:37,786
+Luna chooses a writing skill
+for the reader.
+
+10
+00:00:38,030 --> 00:00:40,566
+Clinicians see the precise
+criteria.
+
+11
+00:00:40,566 --> 00:00:44,229
+Patients get the same information
+in plain language.
+
+12
+00:00:44,390 --> 00:00:46,435
+Both answers cite the same
+table.
+
+13
+00:00:46,435 --> 00:00:48,728
+Compare the definitions side
+by side.
+
+14
+00:00:48,860 --> 00:00:51,680
+You can even start a video call
+and talk to Luna.
+
+15
+00:00:52,023 --> 00:00:54,223
+Let's look at the original
+figure together.
+
+16
+00:01:00,700 --> 00:01:04,415
+Every citation has a path back to
+the original document.
+
+17
+00:01:05,750 --> 00:01:10,812
+A page identifier links the scan to its
+text, layout, and figures.
+
+18
+00:01:12,000 --> 00:01:15,307
+To rebuild the study corpus on a
+configured GPU host,
+
+19
+00:01:15,307 --> 00:01:19,488
+place the authorized PDFs in the input
+folder and run the pipeline.
+
+20
+00:01:19,900 --> 00:01:25,473
+We recommend the CardioCite Harness with late
+interaction over full page images.
+
+21
+00:01:26,600 --> 00:01:29,711
+Try the open example included in
+the repository.
+
+22
+00:01:29,880 --> 00:01:31,691
+Or check out Luna now.

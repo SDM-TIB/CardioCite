@@ -1,0 +1,697 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0030",
+  "image_sha256": "0d03ca7de0e0f2362b1d8fcfaf487f5588a103f6d3351ca219dcc8b81d0a7901",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        66,
+        46,
+        92,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.78327,
+      "text": "30",
+      "type": "number"
+    },
+    {
+      "box": [
+        906,
+        47,
+        1023,
+        66
+      ],
+      "finish": "stop",
+      "score": 0.85727,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        71,
+        115,
+        530,
+        1344
+      ],
+      "finish": "stop",
+      "score": 0.96979,
+      "text": "42. Kaufman ES. Mechanisms and clinical management of inherited channelopathies: long QT syndrome, Brugada syndrome, catecholaminergic polymorphic ventricular tachycardia, and short QT syndrome. Heart Rhythm 2009;6:S51–5.\n43. Antezlevitch C, Pollewick GD, Cordeiro JM, Casis O, Sanguinetti MC, Aizawa Y et al. Loss-of-function mutations in the cardiac calcium channel underlie a new clinical entity characterized by ST-segment elevation, short QT intervals, and sudden cardiac death. Circulation 2007;115:442–9.\n44. Aizawa Y, Sato M, Ohno S, Horie M, Takatsuki S, Fukuda K et al. Circadian pattern of fibrillary events in non-Brugada-type idiopathic ventricular fibrillation with a focus on J waves. Heart Rhythm 2014;11:2261–6.\n45. Miyazaki H, Nakagawa M, Shin Y, Wakisaka O, Shinohara T, Ezaki K et al. Comparison of autonomic j-wave modulation in patients with idiopathic ventricular fibrillation and control subjects. Circ J 2013;77:330–7.\n46. Ali SH, Nilsson KR. Electrical storm in a patient with Brugada syndrome and coronavirus disease 2019. J Innov Card Rhythm Manag 2022;13:5019–23.\n47. Chen M, Xu DZ, Wu AZ, Guo S, Wan J, Yin D et al. Concomitant SK current activation and sodium current inhibition cause j wave syndrome. JCI Insight 2018;3:e122329.\n48. Antezlevitch C. Role of spatial dispersion of repolarization in inherited and acquired sudden cardiac death syndromes. Am J Physiol Heart Circ Physiol 2007;293:H2024–38.\n49. Miles C, Asimaki A, Ster IC, Papadakis M, Gray B, Westaby J et al. Biventricular myocardial fibrosis and sudden death in patients with Brugada syndrome. J Am Coll Cardiol 2021;78:1511–21.\n50. Martini B, Nava A, Thiene G, Buja GF, Canciani B, Scognamiglio R et al. Ventricular fibrillation without apparent heart disease: description of six cases. Am Heart J 1989;118:1203–9.\n51. Haissaguerre M, Duchateau J, Dubois R, Hocini M, Cheniti G, Sacher F et al. Idiopathic ventricular fibrillation: role of Purkinje system and microstructural myocardial abnormalities. JACC Clin Electrophysiol 2020;6:591–608.\n52. Jiang S, Yin X, Dong C, Xia Y, Liu J. Epicardial radiofrequency catheter ablation of Brugada syndrome with electrical storm during ventricular fibrillation: a case report. Med (Baltim.) 2017;96:e8688.\n53. Shelke A, Tachil A, Sagu D, Jesuraj ML, Yalagudri S, Narasimhan C. Catheter ablation for electrical storm in Brugada syndrome: results of substrate based ablation. Indian Heart J 2018;70:296–302.\n54. Haissaguerre M, Nademanee W, Hocini M, Duchateau J, André C, Lavergne T et al. The Spectrum of idiopathic ventricular fibrillation and j-wave syndromes: novel mapping insights. Card Electrophysiol Clin 2019;11:699–709.\n55. Qifang L, Jing H, Yidong Z, Long Y. Ablation of premature ventricular contraction triggering ventricular fibrillation in a patient with early repolarization syndrome. Ann Noninvasive Electrocardiol 2021;26:e12792.\n56. Yoon N, Patoskai B, Antzelevitch C. Epicardial substrate as a target for radiofrequency ablation in an experimental model of early repolarization syndrome. Circ Arhythm Electrophysiol 2018;11:e006511.\n57. Miles C, Boukens BJ, Scrocco C, Wilde AAM, Nademanee K, Haissaguerre M et al. Subpicicardial cardiomyopathy: a disease underlying j-wave syndromes and idiopathic ventricular fibrillation. Circulation 2023;147:1622–33.\n58. Hoogendijk MG, Potse M, Vinet A, de Bakker JM, Coronel R. ST segment elevation by current-to-load mismatch: an experimental and computational study. Heart Rhythm 2011;8:11–8.\n59. Brugada R, Hong K, Dumaine R, Cordeiro J, Gaita F, Borggrefe M et al. Sudden death associated with short-QT syndrome linked to mutations in HERG. Circulation 2004;109:30–5.\n60. Belloc C, van Ginneken AC, Bezzina CR, Alders M, Escande D, Mannens MM et al. Mutation in the KCNQ1 gene leading to the short QT-interval syndrome. Circulation 2004;109:2394–7.\n61. Almahameed ST, Kaufman ES. Idiopathic ventricular fibrillation: diagnosis, ablation of triggers, gaps in knowledge, and future directions. J Innov Card Rhythm Manag 2020;11:4135–46.\n62. Xiao L, Koopmann TT, Ördög B, Postema PG, Verkerk AO, Iyer V et al. Unique cardiac Purkinje fiber transient outward current β-subunit composition: a potential molecular link to idiopathic ventricular fibrillation. Circ Res 2013;112:1310–22.\n63. Wilde AAM, Garon H, Boyden PA. Role of the Purkinje system in heritable arrhythmias. Heart Rhythm 2019;16:1121–6.\n64. Inoue H, Zipes DP. Time course of denervation of efferent sympathetic and vagal nerves after occlusion of the coronary artery in the canine heart. Circ Res 1988;62:1111–20.\n65. Cao JM, Fishbein MC, Han JB, Lai WW, Lai AC, Wu TJ et al. Relationship between regional cardiac hyperinnervation and ventricular arrhythmia. Circulation 2000;101:1960–9.\n66. Vaseghi M, Lux RL, Mahajan A, Shivkumar K. Sympathetic stimulation increases dispersion of repolarization in humans with myocardial infarction. Am J Physiol Heart Circ Physiol 2012;302:H1838–46.\n67. Sridharan A, Bradfield JS, Shivkumar K, Aijjola OA. Autonomic nervous system and arrhythmias in structural heart disease. Auton Neurosci 2022;243:103037.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        71,
+        110,
+        530,
+        159
+      ],
+      "finish": "stop",
+      "score": 0.96201,
+      "text": "42. Kaufman ES. Mechanisms and clinical management of inherited channelopathies: long QT syndrome, Brugada syndrome, catecholaminergic polymorphic ventricular tachycardia, and short QT syndrome. Heart Rhythm 2009;6:S51–5.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        161,
+        530,
+        226
+      ],
+      "finish": "stop",
+      "score": 0.97095,
+      "text": "43. Antzelevitch C, Pollevick GD, Cordeiro JM, Casis O, Sanguinetti MC, Aizawa Y et al. Loss-of-function mutations in the cardiac calcium channel underlie a new clinical entity characterized by ST-segment elevation, short QT intervals, and sudden cardiac death. Circulation 2007;115:442–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        228,
+        530,
+        277
+      ],
+      "finish": "stop",
+      "score": 0.95909,
+      "text": "44. Aizawa Y, Sato M, Ohno S, Horie M, Takatsuki S, Fukuda K et al. Circadian pattern of fibrillatory events in non-Brugada-type idiopathic ventricular fibrillation with a focus on J waves. Heart Rhythm 2014;11:2261–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        278,
+        530,
+        326
+      ],
+      "finish": "stop",
+      "score": 0.95337,
+      "text": "45. Miyazaki H, Nakagawa M, Shin Y, Wakisaka O, Shinohara T, Ezaki K et al. Comparison of autonomic J-wave modulation in patients with idiopathic ventricular fibrillation and control subjects. Circ J 2013;77:330–7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        329,
+        529,
+        361
+      ],
+      "finish": "stop",
+      "score": 0.91879,
+      "text": "46. Ali SH, Nilsson KR. Electrical storm in a patient with Brugada syndrome and coronavirus disease 2019. J Innov Card Rhythm Manag 2022;13:5019–23.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        363,
+        530,
+        395
+      ],
+      "finish": "stop",
+      "score": 0.91843,
+      "text": "47. Chen M, Xu DZ, Wu AZ, Guo S, Wan J, Yin D et al. Concomitant SK current activation and sodium current inhibition cause J wave syndrome. JCI Insight 2018;3:e122329.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        396,
+        530,
+        428
+      ],
+      "finish": "stop",
+      "score": 0.92801,
+      "text": "48. Antzelevitch C. Role of spatial dispersion of repolarization in inherited and acquired sudden cardiac death syndromes. Am J Physiol Heart Circ Physiol 2007;293:H2024–38.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        73,
+        430,
+        530,
+        477
+      ],
+      "finish": "stop",
+      "score": 0.95357,
+      "text": "49. Miles C, Asimaki A, Ster IC, Papadakis M, Gray B, Westaby J et al. Biventricular myocardial fibrosis and sudden death in patients with Brugada syndrome. J Am Coll Cardiol 2021;78:1511–21.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        479,
+        529,
+        527
+      ],
+      "finish": "stop",
+      "score": 0.9458,
+      "text": "50. Martini B, Nava A, Thiene G, Buja GF, Canciani B, Scognamiglio R et al. Ventricular fibrillation without apparent heart disease: description of six cases. Am Heart J 1989;118:1203–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        530,
+        531,
+        579
+      ],
+      "finish": "stop",
+      "score": 0.95468,
+      "text": "51. Haissaguerre M, Duchateau J, Dubois R, Hocini M, Cheniti G, Sacher F et al. Idiopathic ventricular fibrillation: role of Purkinje system and microstructural myocardial abnormalities. JACC Clin Electrophysiol 2020;6:591–608.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        581,
+        530,
+        628
+      ],
+      "finish": "stop",
+      "score": 0.95608,
+      "text": "52. Jiang S, Yin X, Dong C, Xia Y, Liu J. Epicardial radiofrequency catheter ablation of Brugada syndrome with electrical storm during ventricular fibrillation: a case report. Med. (Baltim.) 2017;96:e8688.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        630,
+        529,
+        679
+      ],
+      "finish": "stop",
+      "score": 0.96052,
+      "text": "53. Shelke A, Tachil A, Saggu D, Jesuraj ML, Yalagudri S, Narasimhan C. Catheter ablation for electrical storm in Brugada syndrome: results of substrate based ablation. Indian Heart J 2018;70:296–302.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        681,
+        530,
+        730
+      ],
+      "finish": "stop",
+      "score": 0.96032,
+      "text": "54. Haïssaguerre M, Nademanee W, Hocini M, Duchateau J, André C, Lavergne T et al. The Spectrum of idiopathic ventricular fibrillation and J-wave syndromes: novel mapping insights. Card Electrophysiol Clin 2019;11:699–709.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        732,
+        530,
+        780
+      ],
+      "finish": "stop",
+      "score": 0.9575,
+      "text": "55. Qifang L, Jing H, Yidong Z, Long Y. Ablation of premature ventricular contraction triggering ventricular fibrillation in a patient with early repolarization syndrome. Ann Noninvasive Electrocardiol 2021;26:e12792.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        782,
+        529,
+        830
+      ],
+      "finish": "stop",
+      "score": 0.95561,
+      "text": "56. Yoon N, Patocskai B, Antzelevitch C. Epicardial substrate as a target for radiofrequency ablation in an experimental model of early repolarization syndrome. CirArrhythm Electrophysiol 2018;11:e006511.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        832,
+        529,
+        881
+      ],
+      "finish": "stop",
+      "score": 0.95356,
+      "text": "57. Miles C, Boukens BJ, Scocco C, Wilde AAM, Nademanee K, Haissaguerre M et al. Subepicardial cardiomyopathy: a disease underlying J-wave syndromes and idiopathic ventricular fibrillation. Circulation 2023;147:1622–33.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        883,
+        530,
+        930
+      ],
+      "finish": "stop",
+      "score": 0.95473,
+      "text": "58. Hoogendijk MG, Potse M, Vinet A, de Bakker JM, Coronel R. ST segment elevation by current-to-load mismatch: an experimental and computational study. Heart Rhythm 2011;8:111–8.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        933,
+        530,
+        980
+      ],
+      "finish": "stop",
+      "score": 0.94553,
+      "text": "59. Brugada R, Hong K, Dumaine R, Cordeiro J, Gaita F, Borggrefe M et al. Sudden death associated with short-QT syndrome linked to mutations in HERG. Circulation 2004;109:30–5.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        983,
+        530,
+        1031
+      ],
+      "finish": "stop",
+      "score": 0.95124,
+      "text": "60. Bellocq C, van Ginneken AC, Bezzina CR, Alders M, Escande D, Mannens MM et al. Mutation in the KCNQ1 gene leading to the short QT-interval syndrome. Circulation 2004;109:2394–7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        1034,
+        530,
+        1081
+      ],
+      "finish": "stop",
+      "score": 0.94934,
+      "text": "61. Almahameed ST, Kaufman ES. Idiopathic ventricular fibrillation: diagnosis, ablation of triggers, gaps in knowledge, and future directions. J Innov Card Rhythm Manag 2020;11:4135–46.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        1084,
+        529,
+        1132
+      ],
+      "finish": "stop",
+      "score": 0.94424,
+      "text": "62. Xiao L, Koopmann TT, Ördög B, Postema PG, Verkerk AO, Iyer V et al. Unique cardiac Purkinje fiber transient outward current \\(\\beta\\)-subunit composition: a potential molecular link to idiopathic ventricular fibrillation. Circ Res 2013;112:1310–22.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        1134,
+        530,
+        1166
+      ],
+      "finish": "stop",
+      "score": 0.9358,
+      "text": "63. Wilde AAM, Garan H, Boyden PA. Role of the Purkinje system in heritable arrhythmias. Heart Rhythm 2019;16:1121–6.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        73,
+        1168,
+        530,
+        1215
+      ],
+      "finish": "stop",
+      "score": 0.9477,
+      "text": "64. Inoue H, Zipes DP. Time course of denervation of efferent sympathetic and vagal nerves after occlusion of the coronary artery in the canine heart. Circ Res 1988;62:1111–20.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        1218,
+        529,
+        1265
+      ],
+      "finish": "stop",
+      "score": 0.95417,
+      "text": "65. Cao JM, Fishbein MC, Han JB, Lai WW, Lai AC, Wu TJ et al. Relationship between regional cardiac hyperinnervation and ventricular arrhythmia. Circulation 2000;101:1960–9.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        1268,
+        530,
+        1317
+      ],
+      "finish": "stop",
+      "score": 0.95413,
+      "text": "66. Vaseghi M, Lux RL, Mahajan A, Shivkumar K. Sympathetic stimulation increases dispersion of repolarization in humans with myocardial infarction. Am J Physiol Heart Circ Physiol 2012;302:H1838–46.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        72,
+        1319,
+        530,
+        1350
+      ],
+      "finish": "stop",
+      "score": 0.9451,
+      "text": "67. Sridharan A, Bradfield JS, Shivkumar K, Aijjola OA. Autonomic nervous system and arrhythmias in structural heart disease. Auton Neurosci 2022;243:103037.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        564,
+        109,
+        1022,
+        1347
+      ],
+      "finish": "stop",
+      "score": 0.9505,
+      "text": "68. Herring N, Cranley J, Lokale MN, Li D, Shanks J, Alston EN et al. The cardiac sympathetic co-transmitter galanin reduces acetylcholine release and vagal bradycardia: implications for neural control of cardiac excitability. J Mol Cell Cardiol 2012;52:667–76.\n69. Paul M, Wichter T, Kies P, Gerss J, Wollmann C, Rahbar K et al. Cardiac sympathetic dysfunction in genotyped patients with arrhythmogenic right ventricular cardiomyopathy and risk of recurrent ventricular tachyarrhythmias. J Nucl Med 2011;52:1559–65.\n70. Tilz RR, Lin T, Eckardt L, Deneke T, Andresen D, Wieneke H et al. Ablation outcomes and predictors of mortality following catheter ablation for ventricular tachycardia: data from the German Multicenter Ablation Registry. J Am Heart Assoc 2018;7:e007045.\n71. Wood MA, Simpson PM, Stambler BS, Herre JM, Bernstein RC, Ellenbogen KA. Long-term temporal patterns of ventricular tachyarrhythmias. Circulation 1995;91:2371–7.\n72. Bansch D, Bocker D, Brunn J, Weber M, Breithardt G, Block M. Clusters of ventricular tachycardias signify impaired survival in patients with idiopathic dilated cardiomyopathy and implantable cardioverter defibrillators. J Am Coll Cardiol 2000;36:566–73.\n73. Gatzoulis KA, Andrikopoulos GK, Apostolopoulos T, Sotiropoulos E, Zervopoulos G, Antoniou J et al. Electrical storm is an independent predictor of adverse long-term outcome in the era of implantable defibrillator therapy. Europace 2005;7:184–92.\n74. Kowlg GN, Cha YM. Management of ventricular electrical storm: a contemporary appraisal. Europace 2020;22:1768–80.\n75. Dubner S, Valero E, Pesce R, Zuelgaray JG, Mateos JC, Filho SG et al. A Latin American registry of implantable cardioverter defibrillators: the ICD-LABOR study. Ann Noninvasive Electrocardiol 2005;10:420–8.\n76. Koizumi T, Kamada R, Watanabe M, Yokoshiki H, Temma T, Hagiwara H et al. Predictors of cardiovascular mortality after an electrical storm in patients with structural heart disease. J Cardiol 2022;80:167–71.\n77. Weidner K, Behnes M, Schupp T, Hoppner J, Ansari U, Mueller J et al. Chronic kidney disease impairs prognosis in electrical storm. J Interv Card Electrophysiol 2022;63:13–20.\n78. Weidner KJ, Schupp T, Rusnak J, Muller J, Taton G, Reiser L et al. Prognostic impact of age and gender on patients with electrical storm. Cardiol J 2023;30:204–13.\n79. Sweeney MO, Sherfesee L, DeGroot PJ, Wathen MS, Wilkoff BL. Differences in effects of electrical therapy type for ventricular arrhythmias on mortality in implantable cardioverter-defibrillator patients. Heart Rhythm 2010;7:353–60.\n80. Biton Y, Daimee UA, Baman JR, Kutyifa V, McNitt S, Polonsky B et al. Prognostic importance of defibrillator-appropriate shocks and antitachycardia pacing in patients with mild heart failure. J Am Heart Assoc 2019;8:e010346.\n81. Priori SG, Blomstrom-Lundqvist C, Mazzanti A, Blom N, Borggrefe M, Camm J et al. 2015 ESC guidelines for the management of patients with ventricular arrhythmias and the prevention of the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death of the European Society of Cardiology (ESC). Endorsed by: Association for European Paediatric and Congenital Cardiology (AECP). Eur Heart J 2015;36:2793–67.\n82. Conti S, Pala S, Biagoli V, Del Giorno G, Zucchetti M, Russo E et al. Electrical storm: a clinical and electrophysiological overview. World J Cardiol 2015;7:555–61.\n83. Al'Aref SJ, Ip JE, Markowitz SM, Liu CF, Thomas G, Frenkel D et al. Differentiation of papillary muscle from fascicular and mitral annular ventricular arrhythmias in patients with and without structural heart disease. Circ Arrhythm Electrophysiol 2015;8:616–24.\n84. Tchou P, Mehirdar AA. Bundle branch reentry ventricular tachycardia. Pacing Clin Electrophysiol 1995;18:1427–37.\n85. Mazur A, Kusniec J, Strasberg B. Bundle branch reentrant ventricular tachycardia. Indian Pacing Electrophysiol 2005;5:86–95.\n86. Valles E, Bazan V, Marchinski FE. ECG criteria to identify epicardial ventricular tachycardia in nonischemic cardiomyopathy. Circ Arrhythm Electrophysiol 2010;3:63–71.\n87. Berruezo A, Mont L, Nava S, Chueca E, Bartholomay E, Brugada J. Electrocardiographic recognition of the epicardial origin of ventricular tachycardias. Circulation 2004;109:1842–7.\n88. Reithmann C, Fiek M, Aynur Z, Ulbrich M. Electrocardiographic criteria of epicardial ventricular tachycardia with anterior origin. Clin Res Cardiol 2019;108:254–63.\n89. Nakamura T, Schaeffer B, Tanigawa S, Muthalay RG, John RM, Michaud GF et al. Catheter ablation of polymorphic ventricular tachycardia/fibrillation in patients with and without structural heart disease. Heart Rhythm 2019;16:1021–7.\n90. Skogestad J, Aronsen JM. Hypokalemia-induced arrhythmias and heart failure: new insights and implications for therapy. Front Physiol 2018;9:1500.\n91. Schupp T, Behnes M, Zworowsky MV, Kim SH, Weidner K, Rusnak J et al. Hypokalemia but not hyperkalemia is associated with recurrences of ventricular tachyarrhythmias in ICD recipients. Clin Lab 2020;66:e190645.\n92. Erdogan HI, Gul EE, Gok H, Nikus KC. Therapy-resistant ventricular tachycardia caused by amiodarone-induced thyrotoxicosis: a case report of electrical storm. Am J Emerg Med 2012;30:2092.e5–7.\n93. Kruse JM, Enghard P, Schroder T, Hasper D, Kuhnle Y, Jorres A et al. Weak diagnostic performance of troponin, creatine kinase and creatine kinase-MB to diagnose or exclude myocardial infarction after successful resuscitation. Int J Cardiol 2014;173:216–21.",
+      "type": "reference"
+    },
+    {
+      "box": [
+        565,
+        110,
+        1023,
+        160
+      ],
+      "finish": "stop",
+      "score": 0.9574,
+      "text": "68. Herring N, Cranley J, Lokale MN, Li D, Shanks J, Alston EN et al. The cardiac sympathetic co-transmitter galanin reduces acetylcholine release and vagal bradycardia: implications for neural control of cardiac excitability. J Mol Cell Cardiol 2012;52:667–76.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        161,
+        1022,
+        211
+      ],
+      "finish": "stop",
+      "score": 0.95676,
+      "text": "69. Paul M, Wichter T, Kies P, Gerss J, Wollmann C, Rahbar K et al. Cardiac sympathetic dysfunction in genotyped patients with arrhythmogenic right ventricular cardiomyopathy and risk of recurrent ventricular tachyarrhythmias. J Nucl Med 2011;52:1559–65.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        211,
+        1023,
+        262
+      ],
+      "finish": "stop",
+      "score": 0.9515,
+      "text": "70. Tilz RR, Lin T, Eckardt L, Deneke T, Andresen D, Wieneke H et al. Ablation outcomes and predictors of mortality following catheter ablation for ventricular tachycardia: data from the German Multicenter Ablation Registry. J Am Heart Assoc 2018;7:e007045.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        264,
+        1022,
+        312
+      ],
+      "finish": "stop",
+      "score": 0.94863,
+      "text": "71. Wood MA, Simpson PM, Stambler BS, Herre JM, Bernstein RC, Ellenbogen KA. Long-term temporal patterns of ventricular tachyarrhythmias. Circulation 1995;91:2371-7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        315,
+        1023,
+        364
+      ],
+      "finish": "stop",
+      "score": 0.94363,
+      "text": "72. Bansch D, Bocker D, Brunn J, Weber M, Breithardt G, Block M. Clusters of ventricular tachycardias signify impaired survival in patients with idiopathic dilated cardiomyopathy and implantable cardioverter defibrillators. J Am Coll Cardiol 2000;36:566–73.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        364,
+        1023,
+        416
+      ],
+      "finish": "stop",
+      "score": 0.89328,
+      "text": "73. Gatzoulis KA, Andrikopoulos GK, Apostolopoulos T, Sotiropoulos E, Zervopoulos G, Antoniou J et al. Electrical storm is an independent predictor of adverse long-term outcome in the era of implantable defibrillator therapy. Europace 2005;7:184–92.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        417,
+        1022,
+        449
+      ],
+      "finish": "stop",
+      "score": 0.91875,
+      "text": "74. Kowlgi GN, Cha YM. Management of ventricular electrical storm: a contemporary appraisal. Europace 2020;22:1768–80.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        451,
+        1024,
+        500
+      ],
+      "finish": "stop",
+      "score": 0.93022,
+      "text": "75. Dubner S, Valero E, Pesce R, Zuelgaray JG, Mateos JC, Filho SG et al. A Latin American registry of implantable cardioverter defibrillators: the ICD-LABOR study. Ann Noninvasive Electrocardiol 2005;10:420–8.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        502,
+        1022,
+        550
+      ],
+      "finish": "stop",
+      "score": 0.94478,
+      "text": "76. Koizumi T, Kamada R, Watanabe M, Yokoshiki H, Temma T, Hagiwara H et al. Predictors of cardiovascular mortality after an electrical storm in patients with structural heart disease. J Cardiol 2022;80:167–71.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        553,
+        1023,
+        586
+      ],
+      "finish": "stop",
+      "score": 0.9139,
+      "text": "77. Weidner K, Behnes M, Schupp T, Hoppner J, Ansari U, Mueller J et al. Chronic kidney disease impairs prognosis in electrical storm. J Interv Card Electrophysiol 2022;63:13–20.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        587,
+        1023,
+        620
+      ],
+      "finish": "stop",
+      "score": 0.93115,
+      "text": "78. Weidner KJ, Schupp T, Rusnak J, Muller J, Taton G, Reiser L et al. Prognostic impact of age and gender on patients with electrical storm. Cardiol J 2023;30:204–13.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        567,
+        621,
+        1023,
+        669
+      ],
+      "finish": "stop",
+      "score": 0.95622,
+      "text": "79. Sweeney MO, Sherfesee L, DeGroot PJ, Wathen MS, Wilkoff BL. Differences in effects of electrical therapy type for ventricular arrhythmias on mortality in implantable cardioverter-defibrillator patients. Heart Rhythm 2010;7:353–60.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        672,
+        1023,
+        721
+      ],
+      "finish": "stop",
+      "score": 0.95747,
+      "text": "80. Biton Y, Daimee UA, Baman JR, Kutyifa V, McNitt S, Polonsky B et al. Prognostic importance of defibrillator-appropriate shocks and antitachycardia pacing in patients with mild heart failure. J Am Heart Assoc 2019;8:e010346.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        723,
+        1023,
+        824
+      ],
+      "finish": "stop",
+      "score": 0.9709,
+      "text": "81. Priori SG, Blomstrom-Lundqvist C, Mazzanti A, Blom N, Borggrefe M, Camm J et al. 2015 ESC guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death: the task force for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death of the European Society of Cardiology (ESC). Endorsed by: Association for European Paediatric and Congenital Cardiology (AEPC). Eur Heart J 2015;36:2793–867.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        825,
+        1023,
+        858
+      ],
+      "finish": "stop",
+      "score": 0.94153,
+      "text": "82. Conti S, Pala S, Biagioli V, Del Giorno G, Zucchetti M, Russo E et al. Electrical storm: a clinical and electrophysiological overview. World J Cardiol 2015;7:555–61.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        860,
+        1023,
+        909
+      ],
+      "finish": "stop",
+      "score": 0.93742,
+      "text": "83. Al'Aref SJ, Ip JE, Markowitz SM, Liu CF, Thomas G, Frenkel D et al. Differentiation of papillary muscle from fascicular and mitral annular ventricular arrhythmias in patients with and without structural heart disease. Circ Arrhythm Electrophysiol 2015;8:616–24.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        910,
+        1022,
+        942
+      ],
+      "finish": "stop",
+      "score": 0.92123,
+      "text": "84. Tchou P, Mehdirad AA. Bundle branch reentry ventricular tachycardia. Pacing Clin Electrophysiol 1995;18:1427–37.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        945,
+        1021,
+        976
+      ],
+      "finish": "stop",
+      "score": 0.92013,
+      "text": "85. Mazur A, Kusniec J, Strasberg B. Bundle branch reentrant ventricular tachycardia. Indian Pacing Electrophysiol J 2005;5:86–95.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        978,
+        1023,
+        1011
+      ],
+      "finish": "stop",
+      "score": 0.91534,
+      "text": "86. Valles E, Bazan V, Marchlinski FE. ECG criteria to identify epicardial ventricular tachycardia in nonischemic cardiomyopathy. Circ Arrhythm Electrophysiol 2010;3:63–71.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        1012,
+        1023,
+        1060
+      ],
+      "finish": "stop",
+      "score": 0.93271,
+      "text": "87. Berruezo A, Mont L, Nava S, Chueca E, Bartholomay E, Brugada J. Electrocardiographic recognition of the epicardial origin of ventricular tachycardias. Circulation 2004;109:1842-7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        1062,
+        1023,
+        1095
+      ],
+      "finish": "stop",
+      "score": 0.91441,
+      "text": "88. Reithmann C, Fiek M, Aynur Z, Ulbrich M. Electrocardiographic criteria of epicardial ventricular tachycardia with anterior origin. Clin Res Cardiol 2019;108:254–63.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        1097,
+        1023,
+        1146
+      ],
+      "finish": "stop",
+      "score": 0.93144,
+      "text": "89. Nakamura T, Schaeffer B, Tanigawa S, Muthalaly RG, John RM, Michaud GF et al. Catheter ablation of polymorphic ventricular tachycardia/fibrillation in patients with and without structural heart disease. Heart Rhythm 2019;16:1021-7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        1148,
+        1023,
+        1181
+      ],
+      "finish": "stop",
+      "score": 0.93315,
+      "text": "90. Skogestad J, Aronsen JM. Hypokalemia-induced arrhythmias and heart failure: new insights and implications for therapy. Front Physiol 2018;9:1500.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        1182,
+        1023,
+        1231
+      ],
+      "finish": "stop",
+      "score": 0.9492,
+      "text": "91. Schupp T, Behnes M, Zworowsky MV, Kim SH, Weidner K, Rusnak J et al. Hypokalemia but not hyperkalemia is associated with recurrences of ventricular tachyarrhythmias in ICD recipients. Clin Lab 2020;66:e190645.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        566,
+        1233,
+        1023,
+        1282
+      ],
+      "finish": "stop",
+      "score": 0.95243,
+      "text": "92. Erdogan HI, Gul EE, Gok H, Nikus KC. Therapy-resistant ventricular tachycardia caused by amiodarone-induced thyrotoxicosis: a case report of electrical storm. Am J Emerg Med 2012;30:2092.e5-7.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        565,
+        1284,
+        1024,
+        1348
+      ],
+      "finish": "stop",
+      "score": 0.95061,
+      "text": "93. Kruse JM, Enghard P, Schroder T, Hasper D, Kuhnle Y, Jorres A et al. Weak diagnostic performance of troponin, creatine kinase and creatine kinase-MB to diagnose or exclude myocardial infarction after successful resuscitation. Int J Cardiol 2014;173:216–21.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1072,
+        1133
+      ],
+      "finish": "stop",
+      "score": 0.82412,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

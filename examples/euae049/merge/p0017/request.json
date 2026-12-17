@@ -1,0 +1,202 @@
+{
+  "effort": "low",
+  "images": [
+    "f37523cfac4e637fa62912c9c284e753cb82f3f335255295843fb58c9cda7fdf"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "23635cd252644db5f6150875805cd4b9c11a9a5030a3fb3f089742547c6f92f7",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0017",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        65,
+        29,
+        373,
+        43
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        912,
+        28,
+        938,
+        42
+      ],
+      "17"
+    ],
+    [
+      "C3",
+      "caption",
+      [
+        114,
+        813,
+        134,
+        923
+      ],
+      "**Table 8 Continued**"
+    ],
+    [
+      "C4",
+      "table",
+      [
+        143,
+        82,
+        825,
+        923
+      ],
+      "<table>\n<thead>\n<tr>\n<th colspan=\"7\">Acute treatment</th>\n</tr>\n<tr>\n<th>Vaughan Williams Class</th>\n<th>Drug</th>\n<th>Channels affected</th>\n<th>Dose (i.v.)</th>\n<th>Pharmacokinetics</th>\n<th>Specific use</th>\n<th>Caution</th>\n</tr>\n<tr>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th>Monitoring</th>\n</tr>\n<tr>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th></th>\n<th>Adverse effects</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Class II (BBs)</td>\n<td>Esmolol</td>\n<td>β1-receptor</td>\n<td>Bolus dose: 0.5 mg/kg for 1 min<br/>Infusion: 25–50 µg/kg/min up to 250 µg/kg/min (titrate every 5–10 min)</td>\n<td>5–10 min<br/>NA</td>\n<td>RBC esterase<br/>VT</td>\n<td>Severe sinus bradycardia/severe sinus node disease/AV conduction disturbances without pacemaker, decompensated heart failure, Prinzmetal's angina, asthma/chronic obstructive airway disease, myasthenia gravis</td>\n<td>Heart rate, blood pressure</td>\n<td>Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td>\n</tr>\n<tr>\n<td></td>\n<td>Propranolol</td>\n<td>Non-selective BB</td>\n<td>Bolus dose: 0.15 mg/kg over 10 min,<br/>160 mg/24 h</td>\n<td>3–6 h<br/>NA</td>\n<td>Hepatic<br/>VT, PVCs, LQT</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>Metoprolol</td>\n<td>β1-receptor</td>\n<td>Bolus dose: 2–5 mg every 5 min, up to 3 doses in 15 min</td>\n<td>Tartarate: 3–4 h<br/>Succinate: 3–7 h</td>\n<td>Hepatic<br/>VT, PVCs</td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Class III</td>\n<td>Amiodarone</td>\n<td>I<sub>Na</sub>, I<sub>Kr</sub>, I<sub>Ks</sub>, I<sub>K1</sub>, I<sub>Kr</sub>, I<sub>Ko</sub>, α, β</td>\n<td>Loading dose: 5 mg/kg in 20 min to 2 h, 2–3 times in 24 h and then 600–1200 mg/24 h 8–10 days</td>\n<td>1–2.5 µg/mL<br/>4–14 weeks</td>\n<td>Hepatic<br/>VT, VF, PVCs</td>\n<td>Concomitant digoxin administration, concomitant warfarin administration</td>\n<td>Heart rate, blood pressure</td>\n<td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hypertyroidism, nausea, photosensitivity, skin discoloration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td>\n</tr>\n<tr>\n<td>Beta agonist</td>\n<td>Isoproterenol</td>\n<td>β1 and β2</td>\n<td>0.5–10 µg/min</td>\n<td>2.5–5 min<br/>NA</td>\n<td>Hepatic and pulmonary<br/>IVF, TdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td>\n<td>Coronary artery disease, myocardial ischaemia, convulsions, renal disease, hyperthyroidism</td>\n<td>Heart rate, blood pressure, ECG for ST-elevation</td>\n<td>Tachycardia, hypertension, angina, tremors</td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        845,
+        82,
+        901,
+        923
+      ],
+      "AF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; IVF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia."
+    ],
+    [
+      "C6",
+      "page_footer",
+      [
+        952,
+        223,
+        973,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/eurheart/article/26/4/eurae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "header",
+      [
+        70,
+        32,
+        372,
+        45
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "M2",
+      "page_number",
+      [
+        918,
+        31,
+        938,
+        43
+      ],
+      "17"
+    ],
+    [
+      "M3",
+      "table_caption",
+      [
+        118,
+        817,
+        134,
+        924
+      ],
+      "Table 8 Continued"
+    ],
+    [
+      "M4",
+      "table",
+      [
+        145,
+        82,
+        834,
+        922
+      ],
+      "<table><tr><td colspan=\"11\">Acute treatment</td></tr><tr><td>Vaughan Williams Class</td><td>Drug</td><td>Channels affected</td><td>Dose (i.v.)</td><td></td><td colspan=\"2\">Pharmacokinetics</td><td>Specific use</td><td>Caution</td><td>Monitoring</td><td>Adverse effects</td></tr><tr><td rowspan=\"3\">Class II (BBs)</td><td>Esmolol</td><td>β1-receptor</td><td>Bolus dose: 0.5 mg/kg for 1 minInfusion: 25-50 μg /kg/min up to 250 μg /kg/min (titrate every 5-10 min)</td><td>5-10 min</td><td>NA</td><td>RBC esterase</td><td>VT</td><td>Severe sinus bradycardia/severe sinus node disease/ AV conduction disturbances without pacemaker, Decompensated</td><td>Heart rate, blood pressure</td><td>Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>Bolus dose: 0.15 mg/kg over 10 min, 160 mg/24 h</td><td>3-6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs, LQT</td><td>heart failure, Prinzmetal's angina, asthma/chronic</td><td></td><td></td></tr><tr><td>Metoprolol</td><td>β1-receptor</td><td>Bolus dose: 2-5 mg every 5 min, up to 3 doses in 15 min</td><td>Tartarate: 3-4 hSuccinate: 3-7 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td><td>obstructive airway disease, myasthenia gravis</td><td></td><td></td></tr><tr><td>Class III</td><td>Amiodarone</td><td>\\( I_{Na}, I_{Ca}, I_{Kr}, I_{K1}, I_{KS}, I_{TO}, \\alpha, \\beta \\)</td><td>Loading dose: 5 mg/kg in 20 min to 2 h, 2-3 times in 24 h and then 600-1200 mg/ 24 h 8-10 days</td><td>4-14 weeks</td><td>1-2.5 μg/mL</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Concomitant digoxin administration, concomitant warfarin administration</td><td>Heart rate, blood pressure</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td></tr><tr><td>Beta agonist</td><td>Isoproterenol</td><td>β1 and β2</td><td>0.5-10 μg/min</td><td>2.5-5 min</td><td>NA</td><td>Hepatic and pulmonary</td><td>IVFTdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td><td>Coronary artery disease, myocardial ischaemia convulsions, renal disease, hyperthyroidism</td><td>Heart rate, blood pressure, ECG for ST-elevation</td><td>Tachycardia, hypertension, angina, tremors</td></tr></table>"
+    ],
+    [
+      "M5",
+      "table_footnote",
+      [
+        850,
+        81,
+        904,
+        925
+      ],
+      "AF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; IVF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia."
+    ],
+    [
+      "M6",
+      "aside_text",
+      [
+        958,
+        226,
+        975,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "header",
+      [
+        68,
+        31,
+        374,
+        46
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "P2",
+      "number",
+      [
+        917,
+        30,
+        940,
+        44
+      ],
+      "17"
+    ],
+    [
+      "P3",
+      "table",
+      [
+        153,
+        84,
+        913,
+        930
+      ],
+      "<table><tr><td colspan=\"11\">Acute treatment</td></tr><tr><td rowspan=\"2\">Vaughan Williams Class</td><td rowspan=\"2\">Drug</td><td rowspan=\"2\">Channels affected</td><td rowspan=\"2\">Dose (i.v.)</td><td colspan=\"2\">Pharmacokinetics</td><td>Specific use</td><td>Caution</td><td>Monitoring</td><td colspan=\"2\">Adverse effects</td></tr><tr><td>5-10 min</td><td>NA</td><td>RBC esterase</td><td>VT</td><td>Severe sinus bradycardia/severe sinus node disease/AV conduction disturbances without pacemaker, Decompensated heart failure, Prinzmetal's angina, asthma/chronic obstructive airway disease, myasthenia gravis</td><td>Heart rate, blood pressure</td><td>Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td></tr><tr><td>Class II (BBs)</td><td>Esmolol</td><td>\\(\\beta_{1}\\)-receptor</td><td>Bolus dose: 0.5 mg/kg for 1 min\\nInfusion: 25-50 \\(\\mu g\\)/kg/min up to 250 \\(\\mu g\\)/kg/min (titrate every 5-10 min)</td><td>3-6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs, LQT</td><td>Concomitant digoxin administration, concomitant warfarin administration</td><td>Heart rate, blood pressure</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td></tr><tr><td rowspan=\"2\">Class III</td><td>Propranolol</td><td>Non-selective BB</td><td>Bolus dose: 0.15 mg/kg over 10 min, 160 mg/24 h</td><td>3-6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td><td>Concomitant discolour, TV, VT, VF, PVCs</td><td>Heart rate, blood pressure</td><td>Tachycardia, hypertension, angina, tremors</td></tr><tr><td>Metoprolol</td><td>\\(\\beta_{1}\\)-receptor</td><td>Bolus dose: 2-5 mg every 5 min, up to 3 doses in 15 min</td><td>Tartarate: 3-4 h\\nSuccinate: 3-7 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td><td>Concomitant discolour, TV, VT, VF, PVCs</td><td>Heart rate, blood pressure</td><td>Tachycardia, hypertension, angina, tremors</td></tr><tr><td>Class III</td><td>Amiodarone</td><td>\\(I_{10}I_{20}\\), \\(I_{20}I_{40}\\), \\(I_{40}I_{80}\\)</td><td>Loading dose: 5 mg/kg in 20 min to 2 h, 2-3 times in 24 h and then 600-1200 mg/24 h 8-10 days</td><td>4-14 weeks</td><td>1-2.5 \\(\\mu g/mL\\)</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Concomitant discolour, TV, VT, VF, PVCs</td><td>Heart rate, blood pressure</td><td>Tachycardia, hypertension, angina, tremors</td></tr><tr><td>Beta agonist</td><td>Isoproterenol</td><td>\\(\\beta_{1}\\) and \\(\\beta_{2}\\)</td><td>0.5-10 \\(\\mu g/min\\)</td><td>2.5-5 min</td><td>NA</td><td>Hepatic and pulmonary</td><td>IVF TdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td><td>Coronary artery disease, myocardial ischaemia convulsions, renal disease, hyperthyroidism</td><td>Heart rate, blood pressure, ECG for ST-elevation</td><td>Tachycardia, hypertension, angina, tremors</td></tr><tr><td colspan=\"11\">AF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; IVF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia.</td></tr></table>"
+    ],
+    [
+      "P4",
+      "vision_footnote",
+      [
+        849,
+        82,
+        900,
+        931
+      ],
+      "AF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; VF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia."
+    ],
+    [
+      "P5",
+      "footer",
+      [
+        957,
+        225,
+        977,
+        769
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ]
+  ]
+}

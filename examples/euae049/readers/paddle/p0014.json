@@ -1,0 +1,103 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0014",
+  "image_sha256": "baa913d7910f7ce81a86866d58d098a38896cbeae7a8ef47e16f0bf3dc8284e7",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        66,
+        45,
+        93,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.73409,
+      "text": "14",
+      "type": "number"
+    },
+    {
+      "box": [
+        905,
+        46,
+        1023,
+        66
+      ],
+      "finish": "stop",
+      "score": 0.84662,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        75,
+        129,
+        950,
+        697
+      ],
+      "score": 0.9434,
+      "type": "image"
+    },
+    {
+      "box": [
+        82,
+        712,
+        934,
+        734
+      ],
+      "finish": "stop",
+      "score": 0.79139,
+      "text": "Flowchart 2 ICD interrogation and reprogramming—unnecessary therapy suspected.\\(^{139}\\) ICD, implantable cardioverter-defibrillator.",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        145,
+        827,
+        948,
+        1024
+      ],
+      "score": 0.48591,
+      "type": "image"
+    },
+    {
+      "box": [
+        144,
+        1024,
+        947,
+        1221
+      ],
+      "score": 0.58191,
+      "type": "image"
+    },
+    {
+      "box": [
+        79,
+        1239,
+        1009,
+        1362
+      ],
+      "finish": "stop",
+      "score": 0.93076,
+      "text": "Figure 4 Inappropriate ICD therapy. (A) Fast conducting AF misdetected as VF with ICD shock (arrow), (B) fast conducting AF misdetected as VT with ATP delivered (arrow), (C) noise caused by damaged RV electrode misdetected as VF with ICD shock (arrow). Shock initiates VF. A, atrial signal; AF, atrial fibrillation; Aring, ring pole of atrial electrode; Atip, tip pole of atrial electrode; ATP, anti-tachycardia pacing; CRT, cardiac resynchronization therapy; EGM, intra-cardiac electrogram; F, ventricular fibrillation detected; ICD, implantable cardioverter-defibrillator; LV, signal received by electrode in left ventricle in CRT device; RV, signal received by electrode in the right ventricle; RVring, ring pole of electrode in the right ventricle; RVtip, tip pole of electrode in the right ventricle; STIM, stimulation; VF, ventricular fibrillation; VS or RVs, ventricular sensed event; VT, ventricular tachycardia.",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1073,
+        1132
+      ],
+      "finish": "stop",
+      "score": 0.82003,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "id": "C2",
+      "text": "27",
+      "type": "header"
+    },
+    {
+      "id": "C3",
+      "text": "### 9.4. Autonomic modulation"
+    },
+    {
+      "id": "C5",
+      "text": "<p>While SGB and TEA are usually considered as acute interventions<sup>327</sup> with a transient effect, surgical or thoracoscopic left or bilateral CSD results in permanent afferent and efferent CSD (see Section 8.2.8.).</p>"
+    },
+    {
+      "box": [
+        81,
+        602,
+        480,
+        911
+      ],
+      "id": "C12",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Optimize HF treatment in patients with HFrEF, including BBs, ACE inhibitors/ARB/ARNI, MRAs, and SGLT-2 inhibitors, according to the latest ESC Guidelines on HF management<sup>120,250–252,254</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Perform CA, rather than AAD drug escalation in cCAD patients, if ES due to MSVT has recurred on chronic amiodarone therapy<sup>264,299</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Perform CA in patients with cCAD and ES due to MSVT if AADs are contraindicated, not tolerated, or not desired<sup>302,303</sup></td><td>OBS</td><td>▂▄▆<span style=\"color:white;background-color:#cddfea\">█</span></td></tr><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>Long-term treatment with amiodarone and BB (choosing BB depending on clinical context) may be useful to prevent ES recurrence<sup>263,265,328</sup></td><td>RCT</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr></tbody></table>"
+    },
+    {
+      "id": "C13",
+      "text": "*Continued*"
+    },
+    {
+      "id": "C14",
+      "text": "**Advice Table 7** *Continued*"
+    },
+    {
+      "box": [
+        529,
+        104,
+        928,
+        413
+      ],
+      "id": "C15",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><td>It may be appropriate to offer CA as first-line treatment in cCAD patients with ES due to MSVT, provided that the procedure is performed in experienced centres<sup>185,301,306</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr><tr><td>It may be appropriate to perform CA in patients with NICM, if ES due to MSVT recurs despite AAD therapy and if AADs are contraindicated or not tolerated, provided the procedure is performed in experienced centres<sup>185,313</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr><tr><td>It may be appropriate to perform left or bilateral surgical or thoracoscopic CSD, to reduce burden of MSVT and PVT in ischaemic and NICM in patients with arrhythmia recurrences/ES despite medical therapy and CA and/or those who are not candidates for CA<sup>213,224–226</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr></tbody></table>"
+    },
+    {
+      "box": [
+        529,
+        522,
+        928,
+        926
+      ],
+      "id": "C17",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Perform LCSD in LQTS or CPVT patients with an ICD who are symptomatic on BB and who experience multiple shocks or ES refractory or intolerant to medical therapy<sup>216–219</sup></td><td>OBS</td><td>▂▄▆<span style=\"color:white;background-color:#cddfea\">█</span></td></tr><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>Quinidine therapy may be appropriate in patients with BrS who have recurrent ICD shocks or ES<sup>290,291,329</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr><tr><td>Quinidine in addition to an ICD may be appropriate for ES or recurrent VF in ERS, PVC triggered VF, or IVF patients<sup>197,325</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr><tr><td>Catheter ablation by experienced electrophysiologists may be appropriate in patients with ERS or IVF with recurrent episodes of VF triggered by a similar PVC non-responsive to medical treatment<sup>197,325</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr><tr><td>Catheter ablation of triggering PVCs and/or RVOT epicardial substrate may be appropriate in BrS patients with ES or recurrent appropriate ICD shocks<sup>317–319</sup></td><td>OBS</td><td>▂▄<span style=\"color:white;background-color:#cddfea\">▆█</span></td></tr></tbody></table>"
+    },
+    {
+      "id": "M18",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "M18"
+  ],
+  "printed_page": "27",
+  "section_path": [
+    "9.4. Autonomic modulation",
+    "10. Psychological counselling",
+    "11. Special patient groups",
+    "11.1. Patients with left ventricular assist device"
+  ],
+  "uncertainties": []
+}

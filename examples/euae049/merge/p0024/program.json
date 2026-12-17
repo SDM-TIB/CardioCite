@@ -1,0 +1,29 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        147,
+        83,
+        858,
+        925
+      ],
+      "id": "C4",
+      "text": "<table>\n<thead>\n<tr><th colspan=\"10\">Chronic treatment</th></tr>\n<tr><th>Vaughan Williams class</th><th>Drug</th><th>Channels effected</th><th>Dose (p.o.)</th><th>Half-life</th><th>Metabolism</th><th>Specific use</th><th>Adverse effect</th><th>Monitoring</th><th>Counter indications/warnings</th></tr>\n</thead>\n<tbody>\n<tr><td rowspan=\"5\">Class I</td><td>Quinidine</td><td>I<sub>Na</sub>, I<sub>Kr</sub>, I<sub>to</sub>, M, α</td><td>600–1600 mg<br/>Loading dose:<br/>start 200 mg every 3 h until effect, maximum 3 g in first 24 h</td><td>6–8 h</td><td>Hepatic</td><td>VT, VF,<br/>IVF,<br/>BrS, SQT</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, hypotension, bradycardia<br/>HF exacerbation, diarrhoea, immune thrombocytopenia</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravis<br/>Use with caution in HF</td></tr>\n<tr><td>Procainamide</td><td>I<sub>Na</sub>, I<sub>Kr</sub><br/>ganglionic block</td><td>500–1250 mg q6 h</td><td>3–4 h</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, lupus-like syndrome, bone marrow aplasia</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Myasthenia gravis<br/>Use with caution in HF</td></tr>\n<tr><td>Disopyramide</td><td>I<sub>Na</sub>, I<sub>Kr</sub>,M</td><td>250–750 mg</td><td>4–10 h</td><td>Hepatic</td><td>VT, PVCs</td><td>Negative inotrope, QRS prolongation, AV block, pro-arrhythmia (atrial flutter, monomorphic VT, TdP), anticholinergic effects</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, decompensated HF, congenital QT prolongation, myasthenia gravis</td></tr>\n<tr><td>Mexiletine</td><td>I<sub>Na</sub></td><td>600–1200 mg<br/>Loading dose:<br/>400 mg initially followed by 600 mg in the first 24 h</td><td>10–14 h</td><td>Hepatic</td><td>VT/VF,<br/>LQTS3<br/>LQT2</td><td>Tremor, nausea, paresthesia, numbness</td><td>ECG (QT interval), hepatic function</td><td></td></tr>\n<tr><td>Flecainide</td><td>I<sub>Na</sub></td><td>200–400 mg</td><td>12–27 h</td><td>Hepatic</td><td>VT, PVCs, CPVT</td><td>QRS prolongation, negative inotrope, AV block, sinus bradycardia, pro-arrhythmia (atrial flutter, monomorphic VT, occasional TdP), increase pacing threshold</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BrS, myasthenia gravis</td></tr>\n</tbody>\n</table>",
+      "type": "table"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "P5"
+  ],
+  "printed_page": "24",
+  "section_path": [],
+  "uncertainties": []
+}

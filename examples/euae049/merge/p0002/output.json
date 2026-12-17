@@ -1,0 +1,214 @@
+{
+  "base": "P",
+  "changes": 6,
+  "content_md": "2\n\nR. Lenarczyk et al.\n\nArizona College of Medicine-Phoenix, AZ, USA; ³²Department of Cardiology – Electrophysiology, University of Münster, Münster, Germany; ³³Cardiology, University Hospital Rangueil Toulouse, Toulouse, France; ³⁴Department of Arrhythmias and Pacing, National Institute of Cardiovascular Diseases and the Slovak Medical University School of Medicine, Bratislava, Slovakia; ³⁵Department of Cardiovascular Medicine, Heart, Vascular & Thoracic Institute, Department of Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic, Cardiology, USA; ³⁶Asian Heart and Vascular Center, Singapore, Singapore; and ³⁷Hospital São Vicente – Rede Dor, Department of Cardiology, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil\n\nReceived 6 February 2024; accepted after revision 7 February 2024; online publish-ahead-of-print 8 April 2024\n\n## Abstract\n\nElectrical storm (ES) is a state of electrical instability, manifesting as recurrent ventricular arrhythmias (VAs) over a short period of time (three or more episodes of sustained VA within 24 h, separated by at least 5 min, requiring termination by an intervention). The clinical presentation can vary, but ES is usually a cardiac emergency. Electrical storm mainly affects patients with structural or primary electrical heart disease, often with an implantable cardioverter-defibrillator (ICD). Management of ES requires a multi-faceted approach and the involvement of multi-disciplinary teams, but despite advanced treatment and often invasive procedures, it is associated with high morbidity and mortality. With an ageing population, longer survival of heart failure patients, and an increasing number of patients with ICD, the incidence of ES is expected to increase. This European Heart Rhythm Association clinical consensus statement focuses on pathophysiology, clinical presentation, diagnostic evaluation, and acute and long-term management of patients presenting with ES or clustered VA.\n\n## Graphical Abstract\n\n## Keywords\n\nElectrical storm • Arrhythmia • Ventricular tachycardia • Ventricular fibrillation • Sudden cardiac death • Consensus document\n\n## Table of contents\n\n1. Background.....3\n2. Aim of the document.....3\n3. Review of evidence.....3\n4. Definitions.....3\n5. Scope of the problem.....3\n6. Pathophysiological aspects.....5\n6.1. The vulnerable heart—underlying structural heart disease.....5\n6.2. The vulnerable heart—underlying primary electrical disease.....6\n6.3. External precipitation factors or triggers.....6\n6.4. The autonomic nervous system.....6\n7. Clinical presentation.....6\n8. Acute management.....7\n8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes.....7\n8.1.1. History.....7\n\n8.1.2. Twelve-lead electrocardiogram ..... 7\n8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation ..... 7\n8.1.4. Blood tests ..... 7\n8.1.5. Coronary angiogram, cardiac imaging, and additional diagnostic studies ..... 10\n8.2. Treatment ..... 10\n8.2.1. Electrical storm with haemodynamic instability ..... 10\n8.2.2. Disease-specific aspects ..... 11\n8.2.3. Implantable cardioverter-defibrillator reprogramming ..... 12\n8.2.4. Deep sedation and mechanical ventilation ..... 13\n8.2.4.1. Agents used for (deep) sedation ..... 13\n8.2.5. Pharmacotherapy for the acute management of electrical storm ..... 15\n8.2.5.1. Structural heart disease ..... 15\n8.2.5.2. Primary electrical disease ..... 15\n8.2.6. Mechanical circulatory support ..... 18\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024\n\n![Figure 1](../../figures/p0002-01.png)",
+  "effort": "low",
+  "figures": [
+    {
+      "box": [
+        144,
+        537,
+        945,
+        861
+      ],
+      "caption": "",
+      "file": "../../figures/p0002-01.png",
+      "sha256": "823d6940905097abc318bb01ba53a21c654a02c8edcb112151363610ab8df79c"
+    }
+  ],
+  "flags": [],
+  "image_sha256": "497008c2f7ad5a99d596897c5a8cc77b4421404fd09c91d9483ef5fdfc55cfd3",
+  "inputs": {
+    "chandra": "6a654712b7758e7d606de885f9aaccf0220539d9cd22d30fcb384e1dad8a7bb0",
+    "miner": "af57e0670c1c5117fd1027534fd2ef2cd2dc6eb4e38eb3705d821884bf107acb",
+    "paddle": "ab85f504c74ace5f9f0f5d5ce0aad04fdda3ff080637a529c41ae88fb3def263"
+  },
+  "layout_json": [
+    {
+      "box": [
+        66,
+        45,
+        81,
+        65
+      ],
+      "edited": true,
+      "id": "P1",
+      "text": "2",
+      "type": "header"
+    },
+    {
+      "box": [
+        906,
+        47,
+        1023,
+        67
+      ],
+      "edited": false,
+      "id": "P2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        63,
+        108,
+        1014,
+        177
+      ],
+      "edited": true,
+      "id": "P3",
+      "text": "Arizona College of Medicine-Phoenix, AZ, USA; ³²Department of Cardiology – Electrophysiology, University of Münster, Münster, Germany; ³³Cardiology, University Hospital Rangueil Toulouse, Toulouse, France; ³⁴Department of Arrhythmias and Pacing, National Institute of Cardiovascular Diseases and the Slovak Medical University School of Medicine, Bratislava, Slovakia; ³⁵Department of Cardiovascular Medicine, Heart, Vascular & Thoracic Institute, Department of Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic, Cardiology, USA; ³⁶Asian Heart and Vascular Center, Singapore, Singapore; and ³⁷Hospital São Vicente – Rede Dor, Department of Cardiology, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        188,
+        609,
+        207
+      ],
+      "edited": false,
+      "id": "P4",
+      "text": "Received 6 February 2024; accepted after revision 7 February 2024; online publish-ahead-of-print 8 April 2024",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        251,
+        146,
+        271
+      ],
+      "edited": false,
+      "id": "C5",
+      "text": "## Abstract",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        218,
+        258,
+        1025,
+        460
+      ],
+      "edited": false,
+      "id": "P6",
+      "text": "Electrical storm (ES) is a state of electrical instability, manifesting as recurrent ventricular arrhythmias (VAs) over a short period of time (three or more episodes of sustained VA within 24 h, separated by at least 5 min, requiring termination by an intervention). The clinical presentation can vary, but ES is usually a cardiac emergency. Electrical storm mainly affects patients with structural or primary electrical heart disease, often with an implantable cardioverter-defibrillator (ICD). Management of ES requires a multi-faceted approach and the involvement of multi-disciplinary teams, but despite advanced treatment and often invasive procedures, it is associated with high morbidity and mortality. With an ageing population, longer survival of heart failure patients, and an increasing number of patients with ICD, the incidence of ES is expected to increase. This European Heart Rhythm Association clinical consensus statement focuses on pathophysiology, clinical presentation, diagnostic evaluation, and acute and long-term management of patients presenting with ES or clustered VA.",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        496,
+        235,
+        519
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "## Graphical Abstract",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        144,
+        537,
+        945,
+        861
+      ],
+      "edited": true,
+      "id": "P8",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        62,
+        877,
+        157,
+        899
+      ],
+      "edited": false,
+      "id": "C9",
+      "text": "## Keywords",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        218,
+        884,
+        958,
+        928
+      ],
+      "edited": false,
+      "id": "M10",
+      "text": "Electrical storm • Arrhythmia • Ventricular tachycardia • Ventricular fibrillation • Sudden cardiac death • Consensus document",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        1009,
+        299,
+        1038
+      ],
+      "edited": false,
+      "id": "C11",
+      "text": "## Table of contents",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        64,
+        1053,
+        532,
+        1360
+      ],
+      "edited": true,
+      "id": "P11",
+      "text": "1. Background.....3\n2. Aim of the document.....3\n3. Review of evidence.....3\n4. Definitions.....3\n5. Scope of the problem.....3\n6. Pathophysiological aspects.....5\n6.1. The vulnerable heart—underlying structural heart disease.....5\n6.2. The vulnerable heart—underlying primary electrical disease.....6\n6.3. External precipitation factors or triggers.....6\n6.4. The autonomic nervous system.....6\n7. Clinical presentation.....6\n8. Acute management.....7\n8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes.....7\n8.1.1. History.....7",
+      "type": "list"
+    },
+    {
+      "box": [
+        579,
+        1034,
+        1027,
+        1360
+      ],
+      "edited": true,
+      "id": "P12",
+      "text": "8.1.2. Twelve-lead electrocardiogram ..... 7\n8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation ..... 7\n8.1.4. Blood tests ..... 7\n8.1.5. Coronary angiogram, cardiac imaging, and additional diagnostic studies ..... 10\n8.2. Treatment ..... 10\n8.2.1. Electrical storm with haemodynamic instability ..... 10\n8.2.2. Disease-specific aspects ..... 11\n8.2.3. Implantable cardioverter-defibrillator reprogramming ..... 12\n8.2.4. Deep sedation and mechanical ventilation ..... 13\n8.2.4.1. Agents used for (deep) sedation ..... 13\n8.2.5. Pharmacotherapy for the acute management of electrical storm ..... 15\n8.2.5.1. Structural heart disease ..... 15\n8.2.5.2. Primary electrical disease ..... 15\n8.2.6. Mechanical circulatory support ..... 18",
+      "type": "list"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1072,
+        1135
+      ],
+      "edited": true,
+      "id": "P13",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "2ecdc6b93633e940048c49f5533acf7e60468236d46c242aa0697f3c1f5385e5",
+  "printed_page": "2",
+  "raw_sha256": "1c209ff0a448c34bb30004e7010d4718955c9d6952f9bdff1789812fc5eed36b",
+  "repaired": false,
+  "section_path": [
+    "Abstract",
+    "Graphical Abstract",
+    "Keywords",
+    "Table of contents"
+  ],
+  "source_ocr_sha256": "4b7c95657e5299aacf79eaacabd5f6eaa19d9ad46f42ed5d357af22e4b4878fd",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:32:02+00:00",
+  "word_count": 726,
+  "words_sha256": "359cdb931125624c8f28f487809fca732ae4d0590a9802adb7db032c961dfd56",
+  "zoom": null
+}

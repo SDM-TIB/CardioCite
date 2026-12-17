@@ -1,0 +1,112 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        77,
+        88,
+        914,
+        335
+      ],
+      "id": "C3",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        71,
+        453,
+        471,
+        618
+      ],
+      "id": "C6",
+      "text": "<table><thead><tr><th>Parameter</th><th>Points</th></tr></thead><tbody><tr><td>Pulmonary disease (COPD)</td><td>5</td></tr><tr><td>Age &gt; 60 years</td><td>3</td></tr><tr><td>IHD</td><td>6</td></tr><tr><td>NYHA Class III and IV</td><td>6</td></tr><tr><td>EF &lt; 25%</td><td>3</td></tr><tr><td>Storm electrical</td><td>5</td></tr><tr><td>DM</td><td>3</td></tr><tr><td colspan=\"2\">Low risk: ≤8, median risk: 9–14, high risk: ≥15 points</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        71,
+        624,
+        472,
+        648
+      ],
+      "id": "C7",
+      "text": "COPD, chronic obstructive pulmonary disease; DM, diabetes; EF, ejection fraction; IHD, ischaemic heart disease; NYHA, New York Heart Association;",
+      "type": "footnote"
+    },
+    {
+      "id": "C11",
+      "text": "The autonomic nervous system plays an important role in the genesis of VT/VF.<sup>198–201</sup> (see Section 6.4.). Beta-blocker therapy can decrease the risk of sudden cardiac death.<sup>202</sup> Specifically, in the setting of ES, propranolol has demonstrated better efficacy compared with metoprolol.<sup>149</sup> Of note, the effects of sympathetic activation"
+    },
+    {
+      "id": "C12",
+      "text": "extend beyond those influenced by BB therapy. Elevated sympathetic tone also leads to the release of sympathetic cotransmitters, such as neuropeptide Y, that likely decrease APD and influence arrhythmogenesis.<sup>203,204</sup>"
+    },
+    {
+      "box": [
+        520,
+        705,
+        919,
+        914
+      ],
+      "id": "C17",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Design a management plan for each ES patient in a multi-disciplinary team</td><td>OPN</td><td><span aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr><tr><td>Start i.v. amiodarone (in combination with propranolol) in patients with SHD and reduced systolic function<sup>149</sup></td><td>RCT</td><td><span aria-label=\"4 of 4 bars filled\">▂▄▆█</span></td></tr><tr><td>Quinidine is appropriate in patients with recurrent PVT resistant to amiodarone and BBs, in the early post-MI phase or post-coronary revascularization intervention<sup>150,151</sup></td><td>OBS</td><td><span aria-label=\"3 of 4 bars filled\">▂▄▆<span style=\"color:white\">█</span></span></td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        866,
+        920,
+        920,
+        932
+      ],
+      "id": "C18",
+      "text": "*Continued*",
+      "type": "text"
+    },
+    {
+      "id": "M28",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [
+    {
+      "box": [
+        77,
+        88,
+        914,
+        335
+      ],
+      "caption": "Figure 5 Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator."
+    }
+  ],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "M28"
+  ],
+  "printed_page": "20",
+  "section_path": [
+    "8.2.8. Autonomic modulation",
+    "8.2.8.1. Stellate ganglion block"
+  ],
+  "uncertainties": []
+}

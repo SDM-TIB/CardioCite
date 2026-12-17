@@ -1,0 +1,62 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "M1",
+      "text": "18",
+      "type": "header"
+    },
+    {
+      "id": "C7",
+      "text": "Current temporary modalities for MCS include the intra-aortic balloon pump (IABP), the Impella devices (Abiomed, Danvers, MA, USA), Tandem Heart left atrial-to-femoral bypass (Cardiac Assist Inc., Pittsburgh, PA, USA), extracorporeal membrane oxygenation (ECMO), and peripheral cardiopulmonary bypass. Their main characteristics are depicted in Table 9 and Figure 5. Mechanical circulatory support device selection depends on the patient’s characteristics, required support level, local expertise, and logistics. Notably, the use of temporary MCS is highly complex and should only be performed by experienced multi-disciplinary teams in specialized centres. The role of temporary MCS in ES has not been extensively investigated. Mechanical circulatory support may be helpful in patients presenting with ES in the following scenarios:"
+    },
+    {
+      "box": [
+        520,
+        705,
+        919,
+        926
+      ],
+      "id": "C19",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>MCS may be appropriate in patients with acute ES for optimizing haemodynamics<sup>18,175–177</sup></td><td>RCT</td><td><span aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr><tr><td>MCS may be appropriate in patients undergoing ablation of non-tolerated VAs to support mapping and ablation<sup>179,180</sup></td><td>OBS</td><td><span aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr><tr><td>MCS if started before ablation may be extended to aid elective CA</td><td>OPN</td><td><span aria-label=\"1 of 4 bars filled\">▂<span style=\"color:white\">▄▆█</span></span></td></tr><tr><td>Initiation of MCS prophylactically before CA may be appropriate in high-risk patients, presenting with an ES or clustered VA<sup>119,181,182</sup></td><td>OBS</td><td><span aria-label=\"2 of 4 bars filled\">▂▄<span style=\"color:white\">▆█</span></span></td></tr></tbody></table>"
+    },
+    {
+      "id": "M20",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "M2",
+    "C3",
+    "M4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "P9",
+    "C10",
+    "C11",
+    "C12",
+    "P14",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "M20"
+  ],
+  "printed_page": "18",
+  "section_path": [
+    "8.2.6. Mechanical circulatory support",
+    "8.2.6.1. Rescue therapy in acute haemodynamic decompensation because of refractory, haemodynamically intolerant ventricular arrhythmia",
+    "8.2.6.2. Rescue therapy in peri-procedural acute haemodynamic decompensation because of refractory unstable ventricular arrhythmia in patients undergoing ventricular tachycardia ablation",
+    "8.2.6.3. Prophylactical mechanical circulatory support implantation prior to ventricular tachycardia ablation in patients at high risk of developing haemodynamic instability",
+    "8.2.7. Acute catheter ablation"
+  ],
+  "uncertainties": []
+}

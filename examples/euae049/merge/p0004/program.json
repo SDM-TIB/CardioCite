@@ -1,0 +1,89 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        62,
+        32,
+        71,
+        45
+      ],
+      "id": "C1",
+      "text": "4",
+      "type": "header"
+    },
+    {
+      "box": [
+        827,
+        34,
+        929,
+        44
+      ],
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        72,
+        105,
+        470,
+        386
+      ],
+      "id": "C4",
+      "text": "<table><thead><tr><th>Strength of advice</th><th>Symbol</th></tr></thead><tbody><tr><td>Clinical advice, based on robust published evidence</td><td><span style=\"background-color:#d0e1ec;color:#104c6b\">▂▄▆█</span></td></tr><tr><td>Clinical advice, based on consensus of the writing group</td><td><span style=\"background-color:#d0e1ec;color:#104c6b\">▂▄▆<span style=\"color:#ffffff\">█</span></span></td></tr><tr><td>May be appropriate, based on published evidence</td><td><span style=\"background-color:#d0e1ec;color:#104c6b\">▂▄<span style=\"color:#ffffff\">▆█</span></span></td></tr><tr><td>May be appropriate, based on consensus of the writing group</td><td><span style=\"background-color:#d0e1ec;color:#104c6b\">▂<span style=\"color:#ffffff\">▄▆█</span></span></td></tr><tr><td>Areas of uncertainty</td><td><span style=\"background-color:#d0e1ec;color:#ffffff\">▂▄▆█</span></td></tr><tr><th>Strength of evidence</th><th>Abbreviation</th></tr><tr><td>Meta-analysis of RCTs</td><td>META</td></tr><tr><td>RCT</td><td>RCT</td></tr><tr><td>Observational studies</td><td>OBS</td></tr><tr><td>Expert opinion</td><td>OPN</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "id": "M5",
+      "text": "META: evidence from >1 high-quality RCT or >1 meta-analyses of high-quality RCTs. RCT: evidence from 1 high-quality RCT, >1 moderate-quality RCTs, or meta-analyses of moderate-quality RCTs. OBS: observational or registries studies or meta-analyses of such studies. OPN: randomized, non-randomized, observational studies, or registries with limitations of design or execution. Meta-analyses of such studies. Physiological or mechanistic studies in human subjects. Consensus of expert opinion based on clinical experience. Case series.\nRCT, randomized clinical trial.",
+      "type": "footnote"
+    },
+    {
+      "id": "C8",
+      "text": "<p>The incidence of ES is not significantly different in primary prevention ICD recipients with chronic coronary artery disease (cCAD) or non-ischaemic cardiomyopathy (NICM) during long-term follow-up (5.8 vs. 6.9%, respectively, within 50.9 ± 33.9 months after implantation).<sup>10,13,14</sup> Cardiac resynchronization therapy (CRT) may influence the occurrence of ES. In a retrospective observational study of a mixed cohort of patients with cCAD and NICM, patients with CRT-defibrillator had a lower ES incidence compared with propensity-matched ICD recipients. However, in some patients with CRT, left ventricular (LV) pacing may cause ES and should be disabled in such cases. Nevertheless, CRT-responders had lower ES rates,<sup>12</sup> which may be explained by the association between higher LV ejection fraction (LVEF) and lower risk of ES.<sup>15</sup> With the growing number of patients with ICDs, the number of patients requiring ES management is likely to increase.</p>"
+    },
+    {
+      "box": [
+        72,
+        605,
+        919,
+        895
+      ],
+      "id": "C12",
+      "text": "<table><thead><tr><th colspan=\"2\">Definitions of VA</th></tr></thead><tbody><tr><td>Incessant VT</td><td>Continuous sustained VT that recurs promptly despite repeated intervention for termination over several hours</td></tr><tr><td>Sustained VT</td><td>VT for at least 30 s or which requires an acute intervention for termination</td></tr><tr><td>Non-sustained VT</td><td>Run of consecutive ventricular beats persisting for at least 3 beats to &lt;30 s duration</td></tr><tr><td>Monomorphic VT</td><td>VT with the same QRS morphology from beat to beat</td></tr><tr><td>PVT</td><td>VT showing an abrupt morphological change of the 12-lead ECG VT morphology during an ongoing VT episode</td></tr><tr><td>Bidirectional VT</td><td>VT with beat-to-beat alternation of the frontal QRS axis</td></tr><tr><td>PVT</td><td>VT with continually changing QRS morphology</td></tr><tr><td>TdP</td><td>Subtype of a PVT in the context of QT prolongation, with continually changing QRS complexes that appear to spiral around the baseline of the ECG lead in a sinusoidal pattern</td></tr><tr><td>Short coupled ventricular complexes</td><td>A PVC that interrupts the T-wave of the preceding conducted beat</td></tr><tr><td>VF</td><td>A chaotic rhythm with undulations that are irregular in timing and morphology, without discrete QRS complexes on the surface ECG</td></tr><tr><td>ES</td><td>Three or more episodes of sustained VA occurring within 24 h, separated by at least 5 min, each requiring termination by an intervention</td></tr><tr><td>Clustered VAs</td><td>Two or more sustained VA events within 3 months</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "id": "M13",
+      "text": "ECG, electrocardiogram; ES, electrical storm; PVC, premature ventricular complex; TdP, torsade de pointes; VA, ventricular arrhythmia; VF, ventricular fibrillation; VT, ventricular tachycardia.",
+      "type": "footnote"
+    },
+    {
+      "id": "M14",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "M5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "M13",
+    "M14"
+  ],
+  "printed_page": "4",
+  "section_path": [],
+  "uncertainties": []
+}

@@ -1,0 +1,552 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0035",
+  "image_sha256": "6bec26f720c18859ab67d8709c042db1d6adb070d76fced592aac532e86bcb6c",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.032,
+        0.372,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.917,
+        0.031,
+        0.938,
+        0.043
+      ],
+      "content": "35",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.074,
+        0.492,
+        0.921
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.074,
+        0.492,
+        0.108
+      ],
+      "content": "287. Yang Y, Lv TT, Li SY, Zhang P. Sodium channel blockers in the management of long QT syndrome types 3 and 2: a system review and meta-analysis. J Cardiovasc Electrophysiol 2021;32:3057–67.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.109,
+        0.492,
+        0.154
+      ],
+      "content": "288. Moss AJ, Windle JR, Hall WJ, Zareba W, Robinson JL, McNitt S et al. Safety and efficacy of flecainide in subjects with long QT-3 syndrome (DeltaKPQ mutation): a randomized, double-blind, placebo-controlled clinical trial. Ann Noninvasive Electrocardiol 2005;10:59–66.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.155,
+        0.492,
+        0.19
+      ],
+      "content": "289. Moss AJ, Zareba W, Schwarz KQ, Rosero S, McNitt S, Robinson JL. Ranolazine shortens repolarization in patients with sustained inward sodium current due to type-3 long-QT syndrome. J Cardiovasc Electrophysiol 2008;19:1289–93.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.19,
+        0.492,
+        0.212
+      ],
+      "content": "290. Belhassen B, Glick A, Viskin S. Efficacy of quinidine in high-risk patients with Brugada syndrome. Circulation 2004;110:1731–7.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.212,
+        0.492,
+        0.247
+      ],
+      "content": "291. Andorin A, Gourraud JB, Mansourati J, Fouchard S, le Marec H, Maury P et al. The QUIDAM study: hydroquinidine therapy for the management of Brugada syndrome patients at high arrhythmic risk. Heart Rhythm 2017;14:1147–54.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.247,
+        0.492,
+        0.292
+      ],
+      "content": "292. Leren IS, Saberniak J, Majid E, Haland TF, Edvardsen T, Haugaa KH. Nadolol decreases the incidence and severity of ventricular arrhythmias during exercise stress testing compared with beta1-selective beta-blockers in patients with catecholaminergic polymorphic ventricular tachycardia. Heart Rhythm 2016;13:433–40.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.292,
+        0.492,
+        0.337
+      ],
+      "content": "293. van der Werf C, Kannankeril PJ, Sacher F, Krahn AD, Viskin S, Leenhardt A et al. Flecainide therapy reduces exercise-induced ventricular arrhythmias in patients with catecholaminergic polymorphic ventricular tachycardia. J Am Coll Cardiol 2011;57:2244–54.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.337,
+        0.492,
+        0.372
+      ],
+      "content": "294. Pott C, Dechering DG, Reinke F, Muszynski A, Zellerhoff S, Bittner A et al. Successful treatment of catecholaminergic polymorphic ventricular tachycardia with flecainide: a case report and review of the current literature. Europace 2011;13:897–901.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.372,
+        0.492,
+        0.406
+      ],
+      "content": "295. El-Battrawy I, Besler J, Liebe V, Schimpf R, Tulumen E, Rudic B et al. Long-term follow-up of patients with short QT syndrome: clinical profile and outcome. J Am Heart Assoc 2018;7:e010073.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.406,
+        0.492,
+        0.429
+      ],
+      "content": "296. Giustetto C, Schimpf R, Mazzanti A, Scrocco C, Maury P, Anttonen O et al. Long-term follow-up of patients with short QT syndrome. J Am Coll Cardiol 2011;58:587–95.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.429,
+        0.492,
+        0.475
+      ],
+      "content": "297. Lima da Silva G, Nunes-Ferreira A, Cortez-Dias N, de Sousa J, Pinto F, Caldeira D. Radiofrequency catheter ablation of ventricular tachycardia in ischemic heart disease in light of current practice: a systematic review and meta-analysis of randomized controlled trials. J Interv Card Electrophysiol 2020;59:603–16.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.476,
+        0.492,
+        0.521
+      ],
+      "content": "298. Willems S, Tilz RR, Steven D, Kaab S, Wegscheider K, Geller L et al. Preventive or deferred ablation of ventricular tachycardia in patients with ischemic cardiomyopathy and implantable defibrillator (BERLIN VT): a multicenter randomized trial. Circulation 2020;141:1057–67.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.521,
+        0.492,
+        0.555
+      ],
+      "content": "299. Deyell MW, Steinberg C, Doucette S, Parkash R, Nault I, Gray C et al. Mexiletine or catheter ablation after amiodarone failure in the VANISH trial. J Cardiovasc Electrophysiol 2018;29:603–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.555,
+        0.492,
+        0.589
+      ],
+      "content": "300. Deyell MW, Doucette S, Parkash R, Nault I, Gula L, Gray C et al. Ventricular tachycardia characteristics and outcomes with catheter ablation vs. antiarrhythmic therapy: insights from the VANISH trial. Europace 2022;24:1112–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.589,
+        0.492,
+        0.624
+      ],
+      "content": "301. Ávila P, Berruezo A, Jiménez-Candil J, Tercedor L, Calvo D, Arribas F et al. Bayesian analysis of the substrate ablation vs. antiarrhythmic drug therapy for symptomatic ventricular tachycardia trial. Europace 2023;25:euad181.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.624,
+        0.492,
+        0.669
+      ],
+      "content": "302. Marchlinski FE, Haffajee CI, Beshai JF, Dickfeld TL, Gonzalez MD, Hsia HH et al. Long-term success of irrigated radiofrequency catheter ablation of sustained ventricular tachycardia: post-approval THERMOCOOL VT trial. J Am Coll Cardiol 2016;67:674–83.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.669,
+        0.492,
+        0.715
+      ],
+      "content": "303. Tanner H, Hindricks G, Volkmer M, Furniss S, Kuhlkamp V, Lacroix D et al. Catheter ablation of recurrent scar-related ventricular tachycardia using electroanatomical mapping and irrigated ablation technology: results of the prospective multicenter Euro-VT-study. J Cardiovasc Electrophysiol 2010;21:47–53.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.715,
+        0.492,
+        0.761
+      ],
+      "content": "304. Samuel M, Rivard L, Nault I, Gula L, Essebag V, Parkash R et al. Comparative effectiveness of ventricular tachycardia ablation vs. escalated antiarrhythmic drug therapy by location of myocardial infarction: a sub-study of the VANISH trial. Europace 2022;24:948–58.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.761,
+        0.492,
+        0.807
+      ],
+      "content": "305. Farkowski MM, Karlinski M, Pytkowski M, de Asmundis C, Lewandowski M, Mugnai G et al. Mexiletine for recurrent ventricular tachycardia in adult patients with structural heart disease and implantable cardioverter defibrillator: an EHRA systematic review. Europace 2022;24:1504–11.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.807,
+        0.492,
+        0.841
+      ],
+      "content": "306. Huang K, Bennett RG, Campbell T, Lee V, Turnbull S, Chik WWB et al. Early catheter ablation versus initial medical therapy for ventricular tachycardia storm. Circ Arrhythm Electrophysiol 2022;15:e011129.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.841,
+        0.492,
+        0.887
+      ],
+      "content": "307. Tung R, Vaseghi M, Frankel DS, Vergara P, Di Biase L, Nagashima K et al. Freedom from recurrent ventricular tachycardia after catheter ablation is associated with improved survival in patients with structural heart disease: an international VT ablation center collaborative group study. Heart Rhythm 2015;12:1997–2007.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.887,
+        0.492,
+        0.921
+      ],
+      "content": "308. Vergara P, Tzou WS, Tung R, Brombin C, Nonis A, Vaseghi M et al. Predictive score for identifying survival and recurrence risk profiles in patients undergoing ventricular tachycardia ablation: the I-VT score. Circ Arrhythm Electrophysiol 2018;11:e006730.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.074,
+        0.941,
+        0.921
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.074,
+        0.94,
+        0.12
+      ],
+      "content": "309. Acosta J, Cabanelas N, Penela D, Fernandez-Armenta J, Andreu D, Borras R et al. Long-term benefit of first-line peri-implantable cardioverter-defibrillator implant ventricular tachycardia-substrate ablation in secondary prevention patients. Europace 2017;19:976–82.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.12,
+        0.94,
+        0.166
+      ],
+      "content": "310. Bai R, Di Biase L, Shivkumar K, Mohanty P, Tung R, Santangeli P et al. Ablation of ventricular arrhythmias in arrhythmogenic right ventricular dysplasia/cardiomyopathy: arrhythmia-free survival after endo-epicardial substrate based mapping and ablation. Circ Arrhythm Electrophysiol 2011;4:478–85.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.166,
+        0.94,
+        0.2
+      ],
+      "content": "311. Bogun FM, Desjardins B, Good E, Gupta S, Crawford T, Oral H et al. Delayed-enhanced magnetic resonance imaging in nonischemic cardiomyopathy: utility for identifying the ventricular arrhythmia substrate. J Am Coll Cardiol 2009;53:1138–45.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.2,
+        0.94,
+        0.246
+      ],
+      "content": "312. Vaseghi M, Hu TY, Tung R, Vergara P, Frankel DS, Di Biase L et al. Outcomes of catheter ablation of ventricular tachycardia based on etiology in nonischemic heart disease: an international ventricular tachycardia ablation center collaborative study. JACC Clin Electrophysiol 2018;4:1141–50.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.246,
+        0.94,
+        0.292
+      ],
+      "content": "313. Briceno DF, Gupta T, Romero J, Kolte D, Khera S, Villablanca PA et al. Catheter ablation of ventricular tachycardia in nonischemic cardiomyopathy: a propensity score-matched analysis of in-hospital outcomes in the United States. J Cardiovasc Electrophysiol 2018;29:771–9.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.292,
+        0.94,
+        0.337
+      ],
+      "content": "314. Towbin JA, McKenna WJ, Abrams DJ, Ackerman MJ, Calkins H, Darrieux FCC et al. 2019 HRS expert consensus statement on evaluation, risk stratification, and management of arrhythmogenic cardiomyopathy: executive summary. Heart Rhythm 2019;16:e373–407.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.337,
+        0.94,
+        0.394
+      ],
+      "content": "315. Henz BD, do Nascimento TA, Dietrich Cde O, Dalegrave C, Hernandes V, Mesas CE et al. Simultaneous epicardial and endocardial substrate mapping and radiofrequency catheter ablation as first-line treatment for ventricular tachycardia and frequent ICD shocks in chronic chagasic cardiomyopathy. J Interv Card Electrophysiol 2009;26:195–205.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.394,
+        0.94,
+        0.43
+      ],
+      "content": "316. Pisani CF, Romero J, Lara S, Hardy C, Chokr M, Sacilotto L et al. Efficacy and safety of combined endocardial/epicardial catheter ablation for ventricular tachycardia in Chagas disease: a randomized controlled study. Heart Rhythm 2020;17:1510–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.43,
+        0.94,
+        0.464
+      ],
+      "content": "317. Nademanee K, Chung FP, Sacher F, Nogami A, Nakagawa H, Jiang C et al. Long-term outcomes of Brugada substrate ablation: a report from BRAVO (Brugada ablation of VF substrate ongoing multicenter registry). Circulation 2023;147:1568–78.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.464,
+        0.94,
+        0.509
+      ],
+      "content": "318. Nademanee K, Veerakul G, Chandanamattha P, Chaothawee L, Ariyachaipanich A, Jirasirirojanakorn K et al. Prevention of ventricular fibrillation episodes in Brugada syndrome by catheter ablation over the anterior right ventricular outflow tract epicardium. Circulation 2011;123:1270–9.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.509,
+        0.94,
+        0.544
+      ],
+      "content": "319. Pappone C, Ciconte G, Manguso F, Vicedomini G, Mecarocci V, Conti M et al. Assessing the malignant ventricular arrhythmic substrate in patients with Brugada syndrome. J Am Coll Cardiol 2018;71:1631–46.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.544,
+        0.94,
+        0.579
+      ],
+      "content": "320. Pappone C, Brugada J, Vicedomini G, Ciconte G, Manguso F, Saviano M et al. Electrical substrate elimination in 135 consecutive patients with Brugada syndrome. Circ Arrhythm Electrophysiol 2017;10:e005053.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.579,
+        0.94,
+        0.601
+      ],
+      "content": "321. Wilde AA, Nademanee K. Epicardial substrate ablation in Brugada syndrome: time for a randomized trial!. Circ Arrhythm Electrophysiol 2015;8:1306–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.601,
+        0.94,
+        0.636
+      ],
+      "content": "322. Haissaguerre M, Extramiana F, Hocini M, Cauchemez B, Jaïs P, Cabrera JA et al. Mapping and ablation of ventricular fibrillation associated with long-QT and Brugada syndromes. Circulation 2003;108:925–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.636,
+        0.94,
+        0.669
+      ],
+      "content": "323. Pappone C, Ciconte G, Anastasia L, Gaita F, Grant E, Micaglio E et al. Right ventricular epicardial arrhythmogenic substrate in long-QT syndrome patients at risk of sudden death. Europace 2023;25:948–55.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.669,
+        0.94,
+        0.704
+      ],
+      "content": "324. Blackwell DJ, Faggioni M, Wleklinski MJ, Gomez-Hurtado N, Venkataraman R, Gibbs CE et al. The Purkinje-myocardial junction is the anatomic origin of ventricular arrhythmia in CPVT. JCI Insight 2022;7:e151893.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.704,
+        0.94,
+        0.738
+      ],
+      "content": "325. Nademanee K, Haissaguerre M, Hocini M, Nogami A, Cheniti G, Duchateau J et al. Mapping and ablation of ventricular fibrillation associated with early repolarization syndrome. Circulation 2019;140:1477–90.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.738,
+        0.94,
+        0.772
+      ],
+      "content": "326. van Weperen VYH, Vos MA, Ajijola OA. Autonomic modulation of ventricular electrical activity: recent developments and clinical implications. Clin Auton Res 2021;31:659–76.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.772,
+        0.94,
+        0.817
+      ],
+      "content": "327. Savastano S, Dusi V, Baldi E, Rordorf R, Sanzo A, Camporotondo R et al. Anatomical-based percutaneous left stellate ganglion block in patients with drug-refractory electrical storm and structural heart disease: a single-centre case series. Europace 2021;23:581–6.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.818,
+        0.94,
+        0.864
+      ],
+      "content": "328. Boutitie F, Boissel JP, Connolly SJ, Camm AJ, Cairns JA, Julian DG et al. Amiodarone interaction with beta-blockers: analysis of the merged EMIAT (European myocardial infarct amiodarone trial) and CAMIAT (Canadian amiodarone myocardial infarction trial) databases. The EMIAT and CAMIAT investigators. Circulation 1999;99:2268–75.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.864,
+        0.94,
+        0.898
+      ],
+      "content": "329. Mazzanti A, Tenuta E, Marino M, Pagan E, Morini M, Memmi M et al. Efficacy and limitations of quinidine in patients with Brugada syndrome. Circ.: Arrhythmia Electrophysiol. 2019;12:1–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.518,
+        0.898,
+        0.94,
+        0.921
+      ],
+      "content": "330. Sears SF Jr, Conti JB. Quality of life and psychological functioning of ICD patients. Heart 2002;87:488–93.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.957,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

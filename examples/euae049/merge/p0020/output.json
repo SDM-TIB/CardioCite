@@ -1,0 +1,272 @@
+{
+  "base": "C",
+  "changes": 8,
+  "content_md": "20\n\nR. Lenarczyk et al.\n\n**Figure 5** Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.\n\n**Table 10** PAINESD scores\n\n<table><thead><tr><th>Parameter</th><th>Points</th></tr></thead><tbody><tr><td>Pulmonary disease (COPD)</td><td>5</td></tr><tr><td>Age &gt; 60 years</td><td>3</td></tr><tr><td>IHD</td><td>6</td></tr><tr><td>NYHA Class III and IV</td><td>6</td></tr><tr><td>EF &lt; 25%</td><td>3</td></tr><tr><td>Storm electrical</td><td>5</td></tr><tr><td>DM</td><td>3</td></tr><tr><td colspan=\"2\">Low risk: ≤8, median risk: 9–14, high risk: ≥15 points</td></tr></tbody></table>\n\nCOPD, chronic obstructive pulmonary disease; DM, diabetes; EF, ejection fraction; IHD, ischaemic heart disease; NYHA, New York Heart Association;\n\n<p>Catheter ablation in patients presenting with ES and PVT/VFs can be challenging. Trigger elimination is an effective strategy to achieve short-term and long-term ES freedom in post-MI patients with focally triggered VF storm (see Sections 8.1. and 8.2.2.).<sup>188–190</sup> Epicardial approach may be needed in refractory cases in NICM, but also in cCAD patients.<sup>191–193</sup> Due to the complex nature of VA ablations in ES that often require MCS, epicardial access, skilled operators, and support of multi-disciplinary staff, performing these ablations in experienced centres after initial stabilization is advised.</p>\n\nUrgent heart transplantation may be an option for selected patients who have a VA storm refractory to the therapy.\n\n### 8.2.8. Autonomic modulation\n\nThe autonomic nervous system plays an important role in the genesis of VT/VF.<sup>198–201</sup> (see Section 6.4.). Beta-blocker therapy can decrease the risk of sudden cardiac death.<sup>202</sup> Specifically, in the setting of ES, propranolol has demonstrated better efficacy compared with metoprolol.<sup>149</sup> Of note, the effects of sympathetic activation\n\nextend beyond those influenced by BB therapy. Elevated sympathetic tone also leads to the release of sympathetic cotransmitters, such as neuropeptide Y, that likely decrease APD and influence arrhythmogenesis.<sup>203,204</sup>\n\nIn addition to increasing sympathetic efferent tone, sympathetic afferent activation may also play a role by inhibiting vagal tone. Therefore, sympathetic neuromodulatory therapies, such as stellate ganglion blockade (SGB), thoracic epidural anaesthesia (TEA), cardiac sympathetic denervation (CSD), and renal denervation (RDN), by changing efferent and afferent sympathetic signalling of the heart (afferent renal and efferent heart signalling in case of RDN), address mechanisms beyond blockade of beta-adrenergic receptors.\n\n#### 8.2.8.1. Stellate ganglion block\n\nStellate ganglion block is performed with an anaesthetic agent (bupivacaine or ropivacaine) at the left or bilateral stellate ganglia level under\n\n**Advice Table 4** Acute treatment of ES in SHD\n\n<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Design a management plan for each ES patient in a multi-disciplinary team</td><td>OPN</td><td>▂▄▆█</td></tr><tr><td>Start i.v. amiodarone (in combination with propranolol) in patients with SHD and reduced systolic function<sup>149</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Quinidine is appropriate in patients with recurrent PVT resistant to amiodarone and BBs, in the early post-MI phase or post-coronary revascularization intervention<sup>150,151</sup></td><td>OBS</td><td>▂▄▆█</td></tr></tbody></table>\n\n*Continued*\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024\n\n![Figure 1](../../figures/p0020-01.png)",
+  "effort": "low",
+  "figures": [
+    {
+      "box": [
+        85,
+        129,
+        1005,
+        491
+      ],
+      "caption": "Figure 5 Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.",
+      "file": "../../figures/p0020-01.png",
+      "sha256": "d39c404065693883689508126764fe9af0a44018acb4ef1762f1aaed6c4d6e87"
+    }
+  ],
+  "flags": [],
+  "image_sha256": "c6233745f09d2841ec4c2d5f6107796dbb292cbfdd5456bb285829ff9d9d61ec",
+  "inputs": {
+    "chandra": "688756e3e1ad16de5832702536bd9462d296a649cf802030df1d23da03b558b9",
+    "miner": "3bee5c4296db1fa5efae7930f11560f56b7b0c3d59ae2f5f246a686f81f1d277",
+    "paddle": "96ef41c22a092bd4714d187e8a88daf6ae17dc657f78191417710238592be28e"
+  },
+  "layout_json": [
+    {
+      "box": [
+        64,
+        41,
+        91,
+        63
+      ],
+      "edited": false,
+      "id": "C1",
+      "text": "20",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        898,
+        43,
+        1023,
+        63
+      ],
+      "edited": false,
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        85,
+        129,
+        1005,
+        491
+      ],
+      "edited": true,
+      "id": "C3",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        79,
+        485,
+        1005,
+        531
+      ],
+      "edited": false,
+      "id": "C4",
+      "text": "**Figure 5** Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.",
+      "type": "caption"
+    },
+    {
+      "box": [
+        73,
+        629,
+        271,
+        649
+      ],
+      "edited": false,
+      "id": "C5",
+      "text": "**Table 10** PAINESD scores",
+      "type": "caption"
+    },
+    {
+      "box": [
+        78,
+        664,
+        518,
+        906
+      ],
+      "edited": true,
+      "id": "C6",
+      "text": "<table><thead><tr><th>Parameter</th><th>Points</th></tr></thead><tbody><tr><td>Pulmonary disease (COPD)</td><td>5</td></tr><tr><td>Age &gt; 60 years</td><td>3</td></tr><tr><td>IHD</td><td>6</td></tr><tr><td>NYHA Class III and IV</td><td>6</td></tr><tr><td>EF &lt; 25%</td><td>3</td></tr><tr><td>Storm electrical</td><td>5</td></tr><tr><td>DM</td><td>3</td></tr><tr><td colspan=\"2\">Low risk: ≤8, median risk: 9–14, high risk: ≥15 points</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        78,
+        915,
+        519,
+        950
+      ],
+      "edited": true,
+      "id": "C7",
+      "text": "COPD, chronic obstructive pulmonary disease; DM, diabetes; EF, ejection fraction; IHD, ischaemic heart disease; NYHA, New York Heart Association;",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        62,
+        1012,
+        530,
+        1189
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "<p>Catheter ablation in patients presenting with ES and PVT/VFs can be challenging. Trigger elimination is an effective strategy to achieve short-term and long-term ES freedom in post-MI patients with focally triggered VF storm (see Sections 8.1. and 8.2.2.).<sup>188–190</sup> Epicardial approach may be needed in refractory cases in NICM, but also in cCAD patients.<sup>191–193</sup> Due to the complex nature of VA ablations in ES that often require MCS, epicardial access, skilled operators, and support of multi-disciplinary staff, performing these ablations in experienced centres after initial stabilization is advised.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        1187,
+        529,
+        1229
+      ],
+      "edited": false,
+      "id": "C9",
+      "text": "Urgent heart transplantation may be an option for selected patients who have a VA storm refractory to the therapy.",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        1246,
+        299,
+        1267
+      ],
+      "edited": false,
+      "id": "C10",
+      "text": "### 8.2.8. Autonomic modulation",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        62,
+        1267,
+        530,
+        1368
+      ],
+      "edited": true,
+      "id": "C11",
+      "text": "The autonomic nervous system plays an important role in the genesis of VT/VF.<sup>198–201</sup> (see Section 6.4.). Beta-blocker therapy can decrease the risk of sudden cardiac death.<sup>202</sup> Specifically, in the setting of ES, propranolol has demonstrated better efficacy compared with metoprolol.<sup>149</sup> Of note, the effects of sympathetic activation",
+      "type": "text"
+    },
+    {
+      "box": [
+        553,
+        614,
+        1023,
+        695
+      ],
+      "edited": true,
+      "id": "C12",
+      "text": "extend beyond those influenced by BB therapy. Elevated sympathetic tone also leads to the release of sympathetic cotransmitters, such as neuropeptide Y, that likely decrease APD and influence arrhythmogenesis.<sup>203,204</sup>",
+      "type": "text"
+    },
+    {
+      "box": [
+        553,
+        693,
+        1023,
+        850
+      ],
+      "edited": false,
+      "id": "C13",
+      "text": "In addition to increasing sympathetic efferent tone, sympathetic afferent activation may also play a role by inhibiting vagal tone. Therefore, sympathetic neuromodulatory therapies, such as stellate ganglion blockade (SGB), thoracic epidural anaesthesia (TEA), cardiac sympathetic denervation (CSD), and renal denervation (RDN), by changing efferent and afferent sympathetic signalling of the heart (afferent renal and efferent heart signalling in case of RDN), address mechanisms beyond blockade of beta-adrenergic receptors.",
+      "type": "text"
+    },
+    {
+      "box": [
+        553,
+        885,
+        751,
+        909
+      ],
+      "edited": false,
+      "id": "C14",
+      "text": "#### 8.2.8.1. Stellate ganglion block",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        553,
+        909,
+        1023,
+        950
+      ],
+      "edited": false,
+      "id": "C15",
+      "text": "Stellate ganglion block is performed with an anaesthetic agent (bupivacaine or ropivacaine) at the left or bilateral stellate ganglia level under",
+      "type": "text"
+    },
+    {
+      "box": [
+        564,
+        997,
+        905,
+        1019
+      ],
+      "edited": false,
+      "id": "C16",
+      "text": "**Advice Table 4** Acute treatment of ES in SHD",
+      "type": "caption"
+    },
+    {
+      "box": [
+        572,
+        1034,
+        1011,
+        1340
+      ],
+      "edited": true,
+      "id": "C17",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Design a management plan for each ES patient in a multi-disciplinary team</td><td>OPN</td><td>▂▄▆█</td></tr><tr><td>Start i.v. amiodarone (in combination with propranolol) in patients with SHD and reduced systolic function<sup>149</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Quinidine is appropriate in patients with recurrent PVT resistant to amiodarone and BBs, in the early post-MI phase or post-coronary revascularization intervention<sup>150,151</sup></td><td>OBS</td><td>▂▄▆█</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        953,
+        1349,
+        1012,
+        1366
+      ],
+      "edited": true,
+      "id": "C18",
+      "text": "*Continued*",
+      "type": "text"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M28",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "36ff06e963ebae8e832d934d6cf5f7c77f3718ce4e53d7650d4e3f1ec830da53",
+  "printed_page": "20",
+  "raw_sha256": "d82efdbf301f7fe00e80032e901c4c9ee93507a9f9e987cab0808e66394f2200",
+  "repaired": false,
+  "section_path": [
+    "8.2.8. Autonomic modulation",
+    "8.2.8.1. Stellate ganglion block"
+  ],
+  "source_ocr_sha256": "ae081da844c666ac7a19b918d26767fbaebe0222b5bad17db0a5726a99c9398a",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:37:19+00:00",
+  "word_count": 463,
+  "words_sha256": "5d59a1c3e61f6b000d5975acb043e9ce0a733102265317efef760be95a4d50e7",
+  "zoom": null
+}

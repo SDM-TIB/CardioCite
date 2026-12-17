@@ -1,0 +1,152 @@
+.shell .sheetCard {
+  background: white;
+  border: 1px solid #dfe8f3;
+  padding: 0;
+  border-radius: 14px;
+  margin-top: 8px;
+  overflow: hidden;
+}
+.shell .sheetCard .sourceHead {
+  padding: 12px;
+  align-items: flex-start;
+  border: 0;
+  gap: 12px;
+  text-align: left;
+}
+.shell .sheetCard .sourceHead:hover {
+  background: #f3f8ff;
+}
+.sheetCard .sourceHead small {
+  margin: 0 0 4px;
+  font-variant-numeric: tabular-nums;
+}
+.sheetCard .sourceHead svg {
+  color: #2363ad;
+}
+.visualAid {
+  --line: #dae6f3;
+  --blue: #1457a5;
+  margin: 20px 0 14px;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(145deg, #edf5ff, #f6f9fd);
+  color: #172f4c;
+  container-type: inline-size;
+}
+.visualAid .aidToolbar,
+.visualAid .aidBar,
+.visualAid .aidNav,
+.visualAid .aidPills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.visualAid .aidToolbar {
+  margin: 0 2px 12px;
+  font-size: 14px;
+  color: #234b7d;
+}
+.aidToolbar strong {
+  font-weight: 600;
+  line-height: 1.3;
+}
+.aidNav {
+  margin-left: auto;
+  font-size: 12px;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+.visualAid .aidNav button {
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  background: white;
+}
+.visualAid .aidNav button:disabled {
+  opacity: 0.42;
+}
+.aidPair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.aidSheet {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  min-width: 0;
+}
+.aidBar {
+  justify-content: space-between;
+  font-size: 12px;
+  color: #546b87;
+}
+.aidBar span {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+.visualAid .openOriginal,
+.visualAid .aidPills button {
+  background: #ecf4ff;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 550;
+  gap: 3px;
+  flex: none;
+  white-space: nowrap;
+  padding: 5px 9px;
+  border-radius: 20px;
+}
+.visualAid .openOriginal svg {
+  width: 15px;
+  height: 15px;
+}
+.visualAid .openOriginal:hover,
+.visualAid .aidPills button[aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+}
+.visualAid .aidTrack {display:flex;gap:4px;margin:0 0 10px}
+.visualAid .aidTrack button {flex:1;padding:8px 0;background:none;min-width:0}
+.aidTrack button::before {content:"";display:block;width:100%;height:4px;background:#d1dfed;border-radius:4px}
+.aidTrack button[aria-pressed=true]::before {background:#1766c1}
+.visualAid .aidSheet {display:flex;flex-direction:column;padding:clamp(16px,4cqw,26px);box-shadow:0 5px 16px #16395708}
+.aidIndex {font:600 14px/1 system-ui;font-variant-numeric:tabular-nums;color:#275f99}
+.aidTags {display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.aidTags b {font-weight:600;letter-spacing:-.04em;font-size:clamp(20px,4cqw,28px);line-height:1.2;color:#0c519e}
+.aidTags b+b {font-size:14px;letter-spacing:0;border-radius:10px;padding:6px 10px;background:#e6f5f2;color:#146457;align-self:center}
+.visualAid .aidSheet p {margin:16px 0 22px;line-height:1.55;font-size:clamp(16px,2.7cqw,19px);letter-spacing:-.018em;overflow-wrap:anywhere;text-wrap:pretty}
+.visualAid .aidPage {margin-top:auto;display:flex;align-items:center;text-align:left;gap:12px;padding:14px 0 0;border-top:1px solid #e6edf5;border-radius:0;color:#30547e}
+.visualAid .aidPage img {width:34px;max-height:52px;object-fit:contain;box-shadow:0 2px 6px #173a6626}
+.visualAid .aidPage span {flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:13px}
+.visualAid .aidPage small {display:block;overflow:hidden;text-overflow:ellipsis;color:#617792;margin-bottom:4px}
+.visualAid .aidPage:hover {color:#0654ba}
+.aidPills {flex-wrap:wrap;margin-top:12px}
+.replyActions .switchView {width:auto;padding:6px 10px;display:inline-flex;gap:6px;font-size:13px;white-space:nowrap}
+.replyActions {flex-wrap:wrap}
+@container(max-width:540px){.aidPair{grid-template-columns:1fr}}
+@container (min-width:480px) {
+  .aidSingle .aidSheet {
+    position:relative;
+    padding-left:calc(27% + 28px);
+    min-height:clamp(210px,36cqw,285px);
+    background:linear-gradient(112deg,#eef6ff 0%,white 38%);
+  }
+  .aidSingle .aidPage img {
+    position:absolute;
+    left:4%;
+    top:50%;
+    transform: translateY(-50%) rotate(-3deg);
+    width:22%;
+    max-height:80%;
+    object-fit:contain;
+    border-radius:5px;
+    box-shadow:0 12px 24px #19406922,0 1px 5px #16365718;
+    transition:transform .2s ease;
+  }
+  .aidSingle .aidPage:hover img {transform:translateY(-50%) scale(1.04)}
+}

@@ -1,0 +1,215 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0027",
+  "image_sha256": "09bcc8ad4f2f379e4d75cffaf9d61ef8f947ef9ecd7773c28443d170ca6f6cbf",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.372,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.916,
+        0.031,
+        0.939,
+        0.043
+      ],
+      "content": "27",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.074,
+        0.345,
+        0.09
+      ],
+      "content": "9.4. Autonomic modulation",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.092,
+        0.491,
+        0.146
+      ],
+      "content": "Electrical storm recurrences are common, especially within the first year after the acute event. The pro-arrhythmic effect of sympathetic–parasympathetic imbalance may still play an important role beyond the acute phase, \\( ^{249,326} \\) and initiation of long-term BB therapy is appropriate. \\( ^{26,149} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.146,
+        0.49,
+        0.186
+      ],
+      "content": "While SGB and TEA are usually considered as acute interventions \\( ^{327} \\) with a transient effect, surgical or thoracoscopic left or bilateral CSD results in permanent afferent and efferent CSD (see Section 8.2.8.).",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.208,
+        0.414,
+        0.23
+      ],
+      "content": "10. Psychological counselling",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.234,
+        0.494,
+        0.421
+      ],
+      "content": "Symptoms of depression and anxiety are observed in 24–87% of ICD patients and impact the mental and functional quality of life. \\( ^{330} \\)  Both the concern of receiving an ICD shock and the experience of ICD shocks contribute to psychological distress. Young age (<50 years), frequent ICD shocks, and poor understanding of their cardiac condition or their device have been associated with increased distress. \\( ^{330} \\)  In a recent subanalysis from the Danish Trial, shocks during follow-up were associated with depression, anxiety, and ICD concerns. \\( ^{331} \\)  Depression and anxiety are associated with increased mortality in HF patients, \\( ^{332} \\)  and anxiety was associated with an increased risk of VAs in ICD patients. \\( ^{333} \\)  As a consequence, psychological counselling is advised as part of the multi-disciplinary care for ES patients. Noteworthy, in a recent EHRA-initiated survey, only 46% of the surveyed European electrophysiology (EP) centres refer patients to psychological counselling after ES. \\( ^{334} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.442,
+        0.38,
+        0.463
+      ],
+      "content": "11. Special patient groups",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.47,
+        0.472,
+        0.504
+      ],
+      "content": "11.1. Patients with left ventricular assist device",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.507,
+        0.492,
+        0.535
+      ],
+      "content": "Ventricular arrhythmias and ES are common in patients with implanted LV assist device (LVAD), with reported incidences of 20–50",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.077,
+        0.566,
+        0.478,
+        0.594
+      ],
+      "content": "Advice Table 7 Chronic treatment of patients with SHD who present with an ES after initial stabilization",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.6,
+        0.487,
+        0.911
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Optimize HF treatment in patients with HFrEF, including BBs, ACE inhibitors/ARB/ARNI, MRAs, and SGLT-2 inhibitors, according to the latest ESC Guidelines on HF management120,250-252,254</td><td>RCT</td><td></td></tr><tr><td>Perform CA, rather than AAD drug escalation in cCAD patients, if ES due to MSVT has recurred on chronic amiodarone therapy264,299</td><td>RCT</td><td></td></tr><tr><td>Perform CA in patients with cCAD and ES due to MSVT if AADs are contraindicated, not tolerated, or not desired302,303</td><td>OBS</td><td></td></tr><tr><td colspan=\"3\">May be appropriate TO DO</td></tr><tr><td>Long-term treatment with amiodarone and BB (choosing BB depending on clinical context) may be useful to prevent ES recurrence263,265,328</td><td>RCT</td><td></td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.426,
+        0.917,
+        0.482,
+        0.928
+      ],
+      "content": "Continued",
+      "type": "table_footnote"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.527,
+        0.082,
+        0.728,
+        0.096
+      ],
+      "content": "Advice Table 7 Continued",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.527,
+        0.103,
+        0.936,
+        0.416
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td>It may be appropriate to offer CA as first-line treatment in cCAD patients with ES due to MSVT, provided that the procedure is performed in experienced centres\\( ^{185,301,306} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAqACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3e4u0tyofd83TaBUH9qQ+kn5D/GodV/1kf0NZ9aRgmrmcptOxrf2nB6SfkP8AGganCSBtkz/uismrWnDN4oI7Gm4JISk2zShvI55GRQ4YDPzCio0H/E0k/wCuY/nRWdjREGrf6yP6Gs7tmtDVf9ZH9DXH+NL6ax8IX9zaytHKFUK6HBALAEg1vTV0kYVHZtnVWEavdgOuflzg1aVQmsYUAApniuB+EGoXd/pFwLqeSYwzlEeRtzbdoOM134H/ABOP+AVM01JodN80EyRP+QrJ/wBcx/OihP8AkKSf9cx/Ois2ao5r4ix3c3he+jsRI07QkARH5iMjOMd8ZrzbStN1Sb4U6tbvbTl2l8yCJgQxQFS20Hnsf1r2XVjggjghTg1mhiZeSa6aUrRSOarC87nKfB62msdGuHuongE05aPzBtLDaBnBrv8AzU/tfduG3bjPbNUOr4PPFIe1RU96TZdNcsUjWjZW1SQqQR5eP1oqrpf/AB8P/u/1FFYy0Zstj//Z\"/></td></tr><tr><td>It may be appropriate to perform CA in patients with NICM, if ES due to MSVT recurs despite AAD therapy and if AADs are contraindicated or not tolerated, provided the procedure is performed in experienced centres\\( ^{185,313} \\)</td><td>OBS</td><td>[7Z1H3]</td></tr><tr><td>It may be appropriate to perform left or bilateral surgical or thoracoscopic CSD, to reduce burden of MSVT and PVT in ischaemic and NICM in patients with arrhythmia recurrences/ES despite medical therapy and CA and/or those who are not candidates for CA\\( ^{213,224-226} \\)</td><td>OBS</td><td>[KOXXK]</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.526,
+        0.487,
+        0.923,
+        0.514
+      ],
+      "content": "Advice Table 8 Chronic treatment of ES in stabilized primary electrical disease",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.526,
+        0.52,
+        0.936,
+        0.928
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Perform LCSD in LQTS or CPVT patients with an ICD who are symptomatic on BB and who experience multiple shocks or ES refractory or intolerant to medical therapy\\( ^{216-219} \\)</td><td>OBS</td><td>(WCM)</td></tr><tr><td colspan=\"3\">May be appropriate TO DO</td></tr><tr><td>Quinidine therapy may be appropriate in patients with BrS who have recurrent ICD shocks or ES\\( ^{290,291,329} \\)</td><td>OBS</td><td>(KG2)</td></tr><tr><td>Quinidine in addition to an ICD may be appropriate for ES or recurrent VF in ERS, PVC triggered VF, or IVF patients\\( ^{197,325} \\)</td><td>OBS</td><td>(KG20)</td></tr><tr><td>Catheter ablation by experienced electrophysiologists may be appropriate in patients with ERS or IVF with recurrent episodes of VF triggered by a similar PVC non-responsive to medical treatment\\( ^{197,325} \\)</td><td>OBS</td><td>(HYK)</td></tr><tr><td>Catheter ablation of triggering PVCs and/or RVOT epicardial substrate may be appropriate in BrS patients with ES or recurrent appropriate ICD shocks\\( ^{317-319} \\)</td><td>OBS</td><td>(KG28)</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.224,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

@@ -1,0 +1,29 @@
+method	model_type	scoring	search_unit	data_basis	source_run	source_method
+bm25_page	keyword search	bm25	page	page text	search-evaluate-20261214T030037Z-ec0caf13	bm25_page
+bm25_en_page	keyword search	bm25	page	page text, German passages translated to English	search-evaluate-20261214T030037Z-ec0caf13	bm25_en_page
+dense_page	text embedding	dense	page	page text	search-evaluate-20261214T030037Z-ec0caf13	dense_page
+late_page	text embedding	late	page	page text	search-evaluate-20261214T030037Z-ec0caf13	late_page
+bm25_chunk	keyword search	bm25	chunk	chunk text with section path	search-evaluate-20261214T030037Z-ec0caf13	bm25_chunk
+bm25_en_chunk	keyword search	bm25	chunk	chunk text with section path, German passages translated to English	search-evaluate-20261214T030037Z-ec0caf13	bm25_en_chunk
+dense_chunk	text embedding	dense	chunk	chunk text with section path	search-evaluate-20261214T030037Z-ec0caf13	dense_chunk
+late_chunk	text embedding	late	chunk	chunk text with section path	search-evaluate-20261214T030037Z-ec0caf13	late_chunk
+bm25_context	keyword search	bm25	chunk + context	chunk text with generated context prefix	search-evaluate-20261214T030037Z-ec0caf13	bm25_context
+dense_context	text embedding	dense	chunk + context	chunk text with generated context prefix	search-evaluate-20261214T030037Z-ec0caf13	dense_context
+late_context	text embedding	late	chunk + context	chunk text with generated context prefix	search-evaluate-20261214T030037Z-ec0caf13	late_context
+bm25_caption	keyword search	bm25	caption	figure caption	search-evaluate-20261214T030037Z-ec0caf13	bm25_caption
+bm25_en_caption	keyword search	bm25	caption	figure caption, German passages translated to English	search-evaluate-20261214T030037Z-ec0caf13	bm25_en_caption
+dense_caption	text embedding	dense	caption	figure caption	search-evaluate-20261214T030037Z-ec0caf13	dense_caption
+late_caption	text embedding	late	caption	figure caption	search-evaluate-20261214T030037Z-ec0caf13	late_caption
+dense_image	image embedding	dense	page image	rendered page image, no OCR	search-evaluate-20261214T030037Z-ec0caf13	dense_image
+dense_crop	image embedding	dense	figure crop	figure crop, no OCR	search-evaluate-20261214T030037Z-ec0caf13	dense_crop
+late_image	image embedding	late	page image	rendered page image, no OCR	search-evaluate-20261214T030037Z-ec0caf13	late_image
+late_crop	image embedding	late	figure crop	figure crop, no OCR	search-evaluate-20261214T030037Z-ec0caf13	late_crop
+editor	keyword search	bm25	figure crop	figure text kept by the vision-language editor	search-figure-diagnostic-20261214T030226Z-76c91b3b	editor
+lettering	keyword search	bm25	figure crop	lettering read from the crop	search-figure-diagnostic-20261214T030226Z-76c91b3b	lettering
+umls	concept search	umls	page	UMLS concepts linked in question and page	search-concept-diagnostic-20261214T030230Z-0b4e729f	umls
+rrf+bm25_context+late_page	combination	rrf	chunk + context, page	bm25_context, late_page	search-evaluate-20261214T030037Z-ec0caf13	rrf+bm25_context+late_page
+rrf+bm25_context+dense_crop+late_page	combination	rrf	chunk + context, figure crop, page	bm25_context, dense_crop, late_page	search-evaluate-20261214T030037Z-ec0caf13	rrf+bm25_context+dense_crop+late_page
+rrf+dense_crop+late_page	combination	rrf	figure crop, page	dense_crop, late_page	search-evaluate-20261214T030037Z-ec0caf13	rrf+dense_crop+late_page
+rrf+late_image+umls	combination	rrf	page image, page	late_image, umls	search-concept-diagnostic-20261214T030230Z-0b4e729f	frozen+umls
+rrf+late_image+editor	combination	rrf	page image, figure crop	late_image, editor	search-figure-diagnostic-20261214T030226Z-76c91b3b	frozen+editor
+rrf+late_image+lettering	combination	rrf	page image, figure crop	late_image, lettering	search-figure-diagnostic-20261214T030226Z-76c91b3b	frozen+lettering

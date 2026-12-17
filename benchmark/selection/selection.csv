@@ -1,0 +1,32 @@
+review_page,seed_id,expert_question_id,patient_question_id,expert_correctness,patient_correctness,physician_selection,complexity
+1,BRINK-1155,c043e6711a0efba83d0c,01d91444f731db894602,Yes,Yes,Selected,Complex
+2,BRINK-3200,6583ed62c9c5fe45e9ce,02197803d7931990b65c,Yes,Yes,Selected,Complex
+3,BRINK-1122,02d085e1a0763775ccc0,18ac0975379b295c95a1,Yes,Yes,Selected,Complex
+4,BRINK-2894,4d02d0345b1d674d8ca6,02f6e34d7703e3c27cfc,Yes,Unmarked,Not selected,Non-complex
+5,BRINK-0499,05667e015180cef5dbeb,5fd49219f12ddc72e473,Cannot assess,No,Not selected,Non-complex
+6,BRINK-0684,bffe61918718b527c54a,069b4a62dc898e5ffa8b,Yes,Yes,Selected,Complex
+7,BRINK-1092,618230cedac77aac388d,0814ab41b0da81408b7a,Yes,Yes,Selected,Complex
+8,BRINK-0369,0a4e4a9a6e0a12bf4f94,aed6277f2824686a38b9,No,No,Not selected,Non-complex
+9,BRINK-0633,7b659d2f0906ebca6e4b,0c96ab117018129f0c64,Unmarked,Yes,Not selected,Non-complex
+10,BRINK-1166,16bbc1028383b3d0d68c,816c67de24c1847cfff0,Yes,Yes,Selected,Complex
+11,BRINK-0971,7b858a87e1e8916ba958,264e25624d1ff1890673,Cannot assess,Cannot assess,Not selected,Non-complex
+12,BRINK-3164,f8b8ac69e432d0102670,2881180120b13d324239,Yes,Yes,Selected,Complex
+13,BRINK-2875,a07915e8c8c85531adb8,2d84ac7c9318ad3ab831,Yes,Yes,Selected,Complex
+14,BRINK-1077,32bf1ecd11dc42fb596c,d11f4285cd3a9f6827d5,Yes,Yes,Not selected,Non-complex
+15,BRINK-0011,393022060ccbe7b8bc71,7332e68f1b04fb5dd982,Yes,Yes,Selected,Complex
+16,BRINK-0143,3eb358c82d1dbe43e9b0,7939d5863996fd0cf2fc,Yes,Yes,Not selected,Non-complex
+17,BRINK-0119,ab350493e06c86a91c7b,4353dd15e9483f5f565b,Yes,Yes,Selected,Complex
+18,BRINK-0356,50144455b6ffeee208fd,c3fb9273a815c11cf6cf,Yes,Yes,Not selected,Non-complex
+19,BRINK-0853,591f19c5b03c0887f07b,81208f0ee1e29ab3b995,Yes,Yes,Selected,Complex
+20,BRINK-3017,751dae1be629121dfb1c,5c1e8be8eedfa44cdb90,Yes,Yes,Selected,Complex
+21,BRINK-0046,807648c15c77c9ecd21e,5d2da8e20429e3dbebbc,Yes,Yes,Selected,Complex
+22,BRINK-2838,6861d7fa0c1ba21406e0,5f130ba80a85070dccb7,Yes,Yes,Selected,Complex
+23,BRINK-0658,696e3b837e6d2d405ef6,f6beb793a9223979dcb6,Yes,Yes,Selected,Complex
+24,BRINK-2809,d5edace408fc719ad441,715e938702ccdb50a15c,Yes,Yes,Not selected,Non-complex
+25,BRINK-1069,79881f6e146ab20cc1a0,c0282d73483bd0bc91fb,Yes,Yes,Selected,Complex
+26,BRINK-2810,7acc999c7cfea747fe94,8ca25f16bae894eaaf59,Yes,Yes,Not selected,Non-complex
+27,BRINK-1081,de4de79231a30e00ff01,8b63e90007cce2ff1755,Yes,Yes,Selected,Complex
+28,BRINK-2808,979b0e2135b84e8550e3,ba7358f63da0912e6cc7,Yes,Yes,Selected,Complex
+29,BRINK-1540,9fa0b88dacbb5fe8897b,9d471e2b575b10d40bfc,Yes,Yes,Selected,Complex
+30,BRINK-0675,f25eb010e7d4a58ca5d3,c99c72ebb80e6d07bc6f,Yes,Yes,Not selected,Non-complex
+31,BRINK-2839,d42f8999825454cc8207,f288773be2691c54bbd8,Yes,Yes,Selected,Complex

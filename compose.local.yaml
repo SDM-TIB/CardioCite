@@ -1,0 +1,15 @@
+# Linux only. Reach a host model bound to loopback without exposing either server.
+services:
+  luna:
+    network_mode: host
+    ports: !reset []
+    environment:
+      CC_BIND: 127.0.0.1
+      CC_HTTP_PORT: ${CC_PORT:-8080}
+      CC_PROVIDER: local
+      CC_ENDPOINT: http://127.0.0.1:8081/v1
+      CC_MODEL: qwen4-35b-a3b
+      CC_API_KEY: ""
+      CC_LOCAL_API_KEY: ""
+    healthcheck:
+      test: ["CMD", "python", "-c", "import os,urllib.request; urllib.request.urlopen('http://127.0.0.1:'+os.environ['CC_HTTP_PORT']+'/health',timeout=4)"]

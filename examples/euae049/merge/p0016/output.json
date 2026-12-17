@@ -1,0 +1,101 @@
+{
+  "base": "C",
+  "changes": 1,
+  "content_md": "16\n\nR. Lenarczyk et al.\n\n**Table 8** Pharmacotherapy for acute treatment of patients with ES\n\n<table>\n<thead>\n<tr><th colspan=\"11\">Acute treatment</th></tr>\n<tr><th rowspan=\"2\">Vaughan Williams Class</th><th rowspan=\"2\">Drug</th><th rowspan=\"2\">Channels affected</th><th rowspan=\"2\">Dose (i.v.)</th><th colspan=\"3\">Pharmacokinetics</th><th rowspan=\"2\">Specific use</th><th rowspan=\"2\">Caution</th><th rowspan=\"2\">Monitoring</th><th rowspan=\"2\">Adverse effects</th></tr>\n<tr><th>Half-life</th><th>Desired plasma concentration</th><th>Metabolism</th></tr>\n</thead>\n<tbody>\n<tr><td rowspan=\"4\">Class I</td><td>Quinidine</td><td>I<sub>Na</sub>, I<sub>Kr</sub>, I<sub>To</sub>, M, α</td><td>Loading dose:<br/>800 mg/50 mL<br/>Maintenance intravenous:<br/>50 μg/min</td><td>6–8 h</td><td>1.5–3.5 μg/mL</td><td>Hepatic</td><td>VT, VF, ES after MI, PCI, CABG, BrS,<br/>SQT syndrome<br/>IVF</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravis, decompensated heart failure</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>QTc prolongation, TdP, QRS prolongation, increase in defibrillation threshold, hypotension, bradycardia, heart failure exacerbation, diarrhoea, immune thrombocytopenia</td></tr>\n<tr><td>Procainamide</td><td>I<sub>Na</sub>, I<sub>Kr</sub> ganglionic block</td><td>100 mg bolus, can be repeated after 5 min if no effect, alternatively 10–17 mg/kg administered at a rate of 20–50 mg/min, max 500–750 mg (max 50 mg/min) and then 2–6 mg/min</td><td>3–4 h</td><td>4–12 μg/mL</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF, hypotension, BrS, myasthenia gravis</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Rash, myalgia, vasculitis, agranulocytosis, hypotension, bradycardia, QT prolongation</td></tr>\n<tr><td>Lidocaine</td><td>I<sub>Na</sub></td><td>50–200 mg bolus and then 2–4 mg/min (25–50 μg/kg/min)</td><td>7–30 min</td><td>2–6 μg/mL</td><td>Hepatic</td><td>Ischaemic VT/VF</td><td>Severe sinus node/AV heart block in the absence of pacemaker, cardiogenic shock, hypersensitivity to lidocaine or amide-type local anaesthetist</td><td>ECG (PR interval and QRS duration), temperature</td><td>Hypotension, confusion, tremors, methemoglobinaemia, malignant hyperthermia, anaphylactoid reactions</td></tr>\n<tr><td>Mexiletine</td><td>I<sub>Na</sub></td><td>Intravenous: not recommended<br/>Loading dose: 400 mg initially followed by 600 mg in the first 24 h<br/>Maintenance dose: 600–1200 mg</td><td>10–14 h</td><td>0.6–1.7 mg/mL</td><td>Hepatic</td><td>VT/VF,<br/>LQT3<br/>LQT2</td><td>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker, hypotension, history of seizures</td><td>ECG (QT interval), hepatic function</td><td>Ataxia, tremors, hypotension, angina</td></tr>\n</tbody>\n</table>\n\nContinued\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "37b2bc655288298fe7eb2f844f65709a4e1756b080e90bddbdbd6cdfc1fa320f",
+  "inputs": {
+    "chandra": "8bacf74f1b0371a880aff1a058243c051d791d72f3e9c2ccee48a42593ba3882",
+    "miner": "b19d0e75636a26f84f9dd271af3461d82ef9e096003f3651a7b367c33acfabc8",
+    "paddle": "cdfaaad40c9a3d3717f1dca617925fc6a70caa067dc93cc6253464c33d3fcc52"
+  },
+  "layout_json": [
+    {
+      "box": [
+        64,
+        41,
+        90,
+        62
+      ],
+      "edited": false,
+      "id": "C1",
+      "text": "16",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        898,
+        43,
+        1021,
+        63
+      ],
+      "edited": false,
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        79,
+        896,
+        103,
+        1353
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "**Table 8** Pharmacotherapy for acute treatment of patients with ES",
+      "type": "caption"
+    },
+    {
+      "box": [
+        116,
+        123,
+        991,
+        1355
+      ],
+      "edited": true,
+      "id": "C4",
+      "text": "<table>\n<thead>\n<tr><th colspan=\"11\">Acute treatment</th></tr>\n<tr><th rowspan=\"2\">Vaughan Williams Class</th><th rowspan=\"2\">Drug</th><th rowspan=\"2\">Channels affected</th><th rowspan=\"2\">Dose (i.v.)</th><th colspan=\"3\">Pharmacokinetics</th><th rowspan=\"2\">Specific use</th><th rowspan=\"2\">Caution</th><th rowspan=\"2\">Monitoring</th><th rowspan=\"2\">Adverse effects</th></tr>\n<tr><th>Half-life</th><th>Desired plasma concentration</th><th>Metabolism</th></tr>\n</thead>\n<tbody>\n<tr><td rowspan=\"4\">Class I</td><td>Quinidine</td><td>I<sub>Na</sub>, I<sub>Kr</sub>, I<sub>To</sub>, M, α</td><td>Loading dose:<br/>800 mg/50 mL<br/>Maintenance intravenous:<br/>50 μg/min</td><td>6–8 h</td><td>1.5–3.5 μg/mL</td><td>Hepatic</td><td>VT, VF, ES after MI, PCI, CABG, BrS,<br/>SQT syndrome<br/>IVF</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravis, decompensated heart failure</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>QTc prolongation, TdP, QRS prolongation, increase in defibrillation threshold, hypotension, bradycardia, heart failure exacerbation, diarrhoea, immune thrombocytopenia</td></tr>\n<tr><td>Procainamide</td><td>I<sub>Na</sub>, I<sub>Kr</sub> ganglionic block</td><td>100 mg bolus, can be repeated after 5 min if no effect, alternatively 10–17 mg/kg administered at a rate of 20–50 mg/min, max 500–750 mg (max 50 mg/min) and then 2–6 mg/min</td><td>3–4 h</td><td>4–12 μg/mL</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF, hypotension, BrS, myasthenia gravis</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Rash, myalgia, vasculitis, agranulocytosis, hypotension, bradycardia, QT prolongation</td></tr>\n<tr><td>Lidocaine</td><td>I<sub>Na</sub></td><td>50–200 mg bolus and then 2–4 mg/min (25–50 μg/kg/min)</td><td>7–30 min</td><td>2–6 μg/mL</td><td>Hepatic</td><td>Ischaemic VT/VF</td><td>Severe sinus node/AV heart block in the absence of pacemaker, cardiogenic shock, hypersensitivity to lidocaine or amide-type local anaesthetist</td><td>ECG (PR interval and QRS duration), temperature</td><td>Hypotension, confusion, tremors, methemoglobinaemia, malignant hyperthermia, anaphylactoid reactions</td></tr>\n<tr><td>Mexiletine</td><td>I<sub>Na</sub></td><td>Intravenous: not recommended<br/>Loading dose: 400 mg initially followed by 600 mg in the first 24 h<br/>Maintenance dose: 600–1200 mg</td><td>10–14 h</td><td>0.6–1.7 mg/mL</td><td>Hepatic</td><td>VT/VF,<br/>LQT3<br/>LQT2</td><td>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker, hypotension, history of seizures</td><td>ECG (QT interval), hepatic function</td><td>Ataxia, tremors, hypotension, angina</td></tr>\n</tbody>\n</table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        992,
+        117,
+        1015,
+        180
+      ],
+      "edited": false,
+      "id": "C5",
+      "text": "Continued",
+      "type": "text"
+    },
+    {
+      "box": [
+        1053,
+        328,
+        1072,
+        1135
+      ],
+      "edited": false,
+      "id": "P5",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "d8e8a0902e6d3d7b4be912e8294b56bd7d0a0e82b608d4792aba2b7d49a0b6e5",
+  "printed_page": "16",
+  "raw_sha256": "2b29f194eed94e5b29003f7eb13db46ebce85f6de5fc0c5fb931ed49f92bd45d",
+  "repaired": false,
+  "section_path": [],
+  "source_ocr_sha256": "d185bc8277bb36c3a7ae33d2e74446975d247c347ac6d4dd5da02ec7b2ae1aa1",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:31:22+00:00",
+  "word_count": 318,
+  "words_sha256": "90ce55b8e86cccb17d8818384ceab92c93039f530352f9dc5fb9ea0653653b83",
+  "zoom": null
+}

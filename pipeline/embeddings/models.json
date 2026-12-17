@@ -1,0 +1,6 @@
+{
+  "model_id": "perplexity-ai/pplx-embed-v2-late-9b",
+  "revision": "e6f9fd05b69356dec68b9b15443d3e963f3d2c09",
+  "device": "cuda:0",
+  "seed": 20261213
+}

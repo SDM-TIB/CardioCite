@@ -1,0 +1,161 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0011",
+  "image_sha256": "80823ff15343843151b0f19cfbce128f1248d9edcda38893f6e03fbdb4daac22",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.372,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.917,
+        0.031,
+        0.937,
+        0.043
+      ],
+      "content": "11",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.073,
+        0.491,
+        0.142
+      ],
+      "content": "(Figure 3). \\( ^{110} \\)  Basic airway techniques and a stepwise approach (bag-mask ventilation, supraglottic device or intratracheal intubation, and mechanical ventilation \\( ^{75} \\) ) are advised until adequate ventilation is achieved. High-quality chest compressions with minimal interruption and early DF remain priorities. Rapid DF or CV may be delivered from the ICD",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.168,
+        0.404,
+        0.183
+      ],
+      "content": "Advice Table 1 Initial evaluation—general aspects",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.189,
+        0.484,
+        0.926
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Admit patients to a dedicated unit allowing multi-disciplinary patient management and continuous monitoring\\( ^{18} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAqACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3O6vfszquzdkZ64qD+1v+mP8A49/9ao9W/wBfH/u/1qjWsYJq5lKTTNL+1v8Apj/49/8AWqG68Q21jbtcXZSCBPvSSSAAVRd1jRndgqKMlmOABXFfFB8+EY2RsqbqPkHgjDVpClGTM5VXFXPS9N1eDVYkmtWSSB03pIj7gwori/hAxPhKIEnHmS/+h0VjUioyaNKc3KKZ12rf6+P/AHf61R7Vc1mRInEkjqiIhLMxwAM9Sa4fx1epL4CvbizuVeJyieZC4IILgEZFbU1dIzqStdlX4oSlfCEZjf5JLlASDwwwx/mB+Vcldu8nwbst7E7b8qM9gC1UfOeT4TsjMSseqgICc4BQnH5mrtyR/wAKbtP+wi3/ALNXTFWSXmccpXbfkeifCD/kUo/+ukv/AKHRR8IDnwlH/wBdJf8A0OiuOt8bO6j8CNH4jadd6r4curSyUvO8YIQHG8BgSPxArg9P8L6wvwuv9Oe3dLyafzo7cn5toKnHXAJwa9nnRXcblDcdxmmGCLH+qT/vkVcKlo2IqU+aTZ4inhLWv+Fay2n2V/tRvhci3JG8oF2+vXvirdx4W1dvhbBpv2djfJcm5MAYE4JPH1wc4r2MwRY/1Sf98igQRf8APJP++RV+2a6EKiu5yXwy0y70nw5Da3sZjuDvkMZOSoZsgH3ortI40TlUVT6gYormnLmlc6oR5Y2P/9k=\"/></td></tr><tr><td>Assess vital signs and haemodynamic status, including conscious level, heart rate, respiratory rate, blood pressure, body temperature, and arterial haemoglobin oxygen saturation.</td><td>OPN</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAApACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3K8vHtpAqqpBGearf2rJ/zzT8zSar/r4/93+tUa1jFWMpSaehf/tWT/nmn5mnJqM0jhUhUse2ayLm6t7O3e4upo4YUGWkkYKo/E1e0W4hupFmglSWKRMo6HKkexpuKSvYlTbdjRtrqWW4eKSMKVGTg0UsYH9pS/7gorJmq2Keq/6+P/d/rWfI6RRtJI6oijLMxwAPc1b165gskNzcyrFBFGWd2OAozXB+NNUtdU+Hl7dafcrNA7Iu5Cf765B/wNdFOPMkYVZct2VviZdQ3XgyCa2mSWGS6jw8bBlYYbuK2/hESfCltkkgPKB7fNXl4Z2+FUgJOF1dcD0/d5/nXp/wh/5FS3/35f8A0Ktaq5abRhRfNVud3H/yEpv9wUUR/wDISm/3BRXHI747HN/EHSbjWtAuLG2ZVmdAU3HAJDA4J7ZxXEWHgzUo/h3f6NKYlvbmbzkTfkDG3AJ99pr1+4++PpUK/fH41rCq4rlMJ0lKV2eNr4E1Y/D6TTMQi/a9F0IzICMAbdu7pnHNdv4A02bw3oNtaXxHnAuzhDkJuOQM966/tTD1pyquaaZMaSg00FtIJdQlZfulBj3oqaPqaKxe5vF6H//Z\"/></td></tr><tr><td>Investigate for external precipitating factors and reversible causes\\( ^{77,90-92} \\)</td><td>OBS</td><td>[42DW]</td></tr><tr><td>Collect data on current drug treatment and prior drug failure for VA</td><td>OPN</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAAoACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2+/uZYJVCNgEenvVX+0Lj++PyFSap/rk/3f61RraMU0jGUtSx/aFz/fH/AHyKkhu7yeQIjrn3ArH1PU7PR7F7y+mEMCkAtgnJPQADk1d8OahbarHHe2cvm28qEq2MdDgjHY5puFo3JUvesa1tJObqSKVgQoyMCinRj/iYy/7gorFmyKuqf65P93+tZF7eQafZy3d1MkMEQ3PI/RRVvxPqNtpFnJf3chSCCPcxAyevQDua4DxXrdl4h+G15fWDP5XmxoRIu1lYOvBropRukc9WVmyv8QtUstY8Dw3dhcLPA14gDDsQGyPrXQfCID/hE7b/AK6Tf+hCvL4s/wDCqpcn/mLL3/6ZmvUfhD/yKVt/10m/9CFa1Vy02jGnLmqpndx/8hOb/rmKKIv+QnN/1zFFccjujsYfjbQ28QaNNp6sUaVRtfGQGDZGfauRsvh/c2/ga70KS5BuLiTzjKqHYGG3A9cfLRRWsajUbIxnTjKV2QL8OLlfBL6L9pH2lrkXIk2HZkDG3HXGO9dV4N0aTwtottYvundNxkZVIG5jk49ulFFVOo5KzJhSindHR27tJfSSbGVWTAyKKKKwZ0LY/9k=\"/></td></tr><tr><td>Record a 12-lead ECG of VA, whenever possible</td><td>OPN</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAApACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3C+u5LeRVjxyM8iqZ1K59V/KpNU/10f8Au/1qjW0YqyMZSdy3/aVx6r+VPhvLueTYm3P0rH1DUbTS7Nru+nSCBcAu3qeg46mr2gXtvqIiu7OVZreWMsjr0PNNxVriUtbXNS1mna5eKbHyrnjvRSx/8hOT/rmKKxkbR2Kmqf66P/d/rWZc3MNnbSXNxKkUMY3O7nAUe5q34jvrbTIGvLyURW8Sbnc9hn9TXA+L9Ystc+HN7e6fKZYfMRDldpVg65BHauinHmSOarKzZX+It/aan4HhurK4SeBrtArocjo2a3vhEP8Aik7b/rpN/wChV5ehP/CqpuP+Ysv/AKLr1H4Q/wDIpW3/AF0m/wDQq2qpRptGNF81VSZ3KD/iaSf9cxRSp/yFJP8ArmKK4ZHfHY57x3oz+INFuNNikEcsqKUYg4BDbucduK46y8BXkPgO70SaZPtdzN54ZVYopG0gHjJ+7zx3r100netIVXFWRjOknK545H8PL5fAr6O88f2x7oXQ4JjyBjbnGentXXeCdJk8L6Nb2U7ebIm5pCmcAsc8Z7V2oopyrOSsxRpKLuijbSibUJXCsBsxzRV+ismzZH//2Q==\"/></td></tr><tr><td>Record a 12-lead ECG after VA termination and repeat 12-lead ECG at least on a daily basis in selected cases (ST changes, QT prolongation)</td><td>OPN</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAApACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD27ULmaGZVjfaCuegqp9uuf+ep/wC+RUurf6+P/d/rVEVtFKyMJN3ZZ+3XP/PY/wDfIqSGe7nkCLNz15UVi6tq1nomnve30hSFSF4GSxPQAetX/DWpWurwxX1lJ5lvKh2tjB4OCCPrVONo3EpXlY1bV5/tTxTPu2rnjpRTohjUpf8AcFFYM2jsVNW/18f+7/Wsm9vrbTbKW8vJVit4l3O57D+tWvFWp22j2j392xWCGPc2BknnGAPWuA8Ua7ZeIvhteX9iX8sTRxssgAZSHXrziuilG6Rz1ZWbK/xB1ey1rwJBeWM3mQteKuSMEEK2QQeRXRfCD/kVLb/fm/8AQhXmKf8AJLZuB/yFl7/9M69P+EP/ACKlv/vy/wDoQrWorU2jKk26ibO7i/5Ccw/2BRRF/wAhSb/cFFcUkdsdjE8Z6GfEOkTaeGZPNQbXCFtrBsj+VclZ/D6a38E3egvOxluZPNMwiO1WBBHHp8v616j/AMtPwpw61pGq4qxnKkpO7PJV+G0w8FSaKblvtLXP2kTeSdgYDGMdcYrqPCGiS+FtHt7ECScpuLOEIyWOTgV2Q60opyrNqzFGgk7ooWpkku5JHjZMrgZBoq93NFZN3NkrH//Z\"/></td></tr><tr><td>Perform TTE after VA terminationFor initial evaluation in patients without known diseaseFor disease progression in patients with known structural cardiac disease</td><td>OPN</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAArACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3ee8jt3Cvu5GeBUX9qQf7X/fNVtV/18f+7/WqGK1jC6uZSm07Gv8A2pB/tflR/akH+3/3zWTirWnKPtfPUKSKHBJXBTbZpW95HcuVTdkDPIxRUUIC6lNgfwCis2rGidytqn/HxH/u/wBao1d1Ti4j/wB3+tcj431G60vwje3VnL5U42Ksg6rlgCR74zW9NXSRz1HZtlH4j6jdad4VL2k7wvJOkTtGcNtIJIz74rV+F9/daj4ZtZ7udppR5kZdzliA3GT615lfapeat8Lt+oXLTyQ6msayOcsV2E4J79TXonwhA/4ROD5v+Ws3/oVa1Y8tNoxpT5qiO7j/AOQnN/1zFFLGANRlOf4BRXJI7Y7HK/Ek3q+GL02BkEwiXJi+8F3Ddj8M9K84s4tSvfhDqEcyXEzLcBoQwLN5YZSSO5Gc17fdxJJMpYZO09/eq/2aHcDs6e5rop1FGK0OapScpbngy6ddH4UzuLWTH9pLN905KBCu7HXGa9K+FMD2nhW1WeMxM7SOoYYOC3FdZ5EY42/qamW1hKbihz67jTqVedNBClyyuSwsralNjn5BRSWkSRzNtGOPXNFcrep0rRH/2Q==\"/></td></tr><tr><td>Evaluate appropriateness and necessity of ICD therapies\\( ^{101-103} \\)</td><td>OBS</td><td>[CHHX]</td></tr><tr><td>Reprogramme and/or inactivate ICD therapies in case of malfunction, inappropriate, or unnecessary therapies\\( ^{104-106} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAApACYDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD2++u5beVVjIGRnkVU/tG5/vL/AN8in6r/AK9P93+tUq2jFWuYSbuWv7Ruf7y/98is7XPFa6BpjX14zFAwVVjQFmY9AKi1TVbLRrF72/m8qBCAWwScnoAB1NcZ8RL+11PwHBe2Uwmt5blCrgEdmHQ960hTTa0M51JJOzPRPDHiGPxHZJfQM/kupwrqAwIOCDj0ormfg+P+KSi/66S/+hUVlVilNpGtKTcU2ddqv+vj/wB3+tZd3dwWNpJdXUqxQRjc7t0UVb8TahbaVbPfXknlwQx7mOMnrjAHc1wPi3WrLXfhve31g7tD5kaEOu1gRIuQR2rWnG6RFWSTZX+IWp2er+BYbywnWe3a8RQ6+oDZBB5Brnbk5+DVr/2EG/8AZqoI3/Fqp/8AsLr/AOizV+4/5I3a/wDYQb/2aupK2nmcbd235HofwfP/ABSUf/XSX/0Kij4Qf8ilH/10l/8AQ6K4K3xs7qPwI3PG+iP4g0ifTo3aN5EGyTaSFYNuGcduK5Gy8AXNv4GvNCluQbm4l80yIjbQwxge4wOa9XNIelEarSsgnRjKV2eQp8N7n/hCJdFN0n2o3YujJ5bbAQMbfXpVmb4f3MngOLQFuP8ASI5fP84xtsLZ5GOuME16r2oq/byJ9hE5PwJoEvhzSI9Pll810DMz7SAWZsnGe1FdbRWMpczuzaMUlZH/2Q==\"/></td></tr><tr><td>Collect all available information on type, initiation, and termination of all VA episodes, including telemetry strips and recordings from cardiac implantable electronic devices (CIEDs)\\( ^{89,101} \\)</td><td>OBS</td><td>[23XG]</td></tr><tr><td>Perform urgent CAG in case of STEMI\\( ^{107,108} \\)Persistent electrical instability and suspected ongoing ischaemia</td><td>OBS</td><td>[XOXK]</td></tr><tr><td colspan=\"3\">May be appropriate TO DO</td></tr><tr><td>Initiate continuous 12-lead ECG monitoring in case of PVC-induced PVT/VF to determine similarity and likely site of origin of PVCs\\( ^{89} \\)</td><td>OBS</td><td>[YVOC]</td></tr><tr><td colspan=\"3\">Advice NOT TO DO</td></tr><tr><td>Do not perform routine toxicology screening</td><td>OPN</td><td>[G/HV]</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.073,
+        0.94,
+        0.312
+      ],
+      "content": "or with an external defibrillator. When using external DF/CV in ICD patients, patches or paddles should be placed at least 8 cm from the ICD and, if possible, in a front-to-back position.\\(^{110}\\) External CV was shown to be similarly safe but superior to ICD shock for restoring sinus rhythm in patients with atrial fibrillation (AF) in a recent meta-analysis, but data on DF or CV for VT/VF are lacking.\\(^{111}\\) In a cluster-randomized trial including 405 patients with refractory VF, double sequential external defibrillation (DSED; rapid sequential shocks from two defibrillators) and vector change (VC) DF (switching DF pads to an anterior-posterior position) were associated with higher survival to hospital discharge and DSED (but not VC) with a better neurologic outcome.\\(^{112}\\) In patients with a nonshockable rhythm, adrenaline (1 mg i.v./i.o.) should be used immediately and repeated every 3–5 min during ACLS; in shockable rhythm, it should be administered after the third DF/CV and repeated every 3–5 min in case of persistent arrhythmia. Amiodarone (300 mg iv/i/o) is advised after three shocks in patients with VF/PVT, followed by 150 mg iv/i/o after five shocks. If amiodarone is unavailable, lidocaine (100 mg iv/i/o) can be alternatively used after three shocks and repeated (50 mg iv/i/o) after five DFs.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.313,
+        0.94,
+        0.471
+      ],
+      "content": "Conscious patients require deep sedation or anaesthesia before delivering synchronized CV (see Section 8.2.4.). Guidelines-recommended management of patients with VT and a palpable pulse advices a 120–150 J for the initial CV. \\( ^{110} \\)  The energy can be increased if the first shock fails. \\( ^{110} \\)  Even in haemodynamically tolerated VT, prompt termination, preferably by CV, is recommended by the current ESC guidelines, as haemodynamic deterioration may occur. \\( ^{1} \\)  Pharmacological treatment may be an alternative if the risk of sedation/anaesthesia is high (see Section 8.2.5.). Mechanical circulatory support may be appropriate in selected patients in whom conventional cardiopulmonary resuscitation (CPR) is not effective \\( ^{114} \\)  (see Section 8.2.6.). The role of therapeutic hypothermia in patients with ES is unknown.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.489,
+        0.733,
+        0.502
+      ],
+      "content": "8.2.2. Disease-specific aspects",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.503,
+        0.94,
+        0.622
+      ],
+      "content": "Optimal HF management is mandatory and may help to stabilize the rhythm. \\( ^{120,121} \\)  In case of suspicion of ongoing myocardial ischaemia, \\( ^{122} \\)  urgent CAG is essential and is indicated in case of STEMI following current guidelines. \\( ^{96} \\)  In patients with cCAD but no STEMI, the potential benefit of (complete) revascularization should be carefully weighed against risk. \\( ^{123,124} \\)  Noteworthy, MSVT is rarely caused by ischaemia, \\( ^{125} \\)  and ischaemic evaluations in patients with monomorphic VT storm without ACS did not improve procedural outcomes or mortality after ablation. \\( ^{126} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.623,
+        0.94,
+        0.664
+      ],
+      "content": "In the rare case of acute giant cell myocarditis, promptly initiated immunosuppression can be curative. \\( ^{127} \\)  In patients with CS and VA, corticoid therapy is advised by the ESC Working Group on Myocardial and",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.527,
+        0.695,
+        0.783,
+        0.71
+      ],
+      "content": "Advice Table 2 Advanced life support",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.527,
+        0.717,
+        0.937,
+        0.926
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Apply standardized advanced life support (ALS) algorithms including high-quality chest compression with minimal interruption\\( ^{109,115} \\)</td><td>RCT</td><td>[x006]</td></tr><tr><td>Use vasopressors (epinephrine) early for non-shockable cardiac arrest following ES\\( ^{116-118} \\)</td><td>RCT</td><td>[70C7]</td></tr><tr><td colspan=\"3\">May be appropriate TO DO</td></tr><tr><td>MCS may be appropriate when haemodynamical stabilization can not be achieved by conventional therapy\\( ^{119} \\)</td><td>OBS</td><td>[00KV]</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

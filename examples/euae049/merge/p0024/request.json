@@ -1,0 +1,191 @@
+{
+  "effort": "low",
+  "images": [
+    "5b1e967164a44d9e36745571eb58434f489f5f4704ea5fa4067cf0bccc133509"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "7e09b98ad31702e80e1890c1df2577c98a81668d6ade251e56a2fd9af796dd85",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0024",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        58,
+        29,
+        83,
+        44
+      ],
+      "24"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        816,
+        30,
+        929,
+        44
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "C3",
+      "caption",
+      [
+        116,
+        597,
+        139,
+        923
+      ],
+      "**Table 11** Pharmacotherapy for chronic treatment of patients with ES"
+    ],
+    [
+      "C4",
+      "table",
+      [
+        145,
+        76,
+        853,
+        923
+      ],
+      "<table>\n<thead>\n<tr>\n<th colspan=\"10\">Chronic treatment</th>\n</tr>\n<tr>\n<th>Vaughan Williams class</th>\n<th>Drug</th>\n<th>Channels effected</th>\n<th>Dose (p.o.)</th>\n<th>Half-life</th>\n<th>Metabolism</th>\n<th>Specific use</th>\n<th>Adverse effect</th>\n<th>Monitoring</th>\n<th>Counter indications/warnings</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td rowspan=\"2\">Class I</td>\n<td>Quinidine</td>\n<td><math>I_{hNa}</math>, <math>I_{Kr}</math>, <math>I_{to}</math>, M, <math>\\alpha</math></td>\n<td>600–1600 mg<br/>Loading dose:<br/>start 200 mg<br/>every 3 h until<br/>effect,<br/>maximum 3 g in<br/>first 24 h</td>\n<td>6–8 h</td>\n<td>Hepatic</td>\n<td>VT, VF,<br/>IVF,<br/>BrS, SQT</td>\n<td>QTc prolongation, TdP, QRS prolongation,<br/>increases DFT, hypotension, bradycardia<br/>HF exacerbation, diarrhoea, immune<br/>thrombocytopenia</td>\n<td>ECG (QRS<br/>duration and QT<br/>interval), heart<br/>rate, platelet<br/>count</td>\n<td>Severe bradycardia and/or<br/>high-degree AV block in the<br/>absence of a pacemaker,<br/>myasthenia gravis<br/>Use with caution in HF</td>\n</tr>\n<tr>\n<td>Procainamide</td>\n<td><math>I_{hNa}</math>, <math>I_{Kr}</math><br/>ganglionic<br/>block</td>\n<td>500–1250 mg q6 h<br/>3–4 h</td>\n<td>3–4 h</td>\n<td>Hepatic and<br/>renal</td>\n<td>VT,<br/>pre-excited<br/>AF</td>\n<td>QTc prolongation, TdP,<br/>QRS prolongation,<br/>increases DFT,<br/>lupus-like syndrome, bone marrow<br/>aplasia</td>\n<td>ECG (QRS<br/>duration and QT<br/>interval), blood<br/>pressure</td>\n<td>Myasthenia gravis<br/>Use with caution in HF</td>\n</tr>\n<tr>\n<td></td>\n<td>Disopyramide</td>\n<td><math>I_{hNa}</math>, <math>I_{Kr}</math>, M</td>\n<td>250–750 mg</td>\n<td>4–10 h</td>\n<td>Hepatic</td>\n<td>VT, PVCs</td>\n<td>Negative inotrope,<br/>QRS prolongation,<br/>AV block,<br/>pro-arrhythmia (atrial flutter,<br/>monomorphic VT, TdP),<br/>anticholinergic effects</td>\n<td>Heart rate, blood<br/>pressure, ECG<br/>(QRS duration,<br/>QT interval)</td>\n<td>Severe bradycardia and/or<br/>high-degree AV block and/or<br/>severe intraventricular<br/>conduction delay in the absence<br/>of a pacemaker, decompensated<br/>HF, congenital QT prolongation,<br/>myasthenia gravis</td>\n</tr>\n<tr>\n<td></td>\n<td>Mexiletine</td>\n<td><math>I_{hNa}</math></td>\n<td>600–1200 mg<br/>Loading dose:<br/>400 mg initially<br/>followed by<br/>600 mg in the<br/>first 24 h</td>\n<td>10–14 h</td>\n<td>Hepatic</td>\n<td>VT/IVF,<br/>LQTS3<br/>LQT2</td>\n<td>Tremor, nausea, paresthesia, numbness</td>\n<td>ECG (QT interval),<br/>hepatic function</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>Flecainide</td>\n<td><math>I_{hNa}</math></td>\n<td>200–400 mg</td>\n<td>12–27 h</td>\n<td>Hepatic</td>\n<td>VT, PVCs,<br/>CPVT</td>\n<td>QRS prolongation, negative inotrope, AV<br/>block, sinus bradycardia, pro-arrhythmia<br/>(atrial flutter, monomorphic VT,<br/>occasional TdP), increase pacing<br/>threshold</td>\n<td>Heart rate, blood<br/>pressure, ECG<br/>(QRS duration,<br/>QT interval)</td>\n<td>Severe bradycardia and/or<br/>high-degree AV block and/or<br/>severe intraventricular<br/>conduction delay in the absence<br/>of a pacemaker, ischaemia, SHD,<br/>BrS, myasthenia gravis</td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        859,
+        81,
+        881,
+        124
+      ],
+      "Continued"
+    ],
+    [
+      "C6",
+      "page_footer",
+      [
+        952,
+        224,
+        973,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/euroheart/article/26/4/eaad049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "page_number",
+      [
+        61,
+        31,
+        81,
+        42
+      ],
+      "24"
+    ],
+    [
+      "M2",
+      "header",
+      [
+        825,
+        31,
+        929,
+        45
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "M3",
+      "table_caption",
+      [
+        119,
+        599,
+        139,
+        925
+      ],
+      "Table 11 Pharmacotherapy for chronic treatment of patients with ES"
+    ],
+    [
+      "M4",
+      "table",
+      [
+        147,
+        81,
+        887,
+        926
+      ],
+      "<table><tr><td colspan=\"10\">Chronic treatment</td></tr><tr><td>Vaughan Williams class</td><td>Drug</td><td>Channels effected</td><td>Dose (p.o.)</td><td>Half-life</td><td>Metabolism</td><td>Specific use</td><td>Adverse effect</td><td>Monitoring</td><td>Counter indications/ warnings</td></tr><tr><td rowspan=\"5\">Class I</td><td>Quinidine</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}},{\\mathrm{I}}_{\\mathrm{{Kr}}},{\\mathrm{I}}_{\\mathrm{{to}}} \\), M, \\( \\alpha \\)</td><td>600-1600 mgLoading dose:start 200 mg every 3 h until effect, maximum 3 g in first 24 h</td><td>6-8 h</td><td>Hepatic</td><td>VT, VF, IVF, BrS, SQT</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, hypotension, bradycardia HF exacerbation, diarrhoea, immune thrombocytopenia</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravisUse with caution in HF</td></tr><tr><td>Procainamide</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}},{\\mathrm{I}}_{\\mathrm{{Kr}}} \\) ganglionic block</td><td>500-1250 mg q6 h</td><td>3-4 h</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, lupus-like syndrome, bone marrow aplasia</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Myasthenia gravisUse with caution in HF</td></tr><tr><td>Disopyramide</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}},{\\mathrm{I}}_{\\mathrm{{Kr}}},\\mathrm{M} \\)</td><td>250-750 mg</td><td>4-10 h</td><td>Hepatic</td><td>VT, PVCs</td><td>Negative inotrope, QRS prolongation, AV block, pro-arrhythmia (atrial flutter, monomorphic VT, TdP), anticholinergic effects</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, decompensated HF, congenital QT prolongation, myasthenia gravis</td></tr><tr><td>Mexiletine</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}} \\)</td><td>600-1200 mgLoading dose:400 mg initially followed by 600 mg in the first 24 h</td><td>10-14 h</td><td>Hepatic</td><td>VT/VF, LQTS3LQT2</td><td>Tremor, nausea, paresthesia, numbness</td><td>ECG (QT interval), hepatic function</td><td></td></tr><tr><td>Flecainide</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}} \\)</td><td>200-400 mg</td><td>12-27 h</td><td>Hepatic</td><td>VT, PVCs, CPVT</td><td>QRS prolongation, negative inotrope, AV block, sinus bradycardia, pro-arrhythmia (atrial flutter, monomorphic VT, occasional TdP), increase pacing threshold</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BrS, myasthenia gravis</td></tr></table>"
+    ],
+    [
+      "M5",
+      "aside_text",
+      [
+        957,
+        225,
+        975,
+        773
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "number",
+      [
+        59,
+        31,
+        84,
+        44
+      ],
+      "24"
+    ],
+    [
+      "P2",
+      "header",
+      [
+        824,
+        31,
+        930,
+        46
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "P3",
+      "figure_title",
+      [
+        117,
+        599,
+        142,
+        925
+      ],
+      "Table 11 Pharmacotherapy for chronic treatment of patients with ES"
+    ],
+    [
+      "P4",
+      "table",
+      [
+        153,
+        83,
+        858,
+        926
+      ],
+      "<table><tr><td colspan=\"10\">Chronic treatment</td></tr><tr><td>Vaughan Williams class</td><td>Drug</td><td>Channels effected</td><td>Dose (p.o.)</td><td>Half-life</td><td>Metabolism</td><td>Specific use</td><td>Adverse effect</td><td>Monitoring</td><td>Counter indications/warnings</td></tr><tr><td rowspan=\"5\">Class I</td><td>Quinidine</td><td>\\(I_{N1a}\\), \\(I_{kr}\\), \\(I_{to}\\), M, \\(\\alpha\\)</td><td>600–1600 mg\\nLoading dose: start 200 mg\\nevery 3 h until effect,\\nmaximum 3 g in first 24 h</td><td>6–8 h</td><td>Hepatic</td><td>VT, VF, IVF, BrS, SQT</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, hypotension, bradycardia\\nHF exacerbation, diarrhoea, immune thrombocytopenia</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravis\\nUse with caution in HF</td></tr><tr><td>Procainamide</td><td>\\(I_{N1a}\\), \\(I_{kr}\\) ganglionic block</td><td>500–1250 mg q6 h</td><td>3–4 h</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, lupus-like syndrome, bone marrow aplasia</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Myasthenia gravis\\nUse with caution in HF</td></tr><tr><td>Disopyramide</td><td>\\(I_{N1a}\\), \\(I_{kr}\\), M</td><td>250–750 mg</td><td>4–10 h</td><td>Hepatic</td><td>VT, PVCs</td><td>Negative inotrope, QRS prolongation, AV block, pro-arrhythmia (atrial flutter, monomorphic VT, TdP), anticholinergic effects</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, decompensated HF, congenital QT prolongation, myasthenia gravis</td></tr><tr><td>Mexiletine</td><td>\\(I_{N1a}\\)</td><td>600–1200 mg\\nLoading dose: 400 mg initially followed by 600 mg in the first 24 h</td><td>10–14 h</td><td>Hepatic</td><td>VT/VF, LQTS3 LQT2</td><td>Tremor, nausea, paresthesia, numbness</td><td>ECG (QT interval), hepatic function</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BsS, myasthenia gravis</td></tr><tr><td>Flecainide</td><td>\\(I_{N1a}\\)</td><td>200–400 mg</td><td>12–27 h</td><td>Hepatic</td><td>VT, PVCs, CPVT</td><td>QRS prolongation, negative inotrope, AV block, sinus bradycardia, pro-arrhythmia (atrial flutter, monomorphic VT, occasional TdP), increase pacing threshold</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BsS, myasthenia gravis</td></tr></table>"
+    ],
+    [
+      "P5",
+      "footer",
+      [
+        957,
+        223,
+        975,
+        774
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ]
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0020",
+  "image_sha256": "c6233745f09d2841ec4c2d5f6107796dbb292cbfdd5456bb285829ff9d9d61ec",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        65,
+        45,
+        92,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.75896,
+      "text": "20",
+      "type": "number"
+    },
+    {
+      "box": [
+        905,
+        46,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.85392,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        114,
+        130,
+        1005,
+        474
+      ],
+      "score": 0.89313,
+      "type": "image"
+    },
+    {
+      "box": [
+        79,
+        492,
+        1006,
+        534
+      ],
+      "finish": "stop",
+      "score": 0.86921,
+      "text": "Figure 5 Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        76,
+        633,
+        273,
+        655
+      ],
+      "finish": "stop",
+      "score": 0.73746,
+      "text": "Table 10 PAINESD scores",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        77,
+        665,
+        516,
+        901
+      ],
+      "finish": "stop",
+      "score": 0.93485,
+      "text": "<fcel>Parameter<fcel>Points<nl><fcel>Pulmonary disease (COPD)<fcel>5<nl><fcel>Age > 60 years<fcel>3<nl><fcel>IHD<fcel>6<nl><fcel>NYHA Class III and IV<fcel>6<nl><fcel>EF < 25%<fcel>3<nl><fcel>Storm electrical<fcel>5<nl><fcel>DM<fcel>3<nl><fcel>Low risk: ≤8, median risk: 9–14, high risk: ≥15 points<lcel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        76,
+        915,
+        520,
+        950
+      ],
+      "finish": "stop",
+      "score": 0.84856,
+      "text": "COPD, chronic obstructive pulmonary disease; DM, diabetes; EF, ejection fraction; IHD, ischaemic heart disease; NYHA, New York Heart Association;",
+      "type": "vision_footnote"
+    },
+    {
+      "box": [
+        63,
+        1019,
+        531,
+        1192
+      ],
+      "finish": "stop",
+      "score": 0.95444,
+      "text": "Catheter ablation in patients presenting with ES and PVT/VFs can be challenging. Trigger elimination is an effective strategy to achieve short-term and long-term ES freedom in post-MI patients with focally triggered VF storm (see Sections 8.1. and 8.2.2.).\\(^{188-190}\\) Epicardial approach may be needed in refractory cases in NICM, but also in cCAD patients.\\(^{191-193}\\) Due to the complex nature of VA ablations in ES that often require MCS, epicardial access, skilled operators, and support of multi-disciplinary staff, performing these ablations in experienced centres after initial stabilization is advised.",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        1193,
+        531,
+        1232
+      ],
+      "finish": "stop",
+      "score": 0.89082,
+      "text": "Urgent heart transplantation may be an option for selected patients who have a VA storm refractory to the therapy.",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        1251,
+        300,
+        1270
+      ],
+      "finish": "stop",
+      "score": 0.83136,
+      "text": "8.2.8. Autonomic modulation",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        62,
+        1274,
+        532,
+        1372
+      ],
+      "finish": "stop",
+      "score": 0.93801,
+      "text": "The autonomic nervous system plays an important role in the genesis of VT/VF.\\(^{198-201}\\) (see Section 6.4.). Beta-blocker therapy can decrease the risk of sudden cardiac death.\\(^{202}\\) Specifically, in the setting of ES, propranolol has demonstrated better efficacy compared with metoprolol.\\(^{149}\\) Of note, the effects of sympathetic activation",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        620,
+        1025,
+        697
+      ],
+      "finish": "stop",
+      "score": 0.94818,
+      "text": "extend beyond those influenced by BB therapy. Elevated sympathetic tone also leads to the release of sympathetic cotransmitters, such as neuropeptide Y, that likely decrease APD and influence arrhythmogenesis.\\(^{203,204}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        697,
+        1025,
+        855
+      ],
+      "finish": "stop",
+      "score": 0.95692,
+      "text": "In addition to increasing sympathetic efferent tone, sympathetic afferent activation may also play a role by inhibiting vagal tone. Therefore, sympathetic neuromodulatory therapies, such as stellate ganglion blockade (SGB), thoracic epidural anaesthesia (TEA), cardiac sympathetic denervation (CSD), and renal denervation (RDN), by changing efferent and afferent sympathetic signalling of the heart (afferent renal and efferent heart signalling in case of RDN), address mechanisms beyond blockade of beta-adrenergic receptors.",
+      "type": "text"
+    },
+    {
+      "box": [
+        558,
+        893,
+        754,
+        913
+      ],
+      "finish": "stop",
+      "score": 0.81794,
+      "text": "8.2.8.1. Stellate ganglion block",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        557,
+        915,
+        1024,
+        956
+      ],
+      "finish": "stop",
+      "score": 0.886,
+      "text": "Stellate ganglion block is performed with an anaesthetic agent (bupivacaine or ropivacaine) at the left or bilateral stellate ganglia level under",
+      "type": "text"
+    },
+    {
+      "box": [
+        568,
+        1002,
+        907,
+        1023
+      ],
+      "finish": "stop",
+      "score": 0.71225,
+      "text": "Advice Table 4 Acute treatment of ES in SHD",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        573,
+        1032,
+        999,
+        1329
+      ],
+      "finish": "stop",
+      "score": 0.89268,
+      "text": "<ecel><fcel>Evidence<fcel>Strength<nl><fcel>Advice TO DO<lcel><lcel><nl><fcel>Design a management plan for each ES patient in a multi-disciplinary team<fcel>OPN<ecel><nl><fcel>Start i.v. amiodarone (in combination with propranolol) in patients with SHD and reduced systolic function\\(^{149}\\)<fcel>RCT<ecel><nl><fcel>Quinidine is appropriate in patients with recurrent PVT resistant to amiodarone and BBs, in the early post-MI phase or post-coronary revascularization intervention\\(^{150,151}\\)<fcel>OBS<ecel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        956,
+        1103,
+        990,
+        1143
+      ],
+      "score": 0.72779,
+      "type": "image"
+    },
+    {
+      "box": [
+        956,
+        1148,
+        991,
+        1189
+      ],
+      "score": 0.75167,
+      "type": "image"
+    },
+    {
+      "box": [
+        956,
+        1218,
+        990,
+        1257
+      ],
+      "score": 0.66367,
+      "type": "image"
+    },
+    {
+      "box": [
+        952,
+        1348,
+        1013,
+        1367
+      ],
+      "finish": "stop",
+      "score": 0.63899,
+      "text": "Continued",
+      "type": "footer"
+    },
+    {
+      "box": [
+        1052,
+        331,
+        1073,
+        1131
+      ],
+      "finish": "stop",
+      "score": 0.84751,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

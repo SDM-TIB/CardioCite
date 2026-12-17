@@ -1,0 +1,243 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0004",
+  "image_sha256": "f18aaf34cea2801e88bd91d2eaf34194a2c630e9a5f7de8a0854e6ef64d14ecd",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        65,
+        46,
+        82,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.69997,
+      "text": "4",
+      "type": "number"
+    },
+    {
+      "box": [
+        905,
+        46,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.85071,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        76,
+        120,
+        437,
+        144
+      ],
+      "finish": "stop",
+      "score": 0.61667,
+      "text": "Table 2 Strength of advice and strength of evidence",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        79,
+        156,
+        493,
+        408
+      ],
+      "finish": "stop",
+      "score": 0.56085,
+      "text": "<fcel>Strength of advice<fcel>Symbol<nl><fcel>Clinical advice, based on robust published evidence<ecel><nl><fcel>Clinical advice, based on consensus of the writing group<ecel><nl><fcel>May be appropriate, based on published evidence<ecel><nl><fcel>May be appropriate, based on consensus of the writing group<ecel><nl><fcel>Areas of uncertainty<ecel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        77,
+        150,
+        512,
+        563
+      ],
+      "finish": "stop",
+      "score": 0.61481,
+      "text": "<fcel>Strength of advice<fcel>Symbol<nl><fcel>Clinical advice, based on robust published evidence<ecel><nl><fcel>Clinical advice, based on consensus of the writing group<ecel><nl><fcel>May be appropriate, based on published evidence<ecel><nl><fcel>May be appropriate, based on consensus of the writing group<ecel><nl><fcel>Areas of uncertainty<ecel><nl><fcel>Strength of evidence<fcel>Abbreviation<nl><fcel>Meta-analysis of RCTs<fcel>META<nl><fcel>RCT<fcel>RCT<nl><fcel>Observational studies<fcel>OBS<nl><fcel>Expert opinion<fcel>OPN<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        447,
+        195,
+        484,
+        238
+      ],
+      "score": 0.50338,
+      "type": "image"
+    },
+    {
+      "box": [
+        448,
+        247,
+        483,
+        285
+      ],
+      "score": 0.48325,
+      "type": "image"
+    },
+    {
+      "box": [
+        448,
+        292,
+        484,
+        331
+      ],
+      "score": 0.64654,
+      "type": "image"
+    },
+    {
+      "box": [
+        448,
+        337,
+        484,
+        377
+      ],
+      "score": 0.71685,
+      "type": "image"
+    },
+    {
+      "box": [
+        448,
+        383,
+        484,
+        422
+      ],
+      "score": 0.65187,
+      "type": "image"
+    },
+    {
+      "box": [
+        78,
+        431,
+        515,
+        562
+      ],
+      "finish": "stop",
+      "score": 0.55769,
+      "text": "<fcel>Strength of evidence<fcel>Abbreviation<nl><fcel>Meta-analysis of RCTs<fcel>META<nl><fcel>RCT<fcel>RCT<nl><fcel>Observational studies<fcel>OBS<nl><fcel>Expert opinion<fcel>OPN<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        74,
+        574,
+        521,
+        709
+      ],
+      "finish": "stop",
+      "score": 0.55373,
+      "text": "META: evidence from >1 high-quality RCT or >1 meta-analyses of high-quality RCTs. RCT: evidence from 1 high-quality RCT, >1 moderate-quality RCTs, or meta-analyses of moderate-quality RCTs. OBS: observational or registries studies or meta-analyses of such studies. OPN: randomized, non-randomized, observational studies, or registries with limitations of design or execution. Meta-analyses of such studies. Physiological or mechanistic studies in human subjects. Consensus of expert opinion based on clinical experience. Case series. RCT, randomized clinical trial.",
+      "type": "vision_footnote"
+    },
+    {
+      "box": [
+        63,
+        748,
+        533,
+        810
+      ],
+      "finish": "stop",
+      "score": 0.89536,
+      "text": "who have received an ICD for secondary prevention of SCD. The average time after device implantation to ES is 4–9 months.\\(^{7,11,12}\\) The incidence of ES is lower in patients who undergo ICD implantation for primary",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        108,
+        1024,
+        187
+      ],
+      "finish": "stop",
+      "score": 0.94404,
+      "text": "prevention of SCD and is estimated to be 4–7%, 18–24 months after ICD implantation.\\(^{8-10,12}\\) The reported incidence of clustered VA was 26% during 40 months in ICD recipients for primary or secondary SCD prevention.\\(^{2}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        187,
+        1025,
+        459
+      ],
+      "finish": "stop",
+      "score": 0.96102,
+      "text": "The incidence of ES is not significantly different in primary prevention ICD recipients with chronic coronary artery disease (cCAD) or non-ischaemic cardiomyopathy (NICM) during long-term follow-up (5.8 vs. 6.9%, respectively, within \\(50.9 \\pm 33.9\\) months after implantation).\\(^{10,13,14}\\)\n\nCardiac resynchronization therapy (CRT) may influence the occurrence of ES. In a retrospective observational study of a mixed cohort of patients with cCAD and NICM, patients with CRT-defibrillator had a lower ES incidence compared with propensity-matched ICD recipients. However, in some patients with CRT, left ventricular (LV) pacing may cause ES and should be disabled in such cases. Nevertheless, CRT-responders had lower ES rates,\\(^{12}\\) which may be explained by the association between higher LV ejection fraction (LVEF) and lower risk of ES.\\(^{15}\\) With the growing number of patients with ICDs, the number of patients requiring ES management is likely to increase.",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        459,
+        1026,
+        614
+      ],
+      "finish": "stop",
+      "score": 0.94812,
+      "text": "Data on ES in patients with PED are scarce and based on case reports or small series. Though ES incidence among PED patients seems to be low, increasing ICD use and improved survival are likely to also increase the rate of ES in this group.\\(^{16}\\) In patients with catecholaminergic PVT (CPVT), ICD shocks are sometimes ineffective and may trigger ES.\\(^{17}\\) Clustered VA and ES, according to the definition above, are more common in patients with known SHD and ICDs, but occasionally, ES may be the first manifestation of a previously not known cardiac disease.",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        614,
+        1026,
+        812
+      ],
+      "finish": "stop",
+      "score": 0.95174,
+      "text": "Electrical storm is associated with high morbidity and mortality, particularly in the presence of additional factors (including amiodarone use, chronic kidney disease, and LVEF < 35%).\\(^{18-22}\\) Electrical storm was associated with a 2.5-fold higher risk of all-cause mortality compared with patients with sporadic episodes of VT and a 3.3-fold higher risk compared with patients without sustained VAs during follow-up.\\(^{13}\\) In a mixed cohort (cCAD and NICM) of ICD recipients, those who were admitted with an ES had a 4.8-fold higher risk of re-hospitalization and a 1.8-fold higher risk of major adverse cardiac events [defined as a composite of acute myocardial infarction (AMI), target vessel",
+      "type": "text"
+    },
+    {
+      "box": [
+        75,
+        855,
+        335,
+        877
+      ],
+      "finish": "stop",
+      "score": 0.64527,
+      "text": "Table 3 Definitions for VA subtypes",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        74,
+        854,
+        1012,
+        1359
+      ],
+      "finish": "stop",
+      "score": 0.90659,
+      "text": "<fcel>Definitions of VA<lcel><nl><fcel>Incessant VT<fcel>Continuous sustained VT that recurs promptly despite repeated intervention for termination over several hours<nl><fcel>Sustained VT<fcel>VT for at least 30 s or which requires an acute intervention for termination<nl><fcel>Non-sustained VT<fcel>Run of consecutive ventricular beats persisting for at least 3 beats to <30 s duration<nl><fcel>Monomorphic VT<fcel>VT with the same QRS morphology from beat to beat<nl><fcel>PVT<fcel>VT showing an abrupt morphological change of the 12-lead ECG VT morphology during an ongoing VT episode<nl><fcel>Bidirectional VT<fcel>VT with beat-to-beat alternation of the frontal QRS axis<nl><fcel>PVT<fcel>VT with continually changing QRS morphology<nl><fcel>TdP<fcel>Subtype of a PVT in the context of QT prolongation, with continually changing QRS complexes that appear to spiral around the baseline of the ECG lead in a sinusoidal pattern<nl><fcel>Short coupled ventricular complexes<fcel>A PVC that interrupts the T-wave of the preceding conducted beat<nl><fcel>VF<fcel>A chaotic rhythm with undulations that are irregular in timing and morphology, without discrete QRS complexes on the surface ECG<nl><fcel>ES<fcel>Three or more episodes of sustained VA occurring within 24 h, separated by at least 5 min, each requiring termination by an intervention<nl><fcel>Clustered VAs<fcel>Two or more sustained VA events within 3 months<nl><fcel>ECG, electrocardiogram; ES, electrical storm; PVC, premature ventricular complex; TdP, torsade de pointes; VA, ventricular arrhythmia; VF, ventricular fibrillation; VT, ventricular tachycardia.<lcel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1073,
+        1131
+      ],
+      "finish": "stop",
+      "score": 0.8244,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

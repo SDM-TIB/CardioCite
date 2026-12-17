@@ -1,0 +1,182 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0009",
+  "image_sha256": "e8090e13a131c3e331e3c862d0a920053bc19716660910f214b7d52b149a7711",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.374,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.926,
+        0.031,
+        0.939,
+        0.043
+      ],
+      "content": "9",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.08,
+        0.082,
+        0.225,
+        0.096
+      ],
+      "content": "Table 5 Continued",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.103,
+        0.929,
+        0.322
+      ],
+      "content": "<table><tr><td></td><td>Hypomagnesaemia</td><td>Hypermagnesaemia</td></tr><tr><td>Causes</td><td>VT and TdPGastrointestinal: reduced intake, reduced absorption, increased losses (diarrhoea, laxative abuse)Increase renal excretion: drug-induced (loop diuretics, thiazides, proton pump inhibitors), hypercalcaemic states, hyperaldosteronism</td><td>Tall T waveImpaired renal excretion: renal failure, hypothyroidism, adrenal insufficiency, lithium therapyExcessive intake: as treatment for peptic ulcer diseaseExcessive absorption: gastric or intestinal inflammatory</td></tr><tr><td>Management</td><td>Oral magnesium saltsIn severe cases [magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L)] and life-threatening arrhythmia: magnesium sulfate 1-2 g i.v. over 30-60 s and repeat in 5-15 min if necessaryIn asymptomatic patients and magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L): magnesium sulfate 1-2 g/h i.v. for up to 10 h</td><td>Ca2+ in as 10-20 mL of 10% calcium gluconate i.v.i.v. administration of 1000-2000 mL of 0.9% NaCl and furosemide 20-40 mgHaemodialysis using magnesium-free or low-magnesium dialysate</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.077,
+        0.327,
+        0.928,
+        0.352
+      ],
+      "content": "ACE, angiotensin-converting enzyme; AF, atrial fibrillation; ARB, angiotensin receptor blocker; AV, atrioventricular; BB, beta-blocker; ECG, electrocardiogram; PVC, premature ventricular complex; PVT, polymorphic ventricular tachycardia; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia.",
+      "type": "table_footnote"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.099,
+        0.474,
+        0.117,
+        0.486
+      ],
+      "content": "A",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.099,
+        0.485,
+        0.424,
+        0.677
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| F1 | Positive QRS complex with upright T wave. |\n| F2 | Positive QRS complex with upright T wave. |\n| F3 | Positive QRS complex with upright T wave. |\n| F4 | Positive QRS complex with upright T wave. |\n| F5 | Positive QRS complex with upright T wave. |\n| F6 | Positive QRS complex with upright T wave. |\n| F7 | Positive QRS complex with upright T wave. |\n| F8 | Positive QRS complex with upright T wave. |\n| F9 | Positive QRS complex with upright T wave. |\n| F10 | Positive QRS complex with upright T wave. |\n| F11 | Positive QRS complex with upright T wave. |\n| F12 | Positive QRS complex with upright T wave. |\n\nTime scale: 10 mm/s; Filter: 70 Hz; Sample rate: 50 mA/s",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.434,
+        0.473,
+        0.449,
+        0.485
+      ],
+      "content": "B",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.434,
+        0.485,
+        0.909,
+        0.678
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| I | Positive QRS complex with upright T wave. |\n| II | Positive QRS complex with upright T wave. |\n| III | Positive QRS complex with upright T wave. |\n| aVR | Negative QRS complex with inverted T wave. |\n| aVL | Positive QRS complex with upright T wave. |\n| aVF | Positive QRS complex with upright T wave. |\n| III | Positive QRS complex with upright T wave. |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.102,
+        0.68,
+        0.117,
+        0.692
+      ],
+      "content": "C",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.102,
+        0.694,
+        0.418,
+        0.884
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| V4 | Regular rhythm with small QRS complexes and deep S waves. |\n| V5 | Regular rhythm with distinct P-QRS-T complexes. |\n| V6 | Regular rhythm with consistent R-R intervals. |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.434,
+        0.68,
+        0.449,
+        0.692
+      ],
+      "content": "D",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.427,
+        0.694,
+        0.907,
+        0.883
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| I | Regular rhythm with upright P waves and QRS complexes |\n| II | Regular rhythm with upright P waves and QRS complexes |\n| III | Regular rhythm with upright P waves and QRS complexes |\n| aVR | Inverted P wave and QRS complex |\n| AVL | Regular rhythm with upright P waves and QRS complexes |\n| AVP | Regular rhythm with upright P waves and QRS complexes |\n| V1 | Upright P wave and QRS complex |\n| V2 | Upright P wave and QRS complex |\n| V3 | Upright P wave and QRS complex |\n| V4 | Upright P wave and QRS complex |\n| V5 | Upright P wave and QRS complex |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.081,
+        0.891,
+        0.925,
+        0.92
+      ],
+      "content": "Figure 2 Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.",
+      "type": "image_caption"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.956,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

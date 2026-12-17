@@ -1,0 +1,140 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0012",
+  "image_sha256": "a667288054f9a41aaa98e58ccb6af88cb3f95f9523979faa44e0a4fe4ba9ae97",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.061,
+        0.03,
+        0.083,
+        0.043
+      ],
+      "content": "12",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.824,
+        0.031,
+        0.93,
+        0.045
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.09,
+        0.916,
+        0.468
+      ],
+      "content": "```mermaid\ngraph TD\n  A[\"Assess rhythm\"] --> B[\"VF\"]\n  A --> C[\"VT\"]\n  B --> D[\"DF 150 J\\n120-200 J biphasic\\n>8 cm from CIED\"]\n  C --> E[\"Pulse\"]\n  E --> F[\"Yes\"]\n  E --> G[\"No\"]\n  F --> H[\"Passive ventilation\\nBody positioning, opening airway, passive O₂ administration\"]\n  G --> I[\"DF 150 J\\n120-200 J biphasic\\n>8 cm from CIED\"]\n  I --> J[\"Chest compressions\\n100-120/min minimizing pauses\"]\n  J --> K[\"Adequate ventilation, O₂ supplementation\\nBag-mask ventilation, supraglottic device, intratracheal intubation, mechanical ventilation if needed\"]\n  K --> L[\"1 mg epinephrine iv/io after 3rd shock and every 3-5 min thereafter\"]\n  L --> M[\"Routine POCUS use\"]\n  M --> N[\"CV 120-200 J\\n>8 cm from CIED\"]\n  N --> O[\"Sedation/anaesthesia\"]\n  O --> P[\"Yes\"]\n  P --> Q[\"Conscious\"]\n  Q --> R[\"No\"]\n  R --> S[\"CV 120-200 J\\n>8 cm from CIED\"]\n  S --> T[\"Advised\\nNot advised\"]\n  U[\"If no defibrillation response:\\n✓ 300 mg amiodarone i.v./i.o. after 3rd shock and 150 mg after five shocks\\n✓ 100 mg lidocaine i.v./i.o. if amiodarone unavailabe\"] --> V[\"Vasopressin and corticosteroids\"]\n```",
+      "sub_type": "flowchart",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.071,
+        0.475,
+        0.916,
+        0.504
+      ],
+      "content": "Figure 3 ACLS in an electrical storm. \\( ^{110,113} \\)  ACLS, advanced cardiovascular life support; CV, cardioversion; DF, defibrillation; POCUS, point of-care ultrasound.",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.056,
+        0.557,
+        0.482,
+        0.704
+      ],
+      "content": "Pericardial Diseases. \\( ^{127} \\)  Data on the acute effect of steroids in patients with active CS and ES are lacking, and AAD or RFCA may be needed. \\( ^{128} \\)  Anti-inflammatory therapy with corticosteroids or other immunosuppressive treatments may also be appropriate in myocarditis, if an autoimmune mechanism is suspected (circulating serum cardiac autoantibodies and ongoing inflammation) and no active viral replication has been detected. \\( ^{129} \\)  In case of electrical instability in the inflammatory phase, AAD therapy and RFCA in case of drug-refractory storm may be appropriate. In a small cohort of patients with biopsy-proven chronic active myocarditis and drug-refractory VTs, RFCA effectively controlled MSVT. \\( ^{130} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.056,
+        0.705,
+        0.483,
+        0.919
+      ],
+      "content": "Acute illness and fever should be aggressively treated with fever-reducing medications, particularly in patients with BrS. \\( ^{131} \\)  Emotional stress should be considered as the potential trigger in patients with CPVT, and elevated sympathetic tone needs to be addressed in all patients with ES (see Sections 8.2.5.2. and 8.2.8.). Bradycardia may facilitate VA initiation, in particular in the setting of QT prolongation, and may require appropriate measures to increase heart rate (see Sections 8.2.3., 8.2.5.2., and 8.2.9). Of note, the corrected QT (QTc)/corrected JT (JTc) interval can be significantly prolonged after resuscitation or in the setting of hypothermia, independently from QT-prolonging drugs, and normalization should be only expected beyond Day 6 after the acute event. \\( ^{132,133} \\)  Any potentially offending drug must be withdrawn, and drugs known to prolong the QT interval, except AADs used to treat the ES, must be avoided. Early correction of serum electrolyte levels (K \\( ^{+} \\) , Mg \\( ^{2+} \\) , and Ca \\( ^{2+} \\) ) is indicated \\( ^{134-136} \\) ; in cases of TdP, i.v. magnesium is effective even in the absence of",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.504,
+        0.557,
+        0.931,
+        0.587
+      ],
+      "content": "hypomagnesaemia. \\( ^{137} \\)  I.v. potassium is usually effective, and K levels should be brought to the upper limits of normal range.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.505,
+        0.596,
+        0.825,
+        0.626
+      ],
+      "content": "8.2.3. Implantable cardioverter-defibrillator reprogramming",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.503,
+        0.627,
+        0.931,
+        0.786
+      ],
+      "content": "Inappropriate ICD therapy can be due to supraventricular tachycardias or AF with a rapid ventricular response (Figure 4). Inappropriate ICD therapy can also result from cardiac or extracardiac oversensing or lead defects. Unnecessary ICD therapy may be triggered by non-sustained VTs, particularly if short detection times are programmed. In these cases, ICD therapies must be interrupted and prevented by disabling and reprogramming the device. \\( ^{104} \\)  If there is no immediate access to a device programmer and ICD malfunction or inappropriate ICD treatment is suspected from the telemetry or ECG recordings, ICD therapy can be transiently disabled by placing a magnet on the device can (although this is a manufacturer and model-specific feature, which can be programmable).",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.503,
+        0.786,
+        0.931,
+        0.919
+      ],
+      "content": "Recurrent, appropriate ICD shocks may not only be due to ineffective ATP or CV/DF and acceleration of VT by ATP (e.g. RAMP protocol set as a first mode) but also be due to programmed low VF detection rates, in particular if ATP during charging is not available or disabled.\\(^{104}\\) Programming of longer detection times and longer and less aggressive ATP therapies may reduce or avoid ICD shocks. In particular, in patients with haemodynamically well-tolerated VT, terminated by ICD shocks, disabling the device therapy and termination of episodes by commanded ATP or AADs are advised. Recurrent ICD shocks are traumatic events associated with increased mortality, and the related",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

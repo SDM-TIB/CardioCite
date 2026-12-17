@@ -1,0 +1,243 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0005",
+  "image_sha256": "0cf204461dff3f54056cbdfe5504a4a6ebf8dbfc9b354ab47b2b14551d21834a",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.374,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.926,
+        0.031,
+        0.938,
+        0.043
+      ],
+      "content": "5",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.095,
+        0.116,
+        0.108
+      ],
+      "content": "A",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.099,
+        0.111,
+        0.413,
+        0.29
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| I | Regular rhythm with consistent P waves and QRS complexes. |\n| II | Regular rhythm with consistent P waves and QRS complexes. |\n| III | Regular rhythm with consistent P waves and QRS complexes. |\n| aVR | Regular rhythm with consistent P waves and QRS complexes. |\n| aVL | Regular rhythm with consistent P waves and QRS complexes. |\n| aVF | Regular rhythm with consistent P waves and QRS complexes. |\n| aVF | Regular rhythm with consistent P waves and QRS complexes. |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.423,
+        0.095,
+        0.439,
+        0.108
+      ],
+      "content": "B",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.424,
+        0.11,
+        0.911,
+        0.289
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| I | Low amplitude QRS complex with mixed P and QRS morphology |\n| II | Low amplitude QRS complex with mixed P and QRS morphology |\n| III | Low amplitude QRS complex with mixed P and QRS morphology |\n| aVR | Low amplitude QRS complex with mixed P and QRS morphology |\n| aVL | Low amplitude QRS complex with mixed P and QRS morphology |\n| aVF | Low amplitude QRS complex with mixed P and QRS morphology |\n| C1 | Deep S wave with upright T wave |\n| C2 | Deep S wave with upright T wave |\n| C3 | Deep S wave with upright T wave |\n| C4 | Deep S wave with upright T wave |\n| C5 | Deep S wave with upright T wave |\n| C6 | Deep S wave with upright T wave |\n| C7 | Deep S wave with upright T wave |\n| C8 | Deep S wave with upright T wave |\n| C9 | Deep S wave with upright T wave |\n| C10 | Deep S wave with upright T wave |\n| C11 | Deep S wave with upright T wave |\n| C12 | Deep S wave with upright T wave |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.099,
+        0.296,
+        0.116,
+        0.309
+      ],
+      "content": "C",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.31,
+        0.395,
+        0.51
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| I | Regular rhythm with low amplitude QRS complexes |\n| II | Regular rhythm with distinct P waves and QRS complexes |\n| III | Regular rhythm with consistent R-R intervals |\n| aVR | Regular rhythm with consistent R-R intervals |\n| aVL | Regular rhythm with consistent R-R intervals |\n| aVF | Regular rhythm with consistent R-R intervals |\n| aVF2 | Regular rhythm with consistent R-R intervals |\n| aVF3 | Regular rhythm with consistent R-R intervals |\n| aVF4 | Regular rhythm with consistent R-R intervals |\n| aVF5 | Regular rhythm with consistent R-R intervals |\n| aVF6 | Regular rhythm with consistent R-R intervals |\n| aVF7 | Regular rhythm with consistent R-R intervals |\n| aVF8 | Regular rhythm with consistent R-R intervals |\n| aVF9 | Regular rhythm with consistent R-R intervals |\n| aVF10 | Regular rhythm with consistent R-R intervals |\n| aVF11 | Regular rhythm with consistent R-R intervals |\n| aVF12 | Regular rhythm with consistent R-R intervals |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.4,
+        0.296,
+        0.415,
+        0.309
+      ],
+      "content": "D",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.4,
+        0.311,
+        0.908,
+        0.507
+      ],
+      "content": "| Lead | Waveform Description |\n| --- | --- |\n| I | Regular sinus rhythm with distinct P waves and QRS complexes. |\n| II | Regular sinus rhythm with consistent R-R intervals. |\n| III | Regular sinus rhythm with consistent R-R intervals. |\n| aVR | Regular sinus rhythm with consistent R-R intervals. |\n| aVL | Regular sinus rhythm with consistent R-R intervals. |\n| aVF | Regular sinus rhythm with consistent R-R intervals. |\n| aVF2 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF3 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF4 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF5 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF6 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF7 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF8 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF9 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF10 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF11 | Regular sinus rhythm with consistent R-R intervals. |\n| aVF12 | Regular sinus rhythm with consistent R-R intervals. |",
+      "sub_type": "line",
+      "type": "chart"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.081,
+        0.519,
+        0.925,
+        0.548
+      ],
+      "content": "Figure 1 Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.065,
+        0.576,
+        0.492,
+        0.684
+      ],
+      "content": "revascularization, and all-cause mortality], compared with patients with VT or VF but without ES. \\( ^{20} \\)  Clustered VA was also associated with a 2.7-fold increased risk of death compared with ICD recipients without arrhythmia, and mortality risk increased with higher VA burden (number of VA episodes in a cluster) and shorter cluster length (the time frame during which a specified number of VA events occurred). \\( ^{2} \\)  A 5-year survival free of death or heart transplant was 67 and 87%, respectively, in patients with and without clusters. \\( ^{23} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.71,
+        0.419,
+        0.731
+      ],
+      "content": "6. Pathophysiological aspects",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.735,
+        0.491,
+        0.775
+      ],
+      "content": "The pathophysiological mechanisms leading to ES are difficult to study in humans and differ depending on the underlying structural or electrical heart disease.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.065,
+        0.775,
+        0.492,
+        0.934
+      ],
+      "content": "In a rabbit model, a complex interplay among enhanced sympathetic tone, calcium-related signalling abnormalities, dysregulation of protein phosphorylation, and a susceptible arrhythmogenic substrate was shown to contribute to VF episodes. \\( ^{24} \\)  It has been suggested that three key factors are prerequisite or contribute to ES, namely (i) a 'vulnerable' heart—which is a 'conditio sine qua non' of ES (i.e. the presence of a pre-existing heart disease that creates the necessary anatomical or electrical 'substrate'), (ii) external precipitating factors or triggers, and (iii) a disruption of autonomic nervous system activity, particularly sympathetic activation. Although several external factors may be involved (see Sections 6.3. and 8.2.2.), a likely initiating trigger has, however, only been identified in 13% of ICD recipients with SHD. \\( ^{7,25} \\)  The role",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.576,
+        0.94,
+        0.684
+      ],
+      "content": "of the autonomic system in promoting and maintaining ES has been recognized. \\( ^{26,27} \\)  Genetic predisposition may play a role as well. Rare genetic variants in genes associated with inherited syndromes of sudden cardiac death may also predispose to ES in patients with cCAD. \\( ^{28} \\)  Early repolarization patterns have been described in patients with cCAD or NICM presenting with ES. \\( ^{29} \\)  A significant correlation between early repolarization patterns and VA recurrences in patients with idiopathic VF (IVF) could be observed. \\( ^{30} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.698,
+        0.898,
+        0.733
+      ],
+      "content": "6.1. The vulnerable heart—underlying structural heart disease",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.735,
+        0.938,
+        0.841
+      ],
+      "content": "Most patients presenting with ES or clustered VA have SHD. The critical VA substrate is typically related to areas of heterogeneous fibrosis, which can be observed in patients with cCAD and different cardiomyopathy phenotypes, including arrhythmogenic right ventricular cardiomyopathy (ARVC), dilated cardiomyopathy (DCM), and hypertrophic cardiomyopathy (HCM). Ventricular arrhythmia due to a diseased conduction system (e.g. Purkinje system-related) also needs to be recognized. \\( ^{31} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.841,
+        0.94,
+        0.934
+      ],
+      "content": "Patients with SHD presenting with an ES are older, more often male, with a lower LVEF, advanced HF, and higher cardiovascular comorbidities compared with those without ES. \\( ^{32,33} \\)  In an observational study of ICD patients, chronic renal failure, depressed LVEF, and MSVT as index arrhythmia were independent predictors of an ES. \\( ^{33} \\)  Among patients who underwent radiofrequency CA (RFCA) for MSVT, those with history of ES had failed more anti-arrhythmic drugs (AADs), had more",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

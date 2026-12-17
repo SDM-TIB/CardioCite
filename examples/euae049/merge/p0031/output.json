@@ -1,0 +1,629 @@
+{
+  "base": "M",
+  "changes": 2,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n31\n\n94. Ouali S, Guermazi O, Ben Halima M, Boudiche S, Khedher N, Adeljalil F et al. Ventricular tachycardia revealing drug abuse induced myocarditis: two case reports. Clin Case Rep 2018;6:1225–9.\n\n95. Dominic P, Ahmad J, Awwab H, Bhuiyan MS, Kevil CG, Goeders NE et al. Stimulant drugs of abuse and cardiac arrhythmias. Circ Arrhythm Electrophysiol 2022;15:e010273.\n\n96. Byrne RA, Rossello X, Coughlan JJ, Barbato E, Berry C, Chieffo A et al. 2023 ESC guidelines for the management of acute coronary syndromes. G Ital Cardiol (Rome) 2024;25:e1–e112.\n\n97. Arias MA, Peinado R, Sanchez AM, Merino JL. Incessant ventricular tachycardia acutely controlled with intracoronary injection of radiographic contrast media. Am J Emerg Med 2006;24:290–2.\n\n98. Ammirati E, Frigerio M, Adler ED, Basso C, Birnie DH, Brambatti M et al. Management of acute myocarditis and chronic inflammatory cardiomyopathy: an expert consensus document. Circ Heart Fail 2020;13:e007405.\n\n99. Peretto G, Busnardo E, Ferro P, Palmisano A, Vignale D, Esposito A et al. Clinical applications of FDG-PET scan in arrhythmic myocarditis. JACC Cardiovasc Imaging 2022;15:1771–80.\n\n100. Hoogendoorn JC, Venlet J, Out YNJ, Man S, Kumar S, Sramko M et al. The precordial R’ wave: a novel discriminator between cardiac sarcoidosis and arrhythmogenic right ventricular cardiomyopathy in patients presenting with ventricular tachycardia. Heart Rhythm 2021;18:1539–47.\n\n101. Sweeney MO, Ruetz LL, Belk P, Mullen TJ, Johnson JW, Sheldon T. Bradycardia pacing-induced short-long-short sequences at the onset of ventricular tachyarrhythmias: a possible mechanism of proarrhythmia? J Am Coll Cardiol 2007;50:614–22.\n\n102. Tseng ZH, Hayward RM, Clark NM, Mulvanny CG, Colburn BJ, Ursell PC et al. Sudden death in patients with cardiac implantable electronic devices. JAMA Intern Med 2015;175:1342–50.\n\n103. Yamamoto T, Takayama M, Sato N, Yodogawa K, Iwasaki YK, Kato K et al. Inappropriate analyses of automated external defibrillators used during in-hospital ventricular fibrillation. Circ J 2008;72:679–81.\n\n104. Guerra F, Palmisano P, Dell’Era G, Ziacchi M, Ammendola E, Bonelli P et al. Implantable cardioverter-defibrillator programming and electrical storm: results of the OBSERVational registry on long-term outcome of ICD patients (OBSERVO-ICD). Heart Rhythm 2016;13:1987–92.\n\n105. Lusebrink U, Duncker D, Hess M, Heinrichs I, Gardiwal A, Oswald H et al. Clinical relevance of slow ventricular tachycardia in heart failure patients with primary prophylactic implantable cardioverter defibrillator indication. Europace 2013;15:820–6.\n\n106. Sadoul N, Mletzko R, Anselme F, Bowes R, Schols W, Kouakam C et al. Incidence and clinical relevance of slow ventricular tachycardia in implantable cardioverter-defibrillator recipients: an international multicenter prospective study. Circulation 2005;112:946–53.\n\n107. Geri G, Dumas F, Bougouin W, Varenne O, Daviaud F, Pene F et al. Immediate percutaneous coronary intervention is associated with improved short- and long-term survival after out-of-hospital cardiac arrest. Circ Cardiovasc Interv 2015;8:e002303.\n\n108. Vyas A, Chan PS, Cram P, Nallamothu BK, McNally B, Girotra S. Early coronary angiography and survival after out-of-hospital cardiac arrest. Circ Cardiovasc Interv 2015;8:e002321.\n\n109. Crowley CP, Salciccioli JD, Kim EY. The association between ACLS guideline deviations and outcomes from in-hospital cardiac arrest. Resuscitation 2020;153:65–70.\n\n110. Soar J, Bottiger BW, Carli P, Couper K, Deakin CD, Djarv T et al. European resuscitation council guidelines 2021: adult advanced life support. Resuscitation 2021;161:115–51.\n\n111. Aggarwal G, Anantha-Narayanan M, Robles J, Bandyopadhyay D, Abed M, Henry BM et al. External versus internal cardioversion for atrial fibrillation: a meta-analysis of randomized controlled trials. J Interv Card Electrophysiol 2021;61:445–51.\n\n112. Cheskes S, Dorian P, Scales DC. Defibrillation strategies for refractory ventricular fibrillation. Reply. N Engl J Med 2023;388:861–3.\n\n113. Wyckoff MH, Greif R, Morley PT, Ng KC, Olasveengen TM, Singletary EM et al. 2022 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: summary from the basic life support; advanced life support; pediatric life support; neonatal life support; education, implementation, and teams; and first aid task forces. Resuscitation 2022;181:208–88.\n\n114. Conrad SA, Broman LM, Taccone FS, Lorusso R, Malfertheiner MV, Pappalardo F et al. The Extracorporeal Life Support Organization Maastricht Treaty for nomenclature in extracorporeal life support. A position paper of the extracorporeal life support organization. Am J Respir Crit Care Med 2018;198:447–51.\n\n115. Wyckoff MH, Greif R, Morley PT, Ng KC, Olasveengen TM, Singletary EM et al. 2022 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: summary from the basic life support; advanced life support; pediatric life support; neonatal life support; education, implementation, and teams; and first aid task Forces. Circulation 2022;146:e483–557.\n\n116. Soar J, Bottiger BW, Carli P, Couper K, Deakin CD, Djarv T et al. [Adult advanced life support]. Notf Rett Med 2021;24:406–46.\n\n117. Perkins GD, Ji C, Deakin CD, Quinn T, Nolan JP, Scomparin C et al. A randomized trial of epinephrine in out-of-hospital cardiac arrest. N Engl J Med 2018;379:711–21.\n\n118. Fernando SM, Mathew R, Sadeghirad B, Rochwerg B, Hibbert B, Munshi L et al. Epinephrine in out-of-hospital cardiac arrest: a network meta-analysis and subgroup analyses of shockable and nonshockable rhythms. Chest 2023;164:381–93.\n\n119. Mariani S, Napp LC, Lo Coco V, Delnoij TSR, Luermans J, Ter Bekke RMA et al. Mechanical circulatory support for life-threatening arrhythmia: a systematic review. Int J Cardiol 2020;308:42–9.\n\n120. Al-Gobari M, El Khatib C, Pillon F, Gueyffier F. Beta-blockers for the prevention of sudden cardiac death in heart failure patients: a meta-analysis of randomized controlled trials. BMC Cardiovasc Disord 2013;13:52.\n\n121. Pitt B, White H, Nicolau J, Martinez F, Gheorghiade M, Aschermann M et al. Eplerenone reduces mortality 30 days after randomization following acute myocardial infarction in patients with left ventricular systolic dysfunction and heart failure. J Am Coll Cardiol 2005;46:425–31.\n\n122. Priori SG, Blomstrom-Lundqvist C. 2015 European Society of Cardiology guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death summarized by co-chairs. Eur Heart J 2015;36:2757–9.\n\n123. Cojocaru C, Nastasa A, Bogdan S, Iorgulescu C, Deaconu A, Onciul S et al. Non-revascularized chronic total occlusions impact on substrate and post-ablation results in drug-refractory electrical storm. Front Cardiovasc Med 2023;10:1258373.\n\n124. Muller J, Behnes M, Ellguth D, Schupp T, Taton G, Reiser L et al. Distribution and prognostic impact of coronary artery disease and nonischemic cardiomyopathies in patients with electrical storm. Coron Artery Dis 2022;33:403–12.\n\n125. Wit AL, Allessie MA, Bonke FI, Lammers W, Smeets J, Fenoglio JJ Jr. Electrophysiologic mapping to determine the mechanism of experimental ventricular tachycardia initiated by premature impulses. Experimental approach and initial results demonstrating reentrant excitation. Am J Cardiol 1982;49:166–85.\n\n126. Alkhalaileh F, Wazni OM, Kiang A, Parker J, Ellis S, Kanj M et al. Ischemic or coronary evaluations in patients with monomorphic VT electrical storm undergoing VT ablation. JACC Clin Electrophysiol 2023;9:1890–9.\n\n127. Caforio AL, Pankuweit S, Arbustini E, Basso C, Gimeno-Blanes J, Felix SB et al. Current state of knowledge on aetiology, diagnosis, management, and therapy of myocarditis: a position statement of the European Society of Cardiology working group on myocardial and pericardial diseases. Eur Heart J 2013;34:2636-48, 48a-48d.\n\n128. Papageorgiou N, Providência R, Bronis K, Dechering DG, Srinivasan N, Eckardt L et al. Catheter ablation for ventricular tachycardia in patients with cardiac sarcoidosis: a systematic review. Europace 2018;20:682–91.\n\n129. Frustaci A, Russo MA, Chimenti C. Randomized study on the efficacy of immunosuppressive therapy in patients with virus-negative inflammatory cardiomyopathy: the TIMIC study. Eur Heart J 2009;30:1995–2002.\n\n130. Dello Russo A, Casella M, Pieroni M, Pelargonio G, Bartoletti S, Santangeli P et al. Drug-refractory ventricular tachycardias after myocarditis: endocardial and epicardial radiofrequency catheter ablation. Circ Arrhythm Electrophysiol 2012;5:492–8.\n\n131. Roterberg G, El-Battrawy I, Veith M, Liebe V, Ansari U, Lang S et al. Arrhythmic events in Brugada syndrome patients induced by fever. Ann Noninvasive Electrocardiol 2020;25:e12723.\n\n132. Cohen RB, Dai M, Aizer A, Barbhaiya C, Peterson C, Bernstein S et al. QT interval dynamics and triggers for QT prolongation immediately following cardiac arrest. Resuscitation 2021;162:171–9.\n\n133. Lebiedz P, Meiners J, Samol A, Wasmer K, Reinecke H, Waltenberger J et al. Electrocardiographic changes during therapeutic hypothermia. Resuscitation 2012;83:602–6.\n\n134. Etheridge SP, Compton SJ, Tristani-Firouzi M, Mason JW. A new oral therapy for long QT syndrome: long-term oral potassium improves repolarization in patients with HERG mutations. J Am Coll Cardiol 2003;42:1777–82.\n\n135. Tan HL, Alings M, Van Olden RW, Wilde AA. Long-term (subacute) potassium treatment in congenital HERG-related long QT syndrome (LQTS2). J Cardiovasc Electrophysiol 1999;10:229–33.\n\n136. Eryol NK, Colak R, Ozdogru I, Tanriverdi F, Unal S, Topsakal R et al. Effects of calcium treatment on QT interval and QT dispersion in hypocalcemia. Am J Cardiol 2003;91:750–2.\n\n137. Tzivoni D, Banai S, Schuger C, Benhorin J, Keren A, Gottlieb S et al. Treatment of torsade de pointes with magnesium sulfate. Circulation 1988;77:392–7.\n\n138. Nayak HM, Verdino RJ, Russo AM, Gerstenfeld EP, Hsia HH, Lin D et al. Ventricular tachycardia storm after initiation of biventricular pacing: incidence, clinical characteristics, management, and outcome. J Cardiovasc Electrophysiol 2008;19:708–15.\n\n139. Wilkoff BL, Fauchier L, Stiles MK, Morillo CA, Al-Khatib SM, Almendral J et al. 2015 HRS/EHRA/APHRS/SOLAECE expert consensus statement on optimal implantable cardioverter-defibrillator programming and testing. Europace 2016;18:159–83.\n\n140. Bundgaard JS, Jacobsen PK, Grand J, Lindholm MG, Hassager C, Pehrson S et al. Deep sedation as temporary bridge to definitive treatment of ventricular arrhythmia storm. Eur Heart J Acute Cardiovasc Care 2020;9:657–64.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "524658edf9adae6684cb0e8e2e414847f0e1c7a81a3de74049151d18a2753ea2",
+  "inputs": {
+    "chandra": "8c3df441050de603ba750dd65f849e6afa8bd19029c0024e7d8cb7c02ff51f63",
+    "miner": "fd94b6a9a0ef6e7b38fc463b6cd94e090c399e7cfb730f1e0edc4bab3485919a",
+    "paddle": "e16fc26456b2aaeb753e37a79c11f7b4911d40666b72ea8814611a90beae6ced"
+  },
+  "layout_json": [
+    {
+      "box": [
+        75,
+        47,
+        409,
+        66
+      ],
+      "edited": false,
+      "id": "M1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1009,
+        45,
+        1031,
+        63
+      ],
+      "edited": false,
+      "id": "M2",
+      "text": "31",
+      "type": "page_number"
+    },
+    {
+      "box": [
+        82,
+        108,
+        539,
+        158
+      ],
+      "edited": false,
+      "id": "M4",
+      "text": "94. Ouali S, Guermazi O, Ben Halima M, Boudiche S, Khedher N, Adeljalil F et al. Ventricular tachycardia revealing drug abuse induced myocarditis: two case reports. Clin Case Rep 2018;6:1225–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        82,
+        161,
+        539,
+        194
+      ],
+      "edited": false,
+      "id": "M5",
+      "text": "95. Dominic P, Ahmad J, Awwab H, Bhuiyan MS, Kevil CG, Goeders NE et al. Stimulant drugs of abuse and cardiac arrhythmias. Circ Arrhythm Electrophysiol 2022;15:e010273.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        84,
+        195,
+        539,
+        243
+      ],
+      "edited": false,
+      "id": "M6",
+      "text": "96. Byrne RA, Rossello X, Coughlan JJ, Barbato E, Berry C, Chieffo A et al. 2023 ESC guidelines for the management of acute coronary syndromes. G Ital Cardiol (Rome) 2024;25:e1–e112.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        84,
+        246,
+        539,
+        293
+      ],
+      "edited": false,
+      "id": "M7",
+      "text": "97. Arias MA, Peinado R, Sanchez AM, Merino JL. Incessant ventricular tachycardia acutely controlled with intracoronary injection of radiographic contrast media. Am J Emerg Med 2006;24:290–2.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        84,
+        296,
+        539,
+        346
+      ],
+      "edited": false,
+      "id": "M8",
+      "text": "98. Ammirati E, Frigerio M, Adler ED, Basso C, Birnie DH, Brambatti M et al. Management of acute myocarditis and chronic inflammatory cardiomyopathy: an expert consensus document. Circ Heart Fail 2020;13:e007405.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        84,
+        347,
+        539,
+        397
+      ],
+      "edited": false,
+      "id": "M9",
+      "text": "99. Peretto G, Busnardo E, Ferro P, Palmisano A, Vignale D, Esposito A et al. Clinical applications of FDG-PET scan in arrhythmic myocarditis. JACC Cardiovasc Imaging 2022;15:1771–80.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        399,
+        539,
+        465
+      ],
+      "edited": true,
+      "id": "M10",
+      "text": "100. Hoogendoorn JC, Venlet J, Out YNJ, Man S, Kumar S, Sramko M et al. The precordial R’ wave: a novel discriminator between cardiac sarcoidosis and arrhythmogenic right ventricular cardiomyopathy in patients presenting with ventricular tachycardia. Heart Rhythm 2021;18:1539–47.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        466,
+        539,
+        516
+      ],
+      "edited": false,
+      "id": "M11",
+      "text": "101. Sweeney MO, Ruetz LL, Belk P, Mullen TJ, Johnson JW, Sheldon T. Bradycardia pacing-induced short-long-short sequences at the onset of ventricular tachyarrhythmias: a possible mechanism of proarrhythmia? J Am Coll Cardiol 2007;50:614–22.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        517,
+        539,
+        566
+      ],
+      "edited": false,
+      "id": "M12",
+      "text": "102. Tseng ZH, Hayward RM, Clark NM, Mulvanny CG, Colburn BJ, Ursell PC et al. Sudden death in patients with cardiac implantable electronic devices. JAMA Intern Med 2015;175:1342–50.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        569,
+        539,
+        619
+      ],
+      "edited": false,
+      "id": "M13",
+      "text": "103. Yamamoto T, Takayama M, Sato N, Yodogawa K, Iwasaki YK, Kato K et al. Inappropriate analyses of automated external defibrillators used during in-hospital ventricular fibrillation. Circ J 2008;72:679–81.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        620,
+        539,
+        686
+      ],
+      "edited": true,
+      "id": "M14",
+      "text": "104. Guerra F, Palmisano P, Dell’Era G, Ziacchi M, Ammendola E, Bonelli P et al. Implantable cardioverter-defibrillator programming and electrical storm: results of the OBSERVational registry on long-term outcome of ICD patients (OBSERVO-ICD). Heart Rhythm 2016;13:1987–92.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        689,
+        539,
+        737
+      ],
+      "edited": false,
+      "id": "M15",
+      "text": "105. Lusebrink U, Duncker D, Hess M, Heinrichs I, Gardiwal A, Oswald H et al. Clinical relevance of slow ventricular tachycardia in heart failure patients with primary prophylactic implantable cardioverter defibrillator indication. Europace 2013;15:820–6.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        739,
+        539,
+        805
+      ],
+      "edited": false,
+      "id": "M16",
+      "text": "106. Sadoul N, Mletzko R, Anselme F, Bowes R, Schols W, Kouakam C et al. Incidence and clinical relevance of slow ventricular tachycardia in implantable cardioverter-defibrillator recipients: an international multicenter prospective study. Circulation 2005;112:946–53.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        808,
+        539,
+        856
+      ],
+      "edited": false,
+      "id": "M17",
+      "text": "107. Geri G, Dumas F, Bougouin W, Varenne O, Daviaud F, Pene F et al. Immediate percutaneous coronary intervention is associated with improved short- and long-term survival after out-of-hospital cardiac arrest. Circ Cardiovasc Interv 2015;8:e002303.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        858,
+        539,
+        906
+      ],
+      "edited": false,
+      "id": "M18",
+      "text": "108. Vyas A, Chan PS, Cram P, Nallamothu BK, McNally B, Girotra S. Early coronary angiography and survival after out-of-hospital cardiac arrest. Circ Cardiovasc Interv 2015;8:e002321.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        909,
+        539,
+        941
+      ],
+      "edited": false,
+      "id": "M19",
+      "text": "109. Crowley CP, Salciccioli JD, Kim EY. The association between ACLS guideline deviations and outcomes from in-hospital cardiac arrest. Resuscitation 2020;153:65–70.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        943,
+        539,
+        991
+      ],
+      "edited": false,
+      "id": "M20",
+      "text": "110. Soar J, Bottiger BW, Carli P, Couper K, Deakin CD, Djarv T et al. European resuscitation council guidelines 2021: adult advanced life support. Resuscitation 2021;161:115–51.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        994,
+        539,
+        1044
+      ],
+      "edited": false,
+      "id": "M21",
+      "text": "111. Aggarwal G, Anantha-Narayanan M, Robles J, Bandyopadhyay D, Abed M, Henry BM et al. External versus internal cardioversion for atrial fibrillation: a meta-analysis of randomized controlled trials. J Interv Card Electrophysiol 2021;61:445–51.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1045,
+        539,
+        1078
+      ],
+      "edited": false,
+      "id": "M22",
+      "text": "112. Cheskes S, Dorian P, Scales DC. Defibrillation strategies for refractory ventricular fibrillation. Reply. N Engl J Med 2023;388:861–3.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1079,
+        539,
+        1163
+      ],
+      "edited": false,
+      "id": "M23",
+      "text": "113. Wyckoff MH, Greif R, Morley PT, Ng KC, Olasveengen TM, Singletary EM et al. 2022 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: summary from the basic life support; advanced life support; pediatric life support; neonatal life support; education, implementation, and teams; and first aid task forces. Resuscitation 2022;181:208–88.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1164,
+        539,
+        1230
+      ],
+      "edited": false,
+      "id": "M24",
+      "text": "114. Conrad SA, Broman LM, Taccone FS, Lorusso R, Malfertheiner MV, Pappalardo F et al. The Extracorporeal Life Support Organization Maastricht Treaty for nomenclature in extracorporeal life support. A position paper of the extracorporeal life support organization. Am J Respir Crit Care Med 2018;198:447–51.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1231,
+        539,
+        1315
+      ],
+      "edited": false,
+      "id": "M25",
+      "text": "115. Wyckoff MH, Greif R, Morley PT, Ng KC, Olasveengen TM, Singletary EM et al. 2022 international consensus on cardiopulmonary resuscitation and emergency cardiovascular care science with treatment recommendations: summary from the basic life support; advanced life support; pediatric life support; neonatal life support; education, implementation, and teams; and first aid task Forces. Circulation 2022;146:e483–557.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1316,
+        539,
+        1350
+      ],
+      "edited": false,
+      "id": "M26",
+      "text": "116. Soar J, Bottiger BW, Carli P, Couper K, Deakin CD, Djarv T et al. [Adult advanced life support]. Notf Rett Med 2021;24:406–46.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        108,
+        1033,
+        144
+      ],
+      "edited": false,
+      "id": "M28",
+      "text": "117. Perkins GD, Ji C, Deakin CD, Quinn T, Nolan JP, Scomparin C et al. A randomized trial of epinephrine in out-of-hospital cardiac arrest. N Engl J Med 2018;379:711–21.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        144,
+        1033,
+        194
+      ],
+      "edited": false,
+      "id": "M29",
+      "text": "118. Fernando SM, Mathew R, Sadeghirad B, Rochwerg B, Hibbert B, Munshi L et al. Epinephrine in out-of-hospital cardiac arrest: a network meta-analysis and subgroup analyses of shockable and nonshockable rhythms. Chest 2023;164:381–93.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        195,
+        1033,
+        243
+      ],
+      "edited": false,
+      "id": "M30",
+      "text": "119. Mariani S, Napp LC, Lo Coco V, Delnoij TSR, Luermans J, Ter Bekke RMA et al. Mechanical circulatory support for life-threatening arrhythmia: a systematic review. Int J Cardiol 2020;308:42–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        246,
+        1033,
+        293
+      ],
+      "edited": false,
+      "id": "M31",
+      "text": "120. Al-Gobari M, El Khatib C, Pillon F, Gueyffier F. Beta-blockers for the prevention of sudden cardiac death in heart failure patients: a meta-analysis of randomized controlled trials. BMC Cardiovasc Disord 2013;13:52.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        296,
+        1034,
+        362
+      ],
+      "edited": false,
+      "id": "M32",
+      "text": "121. Pitt B, White H, Nicolau J, Martinez F, Gheorghiade M, Aschermann M et al. Eplerenone reduces mortality 30 days after randomization following acute myocardial infarction in patients with left ventricular systolic dysfunction and heart failure. J Am Coll Cardiol 2005;46:425–31.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        365,
+        1034,
+        415
+      ],
+      "edited": false,
+      "id": "M33",
+      "text": "122. Priori SG, Blomstrom-Lundqvist C. 2015 European Society of Cardiology guidelines for the management of patients with ventricular arrhythmias and the prevention of sudden cardiac death summarized by co-chairs. Eur Heart J 2015;36:2757–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        416,
+        1034,
+        465
+      ],
+      "edited": false,
+      "id": "M34",
+      "text": "123. Cojocaru C, Nastasa A, Bogdan S, Iorgulescu C, Deaconu A, Onciul S et al. Non-revascularized chronic total occlusions impact on substrate and post-ablation results in drug-refractory electrical storm. Front Cardiovasc Med 2023;10:1258373.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        466,
+        1034,
+        516
+      ],
+      "edited": false,
+      "id": "M35",
+      "text": "124. Muller J, Behnes M, Ellguth D, Schupp T, Taton G, Reiser L et al. Distribution and prognostic impact of coronary artery disease and nonischemic cardiomyopathies in patients with electrical storm. Coron Artery Dis 2022;33:403–12.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        572,
+        519,
+        1033,
+        583
+      ],
+      "edited": false,
+      "id": "P36",
+      "text": "125. Wit AL, Allessie MA, Bonke FI, Lammers W, Smeets J, Fenoglio JJ Jr. Electrophysiologic mapping to determine the mechanism of experimental ventricular tachycardia initiated by premature impulses. Experimental approach and initial results demonstrating reentrant excitation. Am J Cardiol 1982;49:166–85.",
+      "type": "reference_content"
+    },
+    {
+      "box": [
+        571,
+        586,
+        1034,
+        635
+      ],
+      "edited": false,
+      "id": "M37",
+      "text": "126. Alkhalaileh F, Wazni OM, Kiang A, Parker J, Ellis S, Kanj M et al. Ischemic or coronary evaluations in patients with monomorphic VT electrical storm undergoing VT ablation. JACC Clin Electrophysiol 2023;9:1890–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        638,
+        1034,
+        704
+      ],
+      "edited": false,
+      "id": "M38",
+      "text": "127. Caforio AL, Pankuweit S, Arbustini E, Basso C, Gimeno-Blanes J, Felix SB et al. Current state of knowledge on aetiology, diagnosis, management, and therapy of myocarditis: a position statement of the European Society of Cardiology working group on myocardial and pericardial diseases. Eur Heart J 2013;34:2636-48, 48a-48d.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        705,
+        1034,
+        755
+      ],
+      "edited": false,
+      "id": "M39",
+      "text": "128. Papageorgiou N, Providência R, Bronis K, Dechering DG, Srinivasan N, Eckardt L et al. Catheter ablation for ventricular tachycardia in patients with cardiac sarcoidosis: a systematic review. Europace 2018;20:682–91.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        756,
+        1034,
+        806
+      ],
+      "edited": false,
+      "id": "M40",
+      "text": "129. Frustaci A, Russo MA, Chimenti C. Randomized study on the efficacy of immunosuppressive therapy in patients with virus-negative inflammatory cardiomyopathy: the TIMIC study. Eur Heart J 2009;30:1995–2002.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        808,
+        1034,
+        856
+      ],
+      "edited": false,
+      "id": "M41",
+      "text": "130. Dello Russo A, Casella M, Pieroni M, Pelargonio G, Bartoletti S, Santangeli P et al. Drug-refractory ventricular tachycardias after myocarditis: endocardial and epicardial radiofrequency catheter ablation. Circ Arrhythm Electrophysiol 2012;5:492–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        858,
+        1034,
+        907
+      ],
+      "edited": false,
+      "id": "M42",
+      "text": "131. Roterberg G, El-Battrawy I, Veith M, Liebe V, Ansari U, Lang S et al. Arrhythmic events in Brugada syndrome patients induced by fever. Ann Noninvasive Electrocardiol 2020;25:e12723.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        909,
+        1034,
+        957
+      ],
+      "edited": false,
+      "id": "M43",
+      "text": "132. Cohen RB, Dai M, Aizer A, Barbhaiya C, Peterson C, Bernstein S et al. QT interval dynamics and triggers for QT prolongation immediately following cardiac arrest. Resuscitation 2021;162:171–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        959,
+        1034,
+        1009
+      ],
+      "edited": false,
+      "id": "M44",
+      "text": "133. Lebiedz P, Meiners J, Samol A, Wasmer K, Reinecke H, Waltenberger J et al. Electrocardiographic changes during therapeutic hypothermia. Resuscitation 2012;83:602–6.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1010,
+        1034,
+        1061
+      ],
+      "edited": false,
+      "id": "M45",
+      "text": "134. Etheridge SP, Compton SJ, Tristani-Firouzi M, Mason JW. A new oral therapy for long QT syndrome: long-term oral potassium improves repolarization in patients with HERG mutations. J Am Coll Cardiol 2003;42:1777–82.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1063,
+        1034,
+        1111
+      ],
+      "edited": false,
+      "id": "M46",
+      "text": "135. Tan HL, Alings M, Van Olden RW, Wilde AA. Long-term (subacute) potassium treatment in congenital HERG-related long QT syndrome (LQTS2). J Cardiovasc Electrophysiol 1999;10:229–33.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1113,
+        1034,
+        1163
+      ],
+      "edited": false,
+      "id": "M47",
+      "text": "136. Eryol NK, Colak R, Ozdogru I, Tanriverdi F, Unal S, Topsakal R et al. Effects of calcium treatment on QT interval and QT dispersion in hypocalcemia. Am J Cardiol 2003;91:750–2.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1164,
+        1034,
+        1196
+      ],
+      "edited": false,
+      "id": "M48",
+      "text": "137. Tzivoni D, Banai S, Schuger C, Benhorin J, Keren A, Gottlieb S et al. Treatment of torsade de pointes with magnesium sulfate. Circulation 1988;77:392–7.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1198,
+        1034,
+        1248
+      ],
+      "edited": false,
+      "id": "M49",
+      "text": "138. Nayak HM, Verdino RJ, Russo AM, Gerstenfeld EP, Hsia HH, Lin D et al. Ventricular tachycardia storm after initiation of biventricular pacing: incidence, clinical characteristics, management, and outcome. J Cardiovasc Electrophysiol 2008;19:708–15.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1249,
+        1034,
+        1299
+      ],
+      "edited": false,
+      "id": "M50",
+      "text": "139. Wilkoff BL, Fauchier L, Stiles MK, Morillo CA, Al-Khatib SM, Almendral J et al. 2015 HRS/EHRA/APHRS/SOLAECE expert consensus statement on optimal implantable cardioverter-defibrillator programming and testing. Europace 2016;18:159–83.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        571,
+        1300,
+        1034,
+        1350
+      ],
+      "edited": false,
+      "id": "M51",
+      "text": "140. Bundgaard JS, Jacobsen PK, Grand J, Lindholm MG, Hassager C, Pehrson S et al. Deep sedation as temporary bridge to definitive treatment of ventricular arrhythmia storm. Eur Heart J Acute Cardiovasc Care 2020;9:657–64.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1072,
+        1132
+      ],
+      "edited": false,
+      "id": "M52",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "f16697750402f513afec702e91a9482d7cbc133355d1c789edbdb2c229a67827",
+  "printed_page": "31",
+  "raw_sha256": "8af49146db57cbf8462008a5676f8b5c3b8eb4bb6d946c96dfef0f3cf06e0ec8",
+  "repaired": false,
+  "section_path": [],
+  "source_ocr_sha256": "9777ec711df17f5836473e758e2276bb4261e755d844beb75078be5be04c1dba",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:32:20+00:00",
+  "word_count": 1561,
+  "words_sha256": "f37383e3ab77d25245bb85bf39f58d92f2b361879adb6a79ed2cffcc8a082a35",
+  "zoom": null
+}

@@ -1,0 +1,134 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        62,
+        32,
+        81,
+        45
+      ],
+      "id": "C1",
+      "text": "22",
+      "type": "header"
+    },
+    {
+      "box": [
+        827,
+        34,
+        929,
+        44
+      ],
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        77,
+        89,
+        913,
+        385
+      ],
+      "id": "P3",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        77,
+        387,
+        913,
+        428
+      ],
+      "id": "M6",
+      "text": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+      "type": "caption"
+    },
+    {
+      "box": [
+        62,
+        479,
+        480,
+        610
+      ],
+      "id": "C5",
+      "text": "series of patients with cardiomyopathy, including DCM and Chagas cardiomyopathy, RDN with or without VT ablation was reported to reduce the burden of VT.<sup>230–232</sup> In a meta-analysis of 121 pooled patients from multiple studies/case series (mean LVEF of 30.5 ± 10.3%, 76% men, 99% on BB, and 79% on amiodarone therapy), RDN reduced ICD shocks and ATP episodes.<sup>229</sup> Primary challenges with RDN include a lack of clear procedural endpoints and anatomic variability of structures surrounding the arteries that can affect ablation biophysics and efficacy.<sup>233</sup> Prospective randomized data are lacking.",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        643,
+        226,
+        655
+      ],
+      "id": "C6",
+      "text": "### 8.2.9. Overdrive pacing",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        520,
+        488,
+        857,
+        500
+      ],
+      "id": "M11",
+      "text": "**Advice Table 6** Sedation and autonomic modulation",
+      "type": "caption"
+    },
+    {
+      "box": [
+        520,
+        508,
+        919,
+        914
+      ],
+      "id": "C10",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Initiate sympathetic blockade (esmolol, propranolol) in preference to lidocaine i.v. in ES patients with recent (&lt;3 months) MI<sup>26</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>The combination of i.v. amiodarone and oral propranolol is preferred to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients<sup>149</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Initiate mild-to-moderate sedation (benzodiazepine) in all patients with an ES and ongoing/recurrent arrhythmia<sup>140,141</sup></td><td>OBS</td><td>▂▄▆<span style=\"color:white\">█</span></td></tr><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>Deep sedation/general anaesthesia and mechanical ventilation may be appropriate in case of drug-refractory ES<sup>140,141</sup></td><td>OBS</td><td>▂▄<span style=\"color:white\">▆█</span></td></tr><tr><td>Stellate ganglion block or TEA may be appropriate in SHD in the setting of ES or incessant VT/VF to reduce burden of VAs and ICD shocks as a bridge to more definitive therapy<sup>26,205–207,213</sup></td><td>OBS</td><td>▂▄<span style=\"color:white\">▆█</span></td></tr><tr><th colspan=\"3\">Areas of uncertainty</th></tr><tr><td>The role of RDN as adjunct to ablation in patients with recurrent VAs and ES is uncertain</td><td>OBS</td><td><span style=\"color:white;background-color:#cddfe9\">▂▄▆█</span></td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        960,
+        228,
+        973,
+        772
+      ],
+      "id": "M13",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [
+    {
+      "box": [
+        77,
+        89,
+        913,
+        385
+      ],
+      "caption": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid."
+    }
+  ],
+  "order": [
+    "C1",
+    "C2",
+    "P3",
+    "M6",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "M11",
+    "C10",
+    "M13"
+  ],
+  "printed_page": "22",
+  "section_path": [
+    "8.2.9. Overdrive pacing"
+  ],
+  "uncertainties": []
+}

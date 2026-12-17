@@ -1,0 +1,105 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        62,
+        32,
+        81,
+        45
+      ],
+      "id": "C1",
+      "text": "12",
+      "type": "header"
+    },
+    {
+      "box": [
+        827,
+        34,
+        929,
+        44
+      ],
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        62,
+        77,
+        929,
+        476
+      ],
+      "id": "C3",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        77,
+        477,
+        914,
+        504
+      ],
+      "id": "C4",
+      "text": "<p><b>Figure 3</b> ACLS in an electrical storm.<sup>110,113</sup> ACLS, advanced cardiovascular life support; CV, cardioversion; DF, defibrillation; POCUS, point of-care ultrasound.</p>",
+      "type": "caption"
+    },
+    {
+      "id": "C6",
+      "text": "<p>Acute illness and fever should be aggressively treated with fever-reducing medications, particularly in patients with BrS.<sup>131</sup> Emotional stress should be considered as the potential trigger in patients with CPVT, and elevated sympathetic tone needs to be addressed in all patients with ES (see Sections 8.2.5.2. and 8.2.8.). Bradycardia may facilitate VA initiation, in particular in the setting of QT prolongation, and may require appropriate measures to increase heart rate (see Sections 8.2.3., 8.2.5.2., and 8.2.9.). Of note, the corrected QT (QTc)/corrected JT (JTc) interval can be significantly prolonged after resuscitation or in the setting of hypothermia, independently from QT-prolonging drugs, and normalization should be only expected beyond Day 6 after the acute event.<sup>132,133</sup> Any potentially offending drug must be withdrawn, and drugs known to prolong the QT interval, except AADs used to treat the ES, must be avoided. Early correction of serum electrolyte levels (K<sup>+</sup>, Mg<sup>2+</sup>, and Ca<sup>2+</sup>) is indicated<sup>134–136</sup>; in cases of TdP, i.v. magnesium is effective even in the absence of</p>"
+    },
+    {
+      "box": [
+        510,
+        599,
+        823,
+        625
+      ],
+      "id": "C8",
+      "text": "8.2.3. Implantable cardioverter-defibrillator reprogramming",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        960,
+        228,
+        973,
+        772
+      ],
+      "id": "M11",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [
+    {
+      "box": [
+        62,
+        77,
+        929,
+        476
+      ],
+      "caption": "Figure 3 ACLS in an electrical storm.¹¹⁰,¹¹³ ACLS, advanced cardiovascular life support; CV, cardioversion; DF, defibrillation; POCUS, point of-care ultrasound."
+    }
+  ],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "M11"
+  ],
+  "printed_page": "12",
+  "section_path": [
+    "8.2.3. Implantable cardioverter-defibrillator reprogramming"
+  ],
+  "uncertainties": []
+}

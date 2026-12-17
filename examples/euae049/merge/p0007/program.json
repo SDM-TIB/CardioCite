@@ -1,0 +1,81 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "box": [
+        926,
+        31,
+        940,
+        45
+      ],
+      "id": "C2",
+      "text": "7",
+      "type": "header"
+    },
+    {
+      "id": "C9",
+      "text": "Collecting all information on the underlying heart disease and the patient’s functional status and comorbidities are essential. Thorough family history, including a history of sudden cardiac deaths or diagnosed PED, plays a critical role, especially in young patients with the first presentation. The drug history, including all prescribed and free available drugs, in particular, if recently initiated or up-titrated, may give a first suspicion of drug-induced arrhythmias [e.g. QRS or QT-prolonging drugs (http://www.crediblemeds.org) or drugs that unmask Type 1 Brugada pattern (https://www.brugadadrugs.org)], drug–drug interaction, or electrolyte abnormalities (e.g. thiazide and loop diuretics) that may contribute to electrical instability. Recent changes in the clinical status (e.g. chest pain, dyspnoea, new signs of cardiac decompensation, infection, or palpitations) or non-cardiac symptoms (vomiting, diarrhoea, and dehydration that can contribute to electrolyte abnormalities) should be noted. Factors that may be associated with an ES should be gathered from family members/accompanying persons in case of unconscious patients.<sup>25</sup>"
+    },
+    {
+      "id": "C13",
+      "text": "Evaluation of the appropriateness, necessity, and effectiveness of ATP and ICD shocks is required in all patients with an ICD—(Flowcharts 1 and 2). Collecting the available information on the initiation and mode of termination of all VA episodes from 12-lead ECG, wearables, cardiac monitor rhythm stripes, tracings stored in automated external defibrillator, or intra-cardiac electrograms obtained from ICD interrogation is crucial for the acute and chronic management of ES.<sup>50,56</sup> If PVC-induced VF is likely, continuous recording of the 12 lead ECG is helpful to capture the morphology and to determine the likely site of origin in case of unifocal PVCs and helps to mark sites just in case of electrophysiologic study and ablation.<sup>89</sup>"
+    },
+    {
+      "id": "C15",
+      "text": "Evaluation of serum electrolyte levels (Na⁺, K⁺, Mg²⁺, and Ca²⁺) is part of the initial evaluation.<sup>25,72,73,90,91</sup> Hypomagnesaemia and/or hypokalaemia can be associated with TdP. Initial blood tests should also include thyroid-stimulating hormone to exclude hypothyroidism or hyperthyroidism as a potential trigger of ES (e.g. in amiodarone-induced thyrotoxicosis<sup>92</sup>). In addition, renal<sup>77</sup> and liver function tests, impairment of which may lead to drug toxicity (e.g. sotalol), and blood tests for infection and inflammation may"
+    },
+    {
+      "box": [
+        81,
+        676,
+        928,
+        878
+      ],
+      "id": "C17",
+      "text": "<table>\n<thead><tr><th colspan=\"2\">Baseline 12-lead ECG</th><th>Condition/diagnosis</th></tr></thead>\n<tbody>\n<tr><td rowspan=\"5\">PED</td><td>QTc ≥ 460 ms</td><td>LQTS (including acquired LQT)</td></tr>\n<tr><td>Type 1 Brugada ECG</td><td>Brugada syndrome</td></tr>\n<tr><td>J-point elevation ≥2 mm with coved ST-elevation and T-wave inversion in at least one right precordial lead</td><td>Exclude other conditions (phenocopies)</td></tr>\n<tr><td>Early repolarization pattern</td><td>Early repolarization syndrome</td></tr>\n<tr><td>J-point elevation ≥1 mm in ≥2 adjacent inferior and/or lateral ECG leads</td><td></td></tr>\n<tr><td rowspan=\"4\">SHD</td><td>Pathological Q waves: &gt;40 ms, &gt;0.2 mV, &gt;25% of QRS amplitude, any in V1–3 except LBBB</td><td>cCAD</td></tr>\n<tr><td>QRS fragmentation<sup>a</sup></td><td>cCAD, SHD</td></tr>\n<tr><td>ST-segment elevation : J-point elevation ≥2 mm in V2/V3 in men, ≥1.5 mm in women, or ≥1 mm in 2 other contiguous chest leads or limb leads</td><td>STEMI</td></tr>\n<tr><td>Epsilon wave V1–V3: low amplitude signal occurring after the QRS complex and before the onset of the T wave</td><td>ARVC, cardiac sarcoidosis</td></tr>\n</tbody>\n</table>"
+    },
+    {
+      "id": "C18",
+      "text": "<sup>a</sup>An additional R′, notching of the R wave, notching of the S wave, or the presence of multiple (>2) R waves, in the absence of a wide QRS.<sup>65</sup>"
+    },
+    {
+      "id": "M19",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "C18",
+    "C19",
+    "M19"
+  ],
+  "printed_page": "7",
+  "section_path": [
+    "8. Acute management",
+    "8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes",
+    "8.1.1. History",
+    "8.1.2. Twelve-lead electrocardiogram",
+    "8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation",
+    "8.1.4. Blood tests"
+  ],
+  "uncertainties": []
+}

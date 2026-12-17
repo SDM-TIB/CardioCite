@@ -1,0 +1,191 @@
+{
+  "effort": "low",
+  "images": [
+    "e135b1a40883282b51cb38d50d26649c9788332ec09b8f9ff4cae054c6b41041"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "36084ae6db66889f0aa34f97aca90ab6846577461ca0f1fc2b776fd52712a6b6",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0019",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        65,
+        29,
+        372,
+        43
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        912,
+        28,
+        938,
+        42
+      ],
+      "19"
+    ],
+    [
+      "C3",
+      "caption",
+      [
+        91,
+        707,
+        113,
+        923
+      ],
+      "**Table 9** Types of mechanical cardiac support"
+    ],
+    [
+      "C4",
+      "table",
+      [
+        117,
+        81,
+        895,
+        923
+      ],
+      "<table>\n<thead>\n<tr>\n<th></th>\n<th>Pros</th>\n<th>Cons</th>\n<th>Contraindications</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>IABP</td>\n<td>Indirect LV support by aortic counterpulsation, with afterload reduction and diastolic aortic pressure augmentation</td>\n<td>Very limited LV support<br/>Requires stable rhythm</td>\n<td>Moderate-severe aortic regurgitation<br/>Severe peripheral artery disease<br/>Aortic dissection</td>\n</tr>\n<tr>\n<td>Impella CP</td>\n<td>Microaxial continuous anterograde flow pump LV aorta</td>\n<td>Partial LV support<br/>Electromagnetic interference in mapping system.<br/>Difficult catheter manipulation during ablation<br/>May require transseptal access for CA</td>\n<td>Moderate-severe aortic regurgitation<br/>Mechanic aortic prosthesis<br/>LV thrombus<br/>Severe peripheral artery disease<br/>Severe RV failure</td>\n</tr>\n<tr>\n<td>Impella 5.5</td>\n<td>Microaxial continuous anterograde flow pump LV aorta</td>\n<td>Requires surgical team/complex logistics<br/>Surgical insertion and removal<br/>High costs</td>\n<td>Moderate-severe aortic regurgitation<br/>Mechanic aortic prosthesis<br/>LV thrombus<br/>Severe peripheral artery disease<br/>Severe RV failure</td>\n</tr>\n<tr>\n<td>Impella RP</td>\n<td>Type of MCS</td>\n<td>Anecdotal experience in ES or VT ablation<br/>Only available in selected sites<br/>High costs</td>\n<td>Mechanical valves, severe valvular stenosis/regurgitation of the tricuspid or pulmonary valve<br/>Right atrium or vena cava thrombus<br/>Presence of a vena cava filter or caval interruption device</td>\n</tr>\n<tr>\n<td>TandemHeart</td>\n<td>Left atrial-to-femoral artery bypass using external centrifugal pump</td>\n<td>Complex logistics.<br/>Multi-disciplinary team<br/>May impede transseptal approach for CA<br/>Large bore cannulas</td>\n<td>Moderate-severe aortic regurgitation<br/>RV failure<br/>Ventricular septal defect<br/>Severe peripheral artery disease</td>\n</tr>\n<tr>\n<td>VA-ECMO</td>\n<td>Cardiopulmonary support system integrated by a centrifugal pump and an oxygenation membrane</td>\n<td>Complex logistics.<br/>Multi-disciplinary team<br/>Requires often arterial distal perfusion cannula to prevent leg ischaemia<br/>High complication rates</td>\n<td>Severe aortic regurgitation<br/>Aortic dissection<br/>Severe peripheral artery disease (in peripheral cannulation)<br/>Uncontrollable bleeding or contraindications to systemic anticoagulation</td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        906,
+        148,
+        924,
+        923
+      ],
+      "ES, electrical storm; IABP, intra-aortic balloon pump; LV, left ventricle; MCS, mechanical circulatory support; RV, right ventricle; VA-ECMO, vena-arterial extracorporeal membrane oxygenation; VT, ventricular tachycardia"
+    ],
+    [
+      "C6",
+      "page_footer",
+      [
+        953,
+        223,
+        973,
+        771
+      ],
+      "Downloaded from https://academic.oup.com/eurheart/article/26/4/eaena049/617777 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "header",
+      [
+        70,
+        32,
+        372,
+        45
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "M2",
+      "page_number",
+      [
+        918,
+        31,
+        938,
+        43
+      ],
+      "19"
+    ],
+    [
+      "M3",
+      "table_caption",
+      [
+        94,
+        710,
+        114,
+        924
+      ],
+      "Table 9 Types of mechanical cardiac support"
+    ],
+    [
+      "M4",
+      "table",
+      [
+        124,
+        82,
+        900,
+        923
+      ],
+      "<table><tr><td colspan=\"3\"></td><td>Pros</td><td>Cons</td><td>Contraindications</td></tr><tr><td>IABP</td><td>Indirect LV support by aortic counterpulsation, with afterload reduction and diastolic aortic pressure augmentation</td><td>Percutaneous arterial access (7-8 Fr)Modest cardiac output increase (0.5-1.0 L/min)</td><td>Simple set-upIndirectly unloads LVAvailabilityAffordableLow complication rate</td><td>Very limited LV supportRequires stable rhythm</td><td>Moderate-severe aortic regurgitationSevere peripheral artery diseaseAortic dissection</td></tr><tr><td>Impella CP</td><td>Microaxial continuous anterograde flow pump LV aorta</td><td>Maximum average flow 3.7 L/minPercutaneous arterial access (femoral/axillary)Introducer diameter 14 FrPump motor 14 Fr</td><td>Relatively simple set-up and implantationUnloads LVAvailabilityPercutaneous removal</td><td>Partial LV supportElectromagnetic interference in mapping system.Difficult catheter manipulation during ablationMay require transeptal access for CAHigh costs</td><td>Moderate-severe aortic regurgitationMechanic aortic prosthesisLV thrombusSevere peripheral artery diseaseSevere RV failure</td></tr><tr><td>Impella 5.5</td><td>Microaxial continuous anterograde flow pump LV aorta</td><td>Maximum average flow 5.5 L/minSurgical axillary cut-downIntroducer diameter 23 FrPump motor 19 Fr</td><td>Full LV supportUnloads LVProlonged support durationAllows early mobilization</td><td>Requires surgical team/complex logisticsSurgical insertion and removalHigh costs</td><td>Moderate-severe aortic regurgitationMechanic aortic prosthesisLV thrombusSevere peripheral artery diseaseSevere RV failure</td></tr><tr><td>Impella RP</td><td>Type of MCS</td><td>Main characteristics</td><td>Technical details</td><td>Anecdotal experience in ES or VT ablationOnly available in selected sitesHigh costs</td><td>Mechanical valves, severe valvular stenosis/regurgitation of the tricuspid or pulmonary valveRight atrium or vena cava thrombusPresence of a vena cava filter or caval interruption device</td></tr><tr><td>TandemHeart</td><td>Left atrial-to-femoral artery bypass using external centrifugal pump</td><td>Percutaneous or surgical accessTransseptal puncture requiredGenerated output up to 5 L/minInflow cannula 21 FrOutflow cannula 15 Fr</td><td>LV supportIndirectly unloads LVProlonged support duration</td><td>Complex logistics.Multi-disciplinary teamMay impede transeptal approach for CALarge bore cannulas</td><td>Moderate-severe aortic regurgitationRV failureVentricular septal defectSevere peripheral artery disease</td></tr><tr><td>VA-ECMO</td><td>Cardiopulmonary support system integrated by a centrifugal pump and an oxygenation membrane</td><td>Percutaneous/surgical vascular access17-21 Fr outflow cannula19-25 Fr inflow cannulaMaximum output up to 8 L/min</td><td>Full biventricular supportProlonged support durationDefault choice in isolated RV failureMay be percutaneously removed</td><td>Complex logistics.Multi-disciplinary teamRequires often arterial distal perfusion cannula to prevent leg ischaemiaHigh complication rates</td><td>Severe aortic regurgitationAortic dissectionSevere peripheral artery disease (in peripheral cannulation)Uncontrollable bleeding or contraindications to systemic anticoagulation</td></tr></table>"
+    ],
+    [
+      "M5",
+      "table_footnote",
+      [
+        911,
+        150,
+        927,
+        924
+      ],
+      "ES, electrical storm; IABP, intra-aortic balloon pump; LV, left ventricle; MCS, mechanical circulatory support; RV, right ventricle; VA-ECMO, veno-arterial extracorporeal membrane oxygenation; VT, ventricular tachycardia"
+    ],
+    [
+      "M6",
+      "aside_text",
+      [
+        958,
+        226,
+        975,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "header",
+      [
+        67,
+        31,
+        375,
+        46
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "P2",
+      "number",
+      [
+        917,
+        31,
+        940,
+        44
+      ],
+      "19"
+    ],
+    [
+      "P3",
+      "figure_title",
+      [
+        93,
+        709,
+        114,
+        926
+      ],
+      "Table 9 Types of mechanical cardiac support"
+    ],
+    [
+      "P4",
+      "table",
+      [
+        111,
+        83,
+        941,
+        928
+      ],
+      "<table><tr><td></td><td></td><td>Pros</td><td>Cons</td><td>Contraindications</td></tr><tr><td>IABP</td><td>Indirect LV support by aortic counter-pulsaion, with afterload reduction and diastolic aortic pressure augmentation</td><td>Percutaneous arterial access (7–8 Fr)\\nModest cardiac output increase (0.5–1.0 L/min)</td><td>Simple set-up\\nIndirectly unloads LV\\nAvailability\\nAffordable\\nLow complication rate</td><td>Very limited LV support\\nRequires stable rhythm\\nModerate-severe aortic regurgitation\\nSevere peripheral artery disease\\nAortic dissection</td></tr><tr><td>Impella CP</td><td>Microaxial continuous anterograde flow pump LV aorta</td><td>Maximum average flow 3.7 L/min\\nPercutaneous arterial access (femoral/axillary)\\nIntroducer diameter 14 Fr\\nPump motor 14 Fr</td><td>Relatively simple set-up and implantation\\nUnloads LV\\nAvailability\\nPercutaneous removal</td><td>Partial LV support\\nElectromagnetic interference in mapping system.\\nDifficult catheter manipulation during ablation\\nMay require transeptal access for CA\\nHigh costs</td></tr><tr><td>Impella 5.5</td><td>Microaxial continuous anterograde flow pump LV aorta</td><td>Maximum average flow 5.5 L/min\\nSurgical axillary cut-down\\nIntroducer diameter 23 Fr\\nPump motor 19 Fr</td><td>Full LV support\\nUnloads LV\\nProlonged support duration\\nAllows early mobilization</td><td>Requires surgical team/complex logistics\\nSurgical insertion and removal\\nHigh costs</td></tr><tr><td>Impella RP</td><td>Type of MCS</td><td>Main characteristics</td><td>Technical details</td><td>Anecdotical experience in ES or VT ablation\\nOnly available in selected sites\\nHigh costs</td></tr><tr><td>TandemHeart</td><td>Left atrial-to-femoral artery bypass using external centrifugal pump</td><td>Percutaneous or surgical access\\nTransseptal puncture required\\nGenerated output up to 5 L/min\\nInflow cannula 21 Fr\\nOutflow cannula 15 Fr</td><td>LV support\\nIndirectly unloads LV\\nProlonged support duration</td><td>Complex logistics.\\nMulti-disciplinary team\\nMay impede transeptal approach for CA\\nLarge bore cannulas</td></tr><tr><td>VA-ECMO</td><td>Cardiopulmonary support system integrated by a centrifugal pump and an oxygenation membrane</td><td>Percutaneous/surgical vascular access\\n17–21 Fr outflow cannula\\n19–25 Fr inflow cannula\\nMaximum output up to 8 L/min</td><td>Full biventricular support\\nProlonged support duration\\nDefault choice in isolated RV failure\\nMay be percutaneously removed</td><td>Complex logistics.\\nMulti-disciplinary team\\nRequires often arterial distal perfusion cannula to prevent leg ischaemia\\nHigh complication rates</td></tr><tr><td colspan=\"5\">ES, electrical storm; IABP, intra-aortic balloon pump; LV, left ventricle; MCS, mechanical circulatory support; RV, right ventricle; VA-ECMO, veno-arterial extracorporeal membrane oxygenation; VT, ventricular tachycardia</td></tr></table>"
+    ]
+  ]
+}

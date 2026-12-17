@@ -1,0 +1,15 @@
+# Serve the full study collection built by pipeline/start.sh with its late-interaction index.
+services:
+  luna:
+    environment:
+      CC_COLLECTION: study
+      CC_CORPUS: /work/corpus.sqlite
+    volumes:
+      - ./pipeline/work:/work:ro
+  search:
+    network_mode: none
+    environment:
+      HF_HUB_OFFLINE: "1"
+    command: ["--work", "/work", "--socket", "/search/search.sock", "--socket-owner", "1000"]
+    volumes:
+      - ./pipeline/work:/work:ro

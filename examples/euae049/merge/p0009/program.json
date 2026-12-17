@@ -1,0 +1,95 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "M2",
+      "text": "9",
+      "type": "header"
+    },
+    {
+      "box": [
+        80,
+        82,
+        225,
+        98
+      ],
+      "id": "C3",
+      "text": "**Table 5** *Continued*",
+      "type": "caption"
+    },
+    {
+      "box": [
+        81,
+        104,
+        928,
+        322
+      ],
+      "id": "C4",
+      "text": "<table>\n<thead><tr><th></th><th>Hypomagnesaemia</th><th>Hypermagnesaemia</th></tr></thead>\n<tbody>\n<tr><th></th><td>• VT and TdP</td><td>• Tall T wave</td></tr>\n<tr><th>Causes</th><td>• Gastrointestinal: reduced intake, reduced absorption, increased losses (diarrhoea, laxative abuse)<br>• Increase renal excretion: drug-induced (loop diuretics, thiazides, proton pump inhibitors), hypercalcaemic states, hyperaldosteronism</td><td>• Impaired renal excretion: renal failure, hypothyroidism, adrenal insufficiency, lithium therapy<br>• Excessive intake: as treatment for peptic ulcer disease<br>• Excessive absorption: gastric or intestinal inflammatory</td></tr>\n<tr><th>Management</th><td>• Oral magnesium salts<br>• In severe cases [magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L)] and life-threatening arrhythmia: magnesium sulfate 1–2 g i.v. over 30–60 s and repeat in 5–15 min if necessary<br>• In asymptomatic patients and magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L): magnesium sulfate 1–2 g/h i.v. for up to 10 h</td><td>• Ca2+ in as 10–20 mL of 10% calcium gluconate i.v.<br>• i.v. administration of 1000–2000 mL of 0.9% NaCl and furosemide 20–40 mg<br>• Haemodialysis using magnesium-free or low-magnesium dialysate</td></tr>\n</tbody>\n</table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        81,
+        327,
+        928,
+        353
+      ],
+      "id": "C5",
+      "text": "ACE, angiotensin-converting enzyme; AF, atrial firbrillation; ARB, angiotensin receptor blocker; AV, atrioventricular; BB, beta-blocker; ECG, electrocardiogram; PVC, premature ventricular complex; PVT, polymorphic ventricular tachycardia; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        86,
+        467,
+        923,
+        891
+      ],
+      "id": "C7",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        85,
+        892,
+        925,
+        920
+      ],
+      "id": "C8",
+      "text": "**Figure 2** Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.",
+      "type": "caption"
+    },
+    {
+      "id": "M15",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [
+    {
+      "box": [
+        86,
+        467,
+        923,
+        891
+      ],
+      "caption": "Figure 2 Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram."
+    }
+  ],
+  "order": [
+    "M1",
+    "M2",
+    "C3",
+    "C4",
+    "C5",
+    "C7",
+    "C8",
+    "M15"
+  ],
+  "printed_page": "9",
+  "section_path": [],
+  "uncertainties": []
+}

@@ -1,0 +1,563 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0002",
+  "image_sha256": "497008c2f7ad5a99d596897c5a8cc77b4421404fd09c91d9483ef5fdfc55cfd3",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.031,
+        0.072,
+        0.043
+      ],
+      "content": "2",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.824,
+        0.031,
+        0.929,
+        0.045
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.056,
+        0.073,
+        0.921,
+        0.121
+      ],
+      "content": "Arizona College of Medicine-Phoenix, AZ, USA;  \\( ^{32} \\) Department of Cardiology – Electrophysiology, University of Münster, Münster, Germany;  \\( ^{33} \\) Cardiology, University Hospital Rangueil Toulouse, Toulouse, France;  \\( ^{34} \\) Department of Arrhythmias and Pacing, National Institute of Cardiovascular Diseases and the Slovak Medical University School of Medicine, Bratislava, Slovakia;  \\( ^{35} \\) Department of Cardiovascular Medicine, Heart, Vascular & Thoracic Institute, Department of Quantitative Health Sciences, Lerner Research Institute, Cleveland Clinic, Cardiology, USA;  \\( ^{36} \\) Asian Heart and Vascular Center, Singapore, Singapore; and  \\( ^{37} \\) Hospital São Vicente – Rede Dor, Department of Cardiology, Federal University of Rio de Janeiro, Rio de Janeiro, Brazil",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.057,
+        0.128,
+        0.551,
+        0.14
+      ],
+      "content": "Received 6 February 2024; accepted after revision 7 February 2024; online publish-ahead-of-print 8 April 2024",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.058,
+        0.173,
+        0.135,
+        0.187
+      ],
+      "content": "Abstract",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.197,
+        0.175,
+        0.932,
+        0.313
+      ],
+      "content": "Electrical storm (ES) is a state of electrical instability, manifesting as recurrent ventricular arrhythmias (VAs) over a short period of time (three or more episodes of sustained VA within 24 h, separated by at least 5 min, requiring termination by an intervention). The clinical presentation can vary, but ES is usually a cardiac emergency. Electrical storm mainly affects patients with structural or primary electrical heart disease, often with an implantable cardioverter-defibrillator (ICD). Management of ES requires a multi-faceted approach and the involvement of multi-disciplinary teams, but despite advanced treatment and often invasive procedures, it is associated with high morbidity and mortality. With an ageing population, longer survival of heart failure patients, and an increasing number of patients with ICD, the incidence of ES is expected to increase. This European Heart Rhythm Association clinical consensus statement focuses on pathophysiology, clinical presentation, diagnostic evaluation, and acute and long-term management of patients presenting with ES or clustered VA.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.058,
+        0.342,
+        0.215,
+        0.356
+      ],
+      "content": "Graphical Abstract",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.129,
+        0.366,
+        0.86,
+        0.586
+      ],
+      "content": "```mermaid\ngraph TD\n  A[\"Electrical Storm Incidence\"] --> B[\"Presenting Arrhythmia\"]\n  B --> C[\"Outcomes\"]\n  \n  subgraph PathPhysiology [\"Pathophysiology\"]\n    direction TB\n    D[\"Vulnerable heart\"]\n    E[\"Pedestomy\"]\n    F[\"Autonomic disruption\"]\n    G[\"Shd\"]\n    H[\"SHD\"]\n    I[\"Reversible causes\"]\n  end\n  \n  subgraph Management [\"Management\"]\n    direction TB\n    J[\"ICD check & reprogram\"]\n    K[\"Sedation AADs\"]\n    L[\"Catheter ablation\"]\n    M[\"Denervation\"]\n  end\n  \n  A --> D\n  A --> E\n  A --> F\n  \n  D -->|\"Vulnerable heart\"| E\n  E -->|\"Autonomic disruption\"| F\n  \n  subgraph Outcome Metrics\n    direction TB\n  N[\"Mortality (86-97%)\"] --> O[\"Re-hospitalization (3.3 x)\"]\n  P[\"PVT (2-8%)\"] --> O\n  Q[\"SMVT +VF (3-14%)\"] --> O\n  R[\"VF (1-21%)\"] --> O\n  S[\"Primary prev ICD (4-7%)\"] --> A\n  T[\"Secondary prev ICD (10-30%)\"] --> A\n  U[\"ICM = NICM (5.8-6.9%/50.9 mo)\"] --> A\n  end\n```",
+      "sub_type": "flowchart",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.601,
+        0.144,
+        0.616
+      ],
+      "content": "Keywords",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.198,
+        0.603,
+        0.871,
+        0.633
+      ],
+      "content": "Electrical storm • Arrhythmia • Ventricular tachycardia • Ventricular fibrillation • Sudden cardiac death • Consensus document",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.058,
+        0.692,
+        0.273,
+        0.71
+      ],
+      "content": "Table of contents",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.718,
+        0.482,
+        0.731
+      ],
+      "content": "1. Background.... 3",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.732,
+        0.482,
+        0.744
+      ],
+      "content": "2. Aim of the document.... 3",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.745,
+        0.482,
+        0.757
+      ],
+      "content": "3. Review of evidence.... 3",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.758,
+        0.482,
+        0.77
+      ],
+      "content": "4. Definitions.... 3",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.771,
+        0.482,
+        0.784
+      ],
+      "content": "5. Scope of the problem.... 3",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.785,
+        0.482,
+        0.797
+      ],
+      "content": "6. Pathophysiological aspects.... 5",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.718,
+        0.482,
+        0.797
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.798,
+        0.482,
+        0.811
+      ],
+      "content": "6.1. The vulnerable heart—underlying structural heart disease.... 5",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.812,
+        0.482,
+        0.836
+      ],
+      "content": "6.2. The vulnerable heart—underlying primary electrical disease.... 6",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.838,
+        0.482,
+        0.85
+      ],
+      "content": "6.3. External precipitation factors or triggers.... 6",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.851,
+        0.482,
+        0.863
+      ],
+      "content": "6.4. The autonomic nervous system.... 6",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.798,
+        0.482,
+        0.863
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.864,
+        0.482,
+        0.876
+      ],
+      "content": "7. Clinical presentation....6",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.878,
+        0.482,
+        0.89
+      ],
+      "content": "8. Acute management....7",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.864,
+        0.482,
+        0.89
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.891,
+        0.482,
+        0.915
+      ],
+      "content": "8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes.... 7",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.087,
+        0.917,
+        0.482,
+        0.93
+      ],
+      "content": "8.1.1.History....7",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.073,
+        0.891,
+        0.482,
+        0.93
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.703,
+        0.93,
+        0.716
+      ],
+      "content": "8.1.2. Twelve-lead electrocardiogram 7",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.717,
+        0.93,
+        0.742
+      ],
+      "content": "8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation.... 7",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.743,
+        0.93,
+        0.755
+      ],
+      "content": "8.1.4.Blood tests....7",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.757,
+        0.93,
+        0.782
+      ],
+      "content": "8.1.5. Coronary angiogram, cardiac imaging, and additional diagnostic studies.... 10",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.703,
+        0.93,
+        0.782
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.522,
+        0.783,
+        0.93,
+        0.794
+      ],
+      "content": "8.2. Treatment.... 10",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.796,
+        0.93,
+        0.808
+      ],
+      "content": "8.2.1. Electrical storm with haemodynamic instability 10",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.809,
+        0.93,
+        0.821
+      ],
+      "content": "8.2.2. Disease-specific aspects 11",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.823,
+        0.93,
+        0.835
+      ],
+      "content": "8.2.3. Implantable cardioverter-defibrillator reprogramming...... 12",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.836,
+        0.93,
+        0.848
+      ],
+      "content": "8.2.4. Deep sedation and mechanical ventilation 13",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.796,
+        0.93,
+        0.848
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.55,
+        0.849,
+        0.93,
+        0.861
+      ],
+      "content": "8.2.4.1. Agents used for (deep) sedation.... 13",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.862,
+        0.93,
+        0.886
+      ],
+      "content": "8.2.5. Pharmacotherapy for the acute management of electrical storm.... 15",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.55,
+        0.888,
+        0.93,
+        0.9
+      ],
+      "content": "8.2.5.1. Structural heart disease.... 15",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.55,
+        0.902,
+        0.93,
+        0.914
+      ],
+      "content": "8.2.5.2. Primary electrical disease.... 15",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.915,
+        0.93,
+        0.928
+      ],
+      "content": "8.2.6. Mechanical circulatory support.... 18",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.536,
+        0.862,
+        0.93,
+        0.928
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.957,
+        0.225,
+        0.975,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

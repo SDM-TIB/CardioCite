@@ -1,0 +1,101 @@
+{
+  "base": "M",
+  "changes": 1,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n17\n\nTable 8 Continued\n\n<table><thead><tr><th colspan=\"11\">Acute treatment</th></tr><tr><th>Vaughan Williams Class</th><th>Drug</th><th>Channels affected</th><th>Dose (i.v.)</th><th colspan=\"3\">Pharmacokinetics</th><th>Specific use</th><th>Caution</th><th>Monitoring</th><th>Adverse effects</th></tr></thead><tbody><tr><td rowspan=\"3\">Class II (BBs)</td><td>Esmolol</td><td>β1-receptor</td><td>Bolus dose: 0.5 mg/kg for 1 min<br/>Infusion: 25–50 μg/kg/min up to 250 μg/kg/min (titrate every 5–10 min)</td><td>5–10 min</td><td>NA</td><td>RBC esterase</td><td>VT</td><td rowspan=\"3\">Severe sinus bradycardia/severe sinus node disease/AV conduction disturbances without pacemaker, Decompensated heart failure, Prinzmetal’s angina, asthma/chronic obstructive airway disease, myasthenia gravis</td><td rowspan=\"3\">Heart rate, blood pressure</td><td rowspan=\"3\">Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>Bolus dose: 0.15 mg/kg over 10 min, 160 mg/24 h</td><td>3–6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs, LQT</td></tr><tr><td>Metoprolol</td><td>β1-receptor</td><td>Bolus dose: 2–5 mg every 5 min, up to 3 doses in 15 min</td><td>Tartarate: 3–4 h<br/>Succinate: 3–7 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td></tr><tr><td>Class III</td><td>Amiodarone</td><td>I<sub>Na</sub>, I<sub>Ca</sub>, I<sub>Kr</sub>, I<sub>K1</sub>, I<sub>Ks</sub>, I<sub>to</sub>, α, β</td><td>Loading dose: 5 mg/kg in 20 min to 2 h, 2–3 times in 24 h and then 600–1200 mg/24 h 8–10 days</td><td>4–14 weeks</td><td>1–2.5 μg/mL</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Concomitant digoxin administration, concomitant warfarin administration</td><td>Heart rate, blood pressure</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td></tr><tr><td>Beta agonist</td><td>Isoproterenol</td><td>β1 and β2</td><td>0.5–10 μg/min</td><td>2.5–5 min</td><td>NA</td><td>Hepatic and pulmonary</td><td>IVF<br/>TdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td><td>Coronary artery disease, myocardial ischaemia convulsions, renal disease, hyperthyroidism</td><td>Heart rate, blood pressure, ECG for ST-elevation</td><td>Tachycardia, hypertension, angina, tremors</td></tr></tbody></table>\n\nAF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; IVF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "f37523cfac4e637fa62912c9c284e753cb82f3f335255295843fb58c9cda7fdf",
+  "inputs": {
+    "chandra": "36645ee46e05255c6c83dc3e90ecf93bacdc9b8c81e3b9ba4a4c0d082809b081",
+    "miner": "e0380642b566cd88e6eece964127aec4a2df55ee9052df9ac22fb55e04f4bf2c",
+    "paddle": "71dcc85cac66da99f646037137ed84854d82de4217b6a924b5251b94f2de7a74"
+  },
+  "layout_json": [
+    {
+      "box": [
+        77,
+        47,
+        409,
+        66
+      ],
+      "edited": false,
+      "id": "M1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1010,
+        45,
+        1032,
+        63
+      ],
+      "edited": false,
+      "id": "M2",
+      "text": "17",
+      "type": "page_number"
+    },
+    {
+      "box": [
+        130,
+        1198,
+        147,
+        1355
+      ],
+      "edited": false,
+      "id": "M3",
+      "text": "Table 8 Continued",
+      "type": "table_caption"
+    },
+    {
+      "box": [
+        160,
+        120,
+        917,
+        1352
+      ],
+      "edited": true,
+      "id": "M4",
+      "text": "<table><thead><tr><th colspan=\"11\">Acute treatment</th></tr><tr><th>Vaughan Williams Class</th><th>Drug</th><th>Channels affected</th><th>Dose (i.v.)</th><th colspan=\"3\">Pharmacokinetics</th><th>Specific use</th><th>Caution</th><th>Monitoring</th><th>Adverse effects</th></tr></thead><tbody><tr><td rowspan=\"3\">Class II (BBs)</td><td>Esmolol</td><td>β1-receptor</td><td>Bolus dose: 0.5 mg/kg for 1 min<br/>Infusion: 25–50 μg/kg/min up to 250 μg/kg/min (titrate every 5–10 min)</td><td>5–10 min</td><td>NA</td><td>RBC esterase</td><td>VT</td><td rowspan=\"3\">Severe sinus bradycardia/severe sinus node disease/AV conduction disturbances without pacemaker, Decompensated heart failure, Prinzmetal’s angina, asthma/chronic obstructive airway disease, myasthenia gravis</td><td rowspan=\"3\">Heart rate, blood pressure</td><td rowspan=\"3\">Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>Bolus dose: 0.15 mg/kg over 10 min, 160 mg/24 h</td><td>3–6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs, LQT</td></tr><tr><td>Metoprolol</td><td>β1-receptor</td><td>Bolus dose: 2–5 mg every 5 min, up to 3 doses in 15 min</td><td>Tartarate: 3–4 h<br/>Succinate: 3–7 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td></tr><tr><td>Class III</td><td>Amiodarone</td><td>I<sub>Na</sub>, I<sub>Ca</sub>, I<sub>Kr</sub>, I<sub>K1</sub>, I<sub>Ks</sub>, I<sub>to</sub>, α, β</td><td>Loading dose: 5 mg/kg in 20 min to 2 h, 2–3 times in 24 h and then 600–1200 mg/24 h 8–10 days</td><td>4–14 weeks</td><td>1–2.5 μg/mL</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Concomitant digoxin administration, concomitant warfarin administration</td><td>Heart rate, blood pressure</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td></tr><tr><td>Beta agonist</td><td>Isoproterenol</td><td>β1 and β2</td><td>0.5–10 μg/min</td><td>2.5–5 min</td><td>NA</td><td>Hepatic and pulmonary</td><td>IVF<br/>TdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td><td>Coronary artery disease, myocardial ischaemia convulsions, renal disease, hyperthyroidism</td><td>Heart rate, blood pressure, ECG for ST-elevation</td><td>Tachycardia, hypertension, angina, tremors</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        935,
+        119,
+        994,
+        1356
+      ],
+      "edited": false,
+      "id": "M5",
+      "text": "AF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; IVF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia.",
+      "type": "table_footnote"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1075,
+        1127
+      ],
+      "edited": false,
+      "id": "P5",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "8d5dde8b18f0f951e8dd13233274f37b660cf7204ff7f7783f29706915f3acef",
+  "printed_page": "17",
+  "raw_sha256": "a854ce77a156824ea06b6cf61451792ac81fb77a1802d1280ad09bd04dfbd4a7",
+  "repaired": false,
+  "section_path": [],
+  "source_ocr_sha256": "f4a5c8ab0ebf0013456cf9a0e3bc089f6175ac097aa726f8f35070d921f718f0",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:39:11+00:00",
+  "word_count": 350,
+  "words_sha256": "ba521bc8289e0c0b4fcc94679e550044db91c1597bc9fc5a06ae4dae6bac044c",
+  "zoom": null
+}

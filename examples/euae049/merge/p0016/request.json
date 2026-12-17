@@ -1,0 +1,191 @@
+{
+  "effort": "low",
+  "images": [
+    "37b2bc655288298fe7eb2f844f65709a4e1756b080e90bddbdbd6cdfc1fa320f"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "7286bad44cc015058e551d09f01bdc41ed4c0e997ac16b4fba39e7c34b3b6b8f",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0016",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        58,
+        28,
+        82,
+        42
+      ],
+      "16"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        816,
+        29,
+        928,
+        43
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "C3",
+      "caption",
+      [
+        72,
+        611,
+        94,
+        923
+      ],
+      "**Table 8** Pharmacotherapy for acute treatment of patients with ES"
+    ],
+    [
+      "C4",
+      "table",
+      [
+        103,
+        83,
+        895,
+        923
+      ],
+      "<table>\n<thead>\n<tr>\n<th colspan=\"10\">Acute treatment</th>\n</tr>\n<tr>\n<th>Vaughan Williams Class</th>\n<th>Drug</th>\n<th>Channels affected</th>\n<th>Dose (i.v.)</th>\n<th>Half-life</th>\n<th>Pharmacokinetics</th>\n<th>Specific use</th>\n<th>Caution</th>\n<th>Monitoring</th>\n<th>Adverse effects</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td rowspan=\"2\">Class I</td>\n<td>Quinidine</td>\n<td><math>I_{Na}</math>, <math>K_{r1-20}</math>, M, <math>\\alpha</math></td>\n<td>Loading dose:<br/>800 mg/50 mL<br/>Maintenance intravenous:<br/>50 µg/min</td>\n<td>6–8 h</td>\n<td>Desired plasma concentration<br/>1.5–3.5 µg/mL</td>\n<td>Hepatic<br/>VT, VF, ES after MI, PCI, CABG, BrS, SQT syndrome IVF</td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravis, decompensated heart failure</td>\n<td>ECG (QRS duration and QT interval), heart rate, pulselet count</td>\n<td>QTc prolongation, TdP, QRS prolongation, increase in defibrillation threshold, hypotension, bradycardia, heart failure exacerbation, diarrhoea, immune thrombocytopenia</td>\n</tr>\n<tr>\n<td>Procainamide</td>\n<td><math>I_{Na}</math>, <math>K_{r1-20}</math> ganglionic block</td>\n<td>100 mg bolus, can be repeated after 5 min if no effect, alternatively 10–17 mg/kg administered at a rate of 20–50 mg/min, max 500–750 mg (max 50 mg/min) and then 2–6 mg/min</td>\n<td>3–4 h</td>\n<td>4–12 µg/mL</td>\n<td>Hepatic and renal<br/>VT, pre-excited AF</td>\n<td>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF, hypotension, BrS, myasthenia gravis</td>\n<td>ECG (QRS duration and QT interval), blood pressure</td>\n<td>Rash, myalgia, vasculitis, agranulocytosis, hypotension, bradycardia, QT prolongation</td>\n</tr>\n<tr>\n<td></td>\n<td>Lidocaine</td>\n<td><math>I_{Na}</math></td>\n<td>50–200 mg bolus and then 2–4 mg/min (25–50 µg/kg/min)</td>\n<td>7–30 min</td>\n<td>2–6 µg/mL</td>\n<td>Hepatic<br/>Ischaemic VT/VF</td>\n<td>Severe sinus node/AV heart block in the absence of pacemaker, cardiogenic shock, hypersensitivity to lidocaine or amide-type local anaesthetist</td>\n<td>ECG (PR interval and QRS duration), temperature</td>\n<td>Hypotension, confusion, tremors, methemoglobinhaemia, malignant hypertremia, anaphylactoid reactions</td>\n</tr>\n<tr>\n<td></td>\n<td>Mexiletine</td>\n<td><math>I_{Na}</math></td>\n<td>Intravenous: not recommended<br/>Loading dose: 400 mg initially followed by 600 mg in the first 24 h<br/>Maintenance dose: 600–1200 mg</td>\n<td>10–14 h</td>\n<td>0.6–1.7 mg/mL</td>\n<td>Hepatic<br/>VT/VF, LQT3, LQT2</td>\n<td>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker, hypotension, history of seizures</td>\n<td>ECG (QT interval), hepatic function</td>\n<td>Ataxia, tremors, hypotension, angina</td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        902,
+        80,
+        923,
+        123
+      ],
+      "Continued"
+    ],
+    [
+      "C6",
+      "page_footer",
+      [
+        952,
+        223,
+        973,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/eurheart/article/26/4/eaad049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "page_number",
+      [
+        62,
+        31,
+        81,
+        42
+      ],
+      "16"
+    ],
+    [
+      "M2",
+      "header",
+      [
+        825,
+        32,
+        929,
+        45
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "M3",
+      "table_caption",
+      [
+        76,
+        616,
+        95,
+        924
+      ],
+      "Table 8 Pharmacotherapy for acute treatment of patients with ES"
+    ],
+    [
+      "M4",
+      "table",
+      [
+        105,
+        82,
+        926,
+        924
+      ],
+      "<table><tr><td colspan=\"11\">Acute treatment</td></tr><tr><td>Vaughan Williams Class</td><td>Drug</td><td>Channels affected</td><td>Dose (i.v.)</td><td></td><td colspan=\"2\">Pharmacokinetics</td><td>Specific use</td><td>Caution</td><td>Monitoring</td><td>Adverse effects</td></tr><tr><td rowspan=\"5\">Class I</td><td rowspan=\"2\">Quinidine</td><td rowspan=\"2\">\\( {I}_{\\mathrm{{Na}}},{I}_{\\mathrm{{Kr}}},{I}_{\\mathrm{{To}}},M,\\alpha \\)</td><td rowspan=\"2\">Loading dose: 800 mg/50 mL Maintenance intravenous: 50 μg/min</td><td>Half-life</td><td>Desired plasma concentration</td><td>Metabolism</td><td></td><td></td><td></td><td></td></tr><tr><td>6-8 h</td><td>1.5-3.5 μg/mL</td><td>Hepatic</td><td>VT, VF, ES after MI, PCI, CABG, BrS, SQT syndrome IVF</td><td>Severe bradycardia and/ or high-degree AV block in the absence of a pacemaker, myasthenia gravis, decompensated heart failure</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>QTc prolongation, TdP, QRS prolongation, increase in defibrillation threshold, hypotension, bradycardia, heart failure exacerbation, diarrhoea, immune thrombocytopenia</td></tr><tr><td>Procainamide</td><td>\\( {I}_{\\mathrm{{Na}}},{I}_{\\mathrm{{Kr}}} \\) ganglionic block</td><td>100 mg bolus, can be repeated after 5 min if no effect, alternatively 10-17 mg/kg administered at a rate of 20-50 mg/ min, max 500- 750 mg (max 50 mg/min) and then 2-6 mg/min</td><td>3-4 h</td><td>4-12 μg/mL</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF, hypotension, BrS, myasthenia gravis</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Rash, myalgia, vasculitis, agranulocytosis, hypotension, bradycardia, QT prolongation</td></tr><tr><td>Lidocaine</td><td>\\( {I}_{\\mathrm{{Na}}} \\)</td><td>50-200 mg bolus and then 2-4 mg/min (25-50 μg/kg/min)</td><td>7-30 min</td><td>2-6 μg/mL</td><td>Hepatic</td><td>Ischaemic VT/VF</td><td>Severe sinus node/AV heart block in the absence of pacemaker, cardiogenic shock, hypersensitivity to lidocaine or amide-type local anaesthetist</td><td>ECG (PR interval and QRS duration), temperature</td><td>Hypotension, confusion, tremors, methemoglobinaemia, malignant hyperthermia, anaphylactoid reactions</td></tr><tr><td>Mexiletine</td><td>\\( {I}_{\\mathrm{{Na}}} \\)</td><td>Intravenous: not recommended Loading dose: 400 mg initially followed by 600 mg in the first 24 h Maintenance dose: 600-1200 mg</td><td>10-14 h</td><td>0.6-1.7 mg/mL</td><td>Hepatic</td><td>VT/VF, LQT3 LQT2</td><td>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker, hypotension, history of seizures</td><td>ECG (QT interval), hepatic function</td><td>Ataxia, tremors, hypotension, angina</td></tr></table>"
+    ],
+    [
+      "M5",
+      "aside_text",
+      [
+        958,
+        226,
+        975,
+        773
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "number",
+      [
+        60,
+        30,
+        84,
+        44
+      ],
+      "16"
+    ],
+    [
+      "P2",
+      "header",
+      [
+        824,
+        31,
+        930,
+        46
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "P3",
+      "figure_title",
+      [
+        75,
+        614,
+        95,
+        926
+      ],
+      "Table 8 Pharmacotherapy for acute treatment of patients with ES"
+    ],
+    [
+      "P4",
+      "table",
+      [
+        144,
+        83,
+        907,
+        924
+      ],
+      "<table><tr><td rowspan=\"2\">Vaughan Williams Class</td><td rowspan=\"2\">Drug</td><td rowspan=\"2\">Channels affected</td><td rowspan=\"2\">Dose (i.v.)</td><td colspan=\"3\">Pharmacokinetics</td><td>Specific use</td><td>Caution</td><td>Monitoring</td><td>Adverse effects</td></tr><tr><td>Half-life\\nConcentration</td><td>Desired plasma\\n1.5–3.5 \\(\\mu g/mL\\)</td><td>Metabolism\\nHepatic</td><td>V/T, VF, ES after MI,\\nPCI, CABG, BrS,\\nSQT syndrome\\nIVF</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker,\\nmyasthenia gravis,\\ndecompensated heart failure\\nSevere sinus node disease, severe AV conduction disturbance, previous myocardial infarction,\\nreduced LVEF,\\nhypotension, BrS,\\nmyasthenia gravis</td><td>ECG (QRS duration and QT interval),\\nheart rate, platelet count</td><td>QTc prolongation, TdP QRS prolongation, increase in defibrillation threshold,\\nhypotension, bradycardia, heart failure exacerbation,\\ndarrhoea, immune thrombocytopenia\\nRash, myalgia, vasculitis, agranulocytosis,\\nhypotension, bradycardia, QT prolongation</td></tr><tr><td rowspan=\"4\">Class I</td><td>Quinidine</td><td>\\(I_{{Nha}}\\), \\(I_{{Kc}}, I_{{Tbp}}\\), M, \\(\\alpha\\)</td><td>Loading dose: 800 mg/50 mL\\nMaintenance intravenous: 50 \\(\\mu g/min\\)</td><td>6–8 h</td><td>4–12 \\(\\mu g/mL\\)</td><td>Hepatic</td><td>VT, VF, ES after MI,\\nPCI, CABG, BrS,\\nSQT syndrome</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker,\\nmyasthenia gravis,\\ndecompensated heart failure</td><td>ECG (PR interval and QRS duration), temperature</td><td>Hypotension, confusion, tremors,\\nmethemoglobinemia, malignant hyperthermia, anaphylactoid reactions</td></tr><tr><td>Procainamide block</td><td>\\(I_{{Nha}}, I_{{Kc}}\\), ganglionic block</td><td>100 mg bolus, can be repeated after 5 min if no effect,\\nalternatively 10–17 mg/kg administered at a rate of 20–50 mg/min, max 500–750 mg (max 50 mg/min) and then 2–6 mg/min</td><td>3–4 h</td><td>2–6 \\(\\mu g/mL\\)</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF,\\nhypotension, BrS,\\nmyasthenia gravis</td><td>ECG (PR interval and QT interval),\\nblood pressure</td><td>Hypotension, confusion, tremors,\\nmethemoglobinemia, malignant hyperthermia, anaphylactoid reactions</td></tr><tr><td>Lidocaine</td><td>\\(I_{{Na}}\\)</td><td>50–200 mg bolus and then 2–4 mg/min (25–50 \\(\\mu g/kg/min\\))</td><td>7–30 min</td><td>2–6 \\(\\mu g/mL\\)</td><td>Hepatic</td><td>Ischaemic VT/VF</td><td>Severe sinus node/AV heart block in the absence of pacemaker,\\ncardiogenic shock,\\nhypersensitivity to lidocaine or amide-type local anaesthetist</td><td>ECG (PR interval and QT interval),\\nhepatic function</td><td>Ataxia, tremors, hypotension, angina</td></tr><tr><td>Mexiletine</td><td>\\(I_{{Na}}\\)</td><td>Intravenous: not recommended Loading dose: 400 mg initially followed by 600 mg in the first 24 h</td><td>10–14 h</td><td>0.6–1.7 mg/mL</td><td>Hepatic</td><td>VT/VF, LQT3 LQT2</td><td>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker,\\nhypotension, history of seizures</td><td>ECG (QT interval),\\nhepatic function</td><td>Ataxia, tremors, hypotension, angina</td></tr></table>"
+    ],
+    [
+      "P5",
+      "footer",
+      [
+        957,
+        224,
+        975,
+        774
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ]
+  ]
+}

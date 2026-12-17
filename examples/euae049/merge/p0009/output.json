@@ -1,0 +1,137 @@
+{
+  "base": "C",
+  "changes": 7,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n9\n\n**Table 5** *Continued*\n\n<table>\n<thead><tr><th></th><th>Hypomagnesaemia</th><th>Hypermagnesaemia</th></tr></thead>\n<tbody>\n<tr><th></th><td>• VT and TdP</td><td>• Tall T wave</td></tr>\n<tr><th>Causes</th><td>• Gastrointestinal: reduced intake, reduced absorption, increased losses (diarrhoea, laxative abuse)<br/>• Increase renal excretion: drug-induced (loop diuretics, thiazides, proton pump inhibitors), hypercalcaemic states, hyperaldosteronism</td><td>• Impaired renal excretion: renal failure, hypothyroidism, adrenal insufficiency, lithium therapy<br/>• Excessive intake: as treatment for peptic ulcer disease<br/>• Excessive absorption: gastric or intestinal inflammatory</td></tr>\n<tr><th>Management</th><td>• Oral magnesium salts<br/>• In severe cases [magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L)] and life-threatening arrhythmia: magnesium sulfate 1–2 g i.v. over 30–60 s and repeat in 5–15 min if necessary<br/>• In asymptomatic patients and magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L): magnesium sulfate 1–2 g/h i.v. for up to 10 h</td><td>• Ca2+ in as 10–20 mL of 10% calcium gluconate i.v.<br/>• i.v. administration of 1000–2000 mL of 0.9% NaCl and furosemide 20–40 mg<br/>• Haemodialysis using magnesium-free or low-magnesium dialysate</td></tr>\n</tbody>\n</table>\n\nACE, angiotensin-converting enzyme; AF, atrial firbrillation; ARB, angiotensin receptor blocker; AV, atrioventricular; BB, beta-blocker; ECG, electrocardiogram; PVC, premature ventricular complex; PVT, polymorphic ventricular tachycardia; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia.\n\n**Figure 2** Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024\n\n![Figure 1](../../figures/p0009-01.png)",
+  "effort": "low",
+  "figures": [
+    {
+      "box": [
+        95,
+        685,
+        1015,
+        1306
+      ],
+      "caption": "Figure 2 Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.",
+      "file": "../../figures/p0009-01.png",
+      "sha256": "c056253df3a92aac07d3d5745ebd56feb035d3952ffc4b2ef852fa0566efdd35"
+    }
+  ],
+  "flags": [],
+  "image_sha256": "e8090e13a131c3e331e3c862d0a920053bc19716660910f214b7d52b149a7711",
+  "inputs": {
+    "chandra": "368f8ad2fb1334dda70861f8cd6972b1b9d41ad3aacf4b69d7c3cd19af181344",
+    "miner": "ad37de00a8a55b5c6a7de71e44d663a14294a544634f753066421c6275930f31",
+    "paddle": "6474877cea9b2d526c60e13c3fcb4a14afc7e1f4032ecf2557c559219c92e5e0"
+  },
+  "layout_json": [
+    {
+      "box": [
+        75,
+        45,
+        411,
+        66
+      ],
+      "edited": false,
+      "id": "M1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1019,
+        45,
+        1033,
+        63
+      ],
+      "edited": true,
+      "id": "M2",
+      "text": "9",
+      "type": "header"
+    },
+    {
+      "box": [
+        88,
+        120,
+        248,
+        144
+      ],
+      "edited": true,
+      "id": "C3",
+      "text": "**Table 5** *Continued*",
+      "type": "caption"
+    },
+    {
+      "box": [
+        89,
+        152,
+        1021,
+        472
+      ],
+      "edited": true,
+      "id": "C4",
+      "text": "<table>\n<thead><tr><th></th><th>Hypomagnesaemia</th><th>Hypermagnesaemia</th></tr></thead>\n<tbody>\n<tr><th></th><td>• VT and TdP</td><td>• Tall T wave</td></tr>\n<tr><th>Causes</th><td>• Gastrointestinal: reduced intake, reduced absorption, increased losses (diarrhoea, laxative abuse)<br/>• Increase renal excretion: drug-induced (loop diuretics, thiazides, proton pump inhibitors), hypercalcaemic states, hyperaldosteronism</td><td>• Impaired renal excretion: renal failure, hypothyroidism, adrenal insufficiency, lithium therapy<br/>• Excessive intake: as treatment for peptic ulcer disease<br/>• Excessive absorption: gastric or intestinal inflammatory</td></tr>\n<tr><th>Management</th><td>• Oral magnesium salts<br/>• In severe cases [magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L)] and life-threatening arrhythmia: magnesium sulfate 1–2 g i.v. over 30–60 s and repeat in 5–15 min if necessary<br/>• In asymptomatic patients and magnesium &lt;1.25 mg/dL (&lt;0.5 mmol/L): magnesium sulfate 1–2 g/h i.v. for up to 10 h</td><td>• Ca2+ in as 10–20 mL of 10% calcium gluconate i.v.<br/>• i.v. administration of 1000–2000 mL of 0.9% NaCl and furosemide 20–40 mg<br/>• Haemodialysis using magnesium-free or low-magnesium dialysate</td></tr>\n</tbody>\n</table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        89,
+        479,
+        1021,
+        517
+      ],
+      "edited": true,
+      "id": "C5",
+      "text": "ACE, angiotensin-converting enzyme; AF, atrial firbrillation; ARB, angiotensin receptor blocker; AV, atrioventricular; BB, beta-blocker; ECG, electrocardiogram; PVC, premature ventricular complex; PVT, polymorphic ventricular tachycardia; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        95,
+        685,
+        1015,
+        1306
+      ],
+      "edited": true,
+      "id": "C7",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        94,
+        1308,
+        1018,
+        1349
+      ],
+      "edited": true,
+      "id": "C8",
+      "text": "**Figure 2** Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.",
+      "type": "caption"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M15",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "86c0c32ab0c4b0357eb0b5924024beb0e228d0b6404fe86bf450e358a0e03513",
+  "printed_page": "9",
+  "raw_sha256": "7b46544d65c65bc75ac016fb86fc70d4cdf6409d18f12171ee37c0daa550a6d9",
+  "repaired": false,
+  "section_path": [],
+  "source_ocr_sha256": "2f4dd4d08b01830e1aa0bc6ac1f4615348ff61523d45d37f5806368e26db24e8",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:38:41+00:00",
+  "word_count": 226,
+  "words_sha256": "75b399b85a6739f8396513e2f3be646195e6f993ff3cfee2e866145bfd28d16b",
+  "zoom": null
+}

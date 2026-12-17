@@ -1,0 +1,305 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0018",
+  "image_sha256": "432048524e83349b5adc17d38f9538663b88e2e9501ed4740f654cab46e06728",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        66,
+        46,
+        92,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.7403,
+      "text": "18",
+      "type": "number"
+    },
+    {
+      "box": [
+        905,
+        47,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.85044,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        63,
+        109,
+        531,
+        167
+      ],
+      "finish": "stop",
+      "score": 0.92739,
+      "text": "the radical removal of all adrenergic triggers. Beta-blockers remain the first line of therapy, and epinephrine should be avoided, including in the setting of cardiac arrest/resuscitation.\\(^{174}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        168,
+        531,
+        229
+      ],
+      "finish": "stop",
+      "score": 0.92671,
+      "text": "In all inherited arrhythmic syndromes or arrhythmogenic cardiomyopathies, where adrenergic stress is causally involved, the ultimate therapeutic option is deep anaesthesia (see Section 8.2.4).",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        251,
+        362,
+        271
+      ],
+      "finish": "stop",
+      "score": 0.84148,
+      "text": "8.2.6. Mechanical circulatory support",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        63,
+        273,
+        532,
+        429
+      ],
+      "finish": "stop",
+      "score": 0.96103,
+      "text": "Temporary MCS may be beneficial in treating life-threatening, refractory, haemodynamically non-tolerated VA, providing maintenance of organ perfusion while allowing for the treatment of the precipitating arrhythmia. However, MCS is associated with non-negligible rates of complications (vascular access-related, bleeding, etc.), procedural logistics/complexity/availability, and increased costs. The lack of robust evidence on MCS use in the setting of ES makes it difficult to draw any definitive conclusions about its role in this scenario.",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        429,
+        532,
+        683
+      ],
+      "finish": "stop",
+      "score": 0.96445,
+      "text": "Current temporary modalities for MCS include the intra-aortic balloon pump (IABP), the Impella devices (Abiomed, Danvers, MA, USA), Tandem Heart left atrial-to-femoral bypass (Cardiac Assist Inc., Pittsburgh, PA, USA), extracorporeal membrane oxygenation (ECMO), and peripheral cardiopulmonary bypass. Their main characteristics are depicted in Table 9 and Figure 5. Mechanical circulatory support device selection depends on the patient's characteristics, required support level, local expertise, and logistics. Notably, the use of temporary MCS is highly complex and should only be performed by experienced multi-disciplinary teams in specialized centres. The role of temporary MCS in ES has not been extensively investigated. Mechanical circulatory support may be helpful in patients presenting with ES in the following scenarios:",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        709,
+        528,
+        751
+      ],
+      "finish": "stop",
+      "score": 0.83954,
+      "text": "8.2.6.1. Rescue therapy in acute haemodynamic decompensation because of refractory, haemodynamically intolerant ventricular arrhythmia",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        61,
+        750,
+        531,
+        1123
+      ],
+      "finish": "stop",
+      "score": 0.94892,
+      "text": "Because of the level of support provided and its rapid instauration, veno-arterial ECMO is the most attractive option for patients presenting with haemodynamic deterioration due to VA (ES, VT refractory to AADs, recurrent VF, or refractory cardiogenic shock after VA cessation).\\(^{18}\\) In an RCT in patients with incessant shockable rhythm (VT/VF), extracorporeal CPR (ECPR) was associated with lower mortality to hospital discharge compared with conventional CPR (7 vs. 43%).\\(^{175}\\) On the other hand, in another RCT including 256 patients with out-of-hospital cardiac arrest (OHCA) of presumably cardiac cause (61% with VF as presenting rhythm), ECPR failed to show a significant benefit in mortality when compared with conventional CPR (32 vs. 22%, P = 0.09).\\(^{176}\\) In a recent multi-centre RCT on 160 patients with OHCA due to refractory VT/VF, ECPR was not superior to conventional CPR in terms of mortality at 30 days (20 vs. 16%, P = 0.52).\\(^{177}\\) Systematic selection of optimal candidates and refinement of patient care through the process remain the cornerstone for a successful ECPR programme. The use of other MCS devices in this context, such as Impella, is anecdotal and only supported by small case series.",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        1149,
+        467,
+        1169
+      ],
+      "finish": "stop",
+      "score": 0.82648,
+      "text": "8.2.6.2. Rescue therapy in peri-procedural acute haemodynamic",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        63,
+        1172,
+        521,
+        1213
+      ],
+      "finish": "stop",
+      "score": 0.77869,
+      "text": "decompensation because of refractory unstable ventricular arrhythmia in patients undergoing ventricular tachycardia ablation",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        63,
+        1215,
+        532,
+        1371
+      ],
+      "finish": "stop",
+      "score": 0.95234,
+      "text": "Acute haemodynamic deterioration during VT ablation may occur in up to 11% of patients and is associated with increased mortality, both in the short and long term.\\(^{178}\\) Veno-arterial ECMO is the preferred rescue MCS modality in patients with ES undergoing CA. However, reported mortality rates in the short-term are high, ranging from 38 to 76%, despite successful CA.\\(^{179,180}\\) Of note, rescue MCS during CA was associated with a higher mortality rate than pre-emptive MCS or no-MCS.\\(^{181}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        109,
+        1023,
+        174
+      ],
+      "finish": "stop",
+      "score": 0.74077,
+      "text": "8.2.6.3. Prophylactical mechanical circulatory support implantation prior to ventricular tachycardia ablation in patients at high risk of developing haemodynamic instability",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        177,
+        1025,
+        467
+      ],
+      "finish": "stop",
+      "score": 0.96441,
+      "text": "Clinical evidence is scarce despite the potentially rational arguments for adopting this strategy. The selection of patients is the cornerstone of the strategy. The PAINESD score (Table 10) may help to estimate the risk of peri-procedural haemodynamic decompensation in patients with scar-related VTs requiring ablation.\\(^{119,178}\\) The risk of haemodynamic deterioration during the procedure may be influenced by the mapping strategy, in particular if repeated VT induction or mapping during VT is deemed necessary. In patients with a high PAINESD score (\\(\\geq\\) 15), prophylactic MCS may reduce mortality.\\(^{182,183}\\) Prophylactic use of MCS was associated with survival benefits, as shown by a meta-analysis of 2465 patients with ES or high PAINESD scores.\\(^{119}\\) However, MCS as a support for ablation was associated with higher complication risk and procedural time/fluoroscopy burden.\\(^{184}\\) The vascular access strategy, the need for LV venting, and the expected duration of support time are mandatory to consider before the procedure.",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        506,
+        1024,
+        564
+      ],
+      "finish": "stop",
+      "score": 0.92923,
+      "text": "Catheter ablation is the treatment of choice for monomorphic VT refractory to drug therapy in the acute phase and is advised in all eligible patients to reduce ES recurrence.\\(^{1,185}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        557,
+        484,
+        799,
+        502
+      ],
+      "finish": "stop",
+      "score": 0.82513,
+      "text": "8.2.7. Acute catheter ablation",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        556,
+        565,
+        1025,
+        700
+      ],
+      "finish": "stop",
+      "score": 0.95426,
+      "text": "In haemodynamically stable patients, expedited CA may be appropriate if non-invasive strategies cannot achieve prompt rhythm control. Catheter ablation aims to suppress VA and to prevent prolonged low-output state that can lead to acute multi-organ failure. Consideration of early CA is reasonable in patients with incessant VA or recurrent episodes of PVC-induced VA (also PVTs) that are haemodynamically significant despite AAD and deep sedation.",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        700,
+        1025,
+        935
+      ],
+      "finish": "stop",
+      "score": 0.95934,
+      "text": "The ideal timing for CA remains unclear. However, in a recent meta-analysis, stabilization of patients with an ES using elective MCS prior to CA of VT appeared to be beneficial, compared with urgent MCS or non-MCS (see Section 8.2.6.).\\(^{119}\\) Rescue CAs within the first 24 h after ES onset with ongoing cardiogenic shock due to sustained VA episodes are associated with a higher rate of ablation failure and VA/ES recurrence.\\(^{186}\\) Evidence also suggested that CA performed after the first 48 h from admission is associated with lower mortality at 30 days compared with conservative therapy or very early ablation.\\(^{187}\\) Therefore, haemodynamic stabilization and arrhythmia suppression before proceeding with CA should be attempted but may not always be possible.",
+      "type": "text"
+    },
+    {
+      "box": [
+        567,
+        1002,
+        910,
+        1023
+      ],
+      "finish": "stop",
+      "score": 0.46066,
+      "text": "Advice Table 3 Mechanical circulatory support",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        571,
+        1017,
+        1001,
+        1351
+      ],
+      "finish": "stop",
+      "score": 0.82404,
+      "text": "<ecel><fcel>Evidence<fcel>Strength<nl><fcel>May be appropriate TO DO<lcel><lcel><nl><fcel>MCS may be appropriate in patients with acute ES for optimizing haemodynamics\\(^{{18,175-177}}\\)<fcel>RCT<ecel><nl><fcel>MCS may be appropriate in patients undergoing ablation of non-tolerated VAs to support mapping and ablation\\(^{{179,180}}\\)<fcel>OBS<ecel><nl><fcel>MCS if started before ablation may be extended to aid elective CA<fcel>OPN<ecel><nl><fcel>Initiation of MCS prophylactically before CA may be appropriate in high-risk patients, presenting with an ES or clustered VA\\(^{{119,181,182}}\\)<fcel>OBS<ecel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        955,
+        1102,
+        991,
+        1143
+      ],
+      "score": 0.8052,
+      "type": "image"
+    },
+    {
+      "box": [
+        955,
+        1149,
+        992,
+        1189
+      ],
+      "score": 0.83026,
+      "type": "image"
+    },
+    {
+      "box": [
+        955,
+        1216,
+        992,
+        1258
+      ],
+      "score": 0.81819,
+      "type": "image"
+    },
+    {
+      "box": [
+        955,
+        1263,
+        992,
+        1304
+      ],
+      "score": 0.771,
+      "type": "image"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1073,
+        1133
+      ],
+      "finish": "stop",
+      "score": 0.82915,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

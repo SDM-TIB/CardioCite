@@ -1,0 +1,41 @@
+name: cardiocite-build
+x-common: &common
+  volumes:
+    - ../input:/app/pipeline/input:ro
+    - ../work:/app/pipeline/work
+    - weights:/root/.cache/huggingface
+x-build: &build
+  context: ../..
+  dockerfile: pipeline/build_docker/Dockerfile
+x-llm: &llm
+  LLM_BASE_URL: ${LLM_BASE_URL:-}
+  LLM_API_KEY: ${LLM_API_KEY:-}
+services:
+  pages:
+    <<: *common
+    build:
+      <<: *build
+      target: pages
+  ocr:
+    <<: *common
+    build:
+      <<: *build
+      target: ocr
+    gpus: all
+    shm_size: 8gb
+    environment: *llm
+  captions:
+    <<: *common
+    build:
+      <<: *build
+      target: pages
+    environment: *llm
+    command: ["captions"]
+  embeddings:
+    <<: *common
+    build:
+      <<: *build
+      target: embeddings
+    gpus: all
+volumes:
+  weights:

@@ -1,0 +1,291 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0021",
+  "image_sha256": "35ba0f27d5ad22798e81d40eaf6c0aadbc552a9fb98f186453bff33b798f90cc",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        75,
+        46,
+        412,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.85367,
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1008,
+        45,
+        1033,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.70551,
+      "text": "21",
+      "type": "number"
+    },
+    {
+      "box": [
+        86,
+        120,
+        308,
+        142
+      ],
+      "finish": "stop",
+      "score": 0.63087,
+      "text": "Advice Table 4 Continued",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        90,
+        147,
+        518,
+        582
+      ],
+      "finish": "stop",
+      "score": 0.93122,
+      "text": "<ecel><fcel>Evidence<fcel>Strength<nl><fcel>Perform VT ablation in patients with recurrent MSVT despite optimal medical therapy, provided that an experienced team is available\\(^{{14,186}}\\)<fcel>OBS<ecel><nl><fcel>Perform CA in patients with recurrent episodes of VF triggered by a similar PVC despite optimal medical therapy, provided that an experienced team is available\\(^{{189,190}}\\)<fcel>OBS<ecel><nl><fcel>Transfer patients with recurrent MSVT or recurrent episodes of VF triggered by a similar PVC despite optimal medical therapy to a specialized centre for VA ablation, whenever possible\\(^{{18}}\\)<fcel>OBS<ecel><nl><fcel>Advice NOT TO DO<lcel><lcel><nl><fcel>Do not apply invasive treatment in case of specific directive or 'do not resuscitate' orders<fcel>OPN<ecel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        472,
+        197,
+        510,
+        239
+      ],
+      "score": 0.52464,
+      "type": "image"
+    },
+    {
+      "box": [
+        472,
+        288,
+        509,
+        329
+      ],
+      "score": 0.54293,
+      "type": "image"
+    },
+    {
+      "box": [
+        474,
+        380,
+        508,
+        419
+      ],
+      "score": 0.54616,
+      "type": "image"
+    },
+    {
+      "box": [
+        473,
+        514,
+        510,
+        556
+      ],
+      "score": 0.51146,
+      "type": "image"
+    },
+    {
+      "box": [
+        86,
+        683,
+        482,
+        705
+      ],
+      "finish": "stop",
+      "score": 0.76946,
+      "text": "Advice Table 5 Acute treatment of unstable ES in PED",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        89,
+        716,
+        512,
+        1290
+      ],
+      "finish": "stop",
+      "score": 0.92519,
+      "text": "<ecel><fcel>Evidence<fcel>Strength<nl><fcel>Advice TO DO<lcel><lcel><nl><fcel>Isoproterenol infusion is beneficial in BrS patients presenting with an ES\\(^{{164,166-169,172}}\\)<fcel>OBS<ecel><nl><fcel>Intravenous magnesium and potassium supplementation is useful in the acute phase of LQTS-associated TdP. Remove or correct external triggers (i.e. drugs, electrolyte imbalance).\\(^{{134,135,137}}\\)<fcel>OBS<ecel><nl><fcel>May be appropriate TO DO<lcel><lcel><nl><fcel>Isoproterenol or quinidine may be clinically useful to acute treat an ES in patients with idiopathic VF\\(^{{194-196}}\\)<fcel>OBS<ecel><nl><fcel>Isoproterenol infusion may be appropriate in ERS patients presenting with ES\\(^{{197}}\\)<fcel>OBS<ecel><nl><fcel>Isoproterenol may be appropriate in SQTS patients with an ES\\(^{{173}}\\)<fcel>OPN<ecel><nl><fcel>Verapamil may be clinically useful to acutely treat an ES in patients with idiopathic VF\\(^{{195}}\\)<fcel>OPN<ecel><nl><fcel>Advice NOT TO DO<lcel><lcel><nl><fcel>Catecholamines such as epinephrine and isoproterenol are not appropriate in CPVT patients with an ES\\(^{{174}}\\)<fcel>OBS<ecel><nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        472,
+        784,
+        510,
+        827
+      ],
+      "score": 0.59252,
+      "type": "image"
+    },
+    {
+      "box": [
+        472,
+        833,
+        509,
+        871
+      ],
+      "score": 0.61705,
+      "type": "image"
+    },
+    {
+      "box": [
+        473,
+        967,
+        509,
+        1010
+      ],
+      "score": 0.63144,
+      "type": "image"
+    },
+    {
+      "box": [
+        472,
+        1035,
+        509,
+        1077
+      ],
+      "score": 0.67038,
+      "type": "image"
+    },
+    {
+      "box": [
+        473,
+        1083,
+        509,
+        1124
+      ],
+      "score": 0.63215,
+      "type": "image"
+    },
+    {
+      "box": [
+        473,
+        1128,
+        510,
+        1170
+      ],
+      "score": 0.61933,
+      "type": "image"
+    },
+    {
+      "box": [
+        473,
+        1218,
+        510,
+        1262
+      ],
+      "score": 0.53435,
+      "type": "image"
+    },
+    {
+      "box": [
+        565,
+        108,
+        1035,
+        402
+      ],
+      "finish": "stop",
+      "score": 0.95067,
+      "text": "ultrasound and/or fluoroscopic guidance (Figure 6).\\(^{205,206}\\) In several case series, pharmacological SGB reduced VT burden in patients with refractory VT or VT storm and was more effective than standard ACLS protocol using amiodarone, though prospective and randomized data are needed.\\(^{26,205-208}\\) Continuous infusion of anaesthetic agents using a catheter placed near the stellate ganglion can provide better control of VA than a single bolus injection.\\(^{209}\\) Of note, efficacy of cryoenergy-induced and radiofrequency-induced SGBs have been reported in small case series.\\(^{210,211}\\) In a recent RCT in 26 patients with refractory ES, transcutaneous magnetic stimulation (a new, noninvasive method of modulating a patient's nervous system activity) that targeted the left stellate ganglion was no better than a sham procedure in preventing VT recurrence within 24 h but was more effective in reducing VT burden (incidence rate ratio, 0.42; P < 0.001) and number of AADs.\\(^{212}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        568,
+        429,
+        811,
+        448
+      ],
+      "finish": "stop",
+      "score": 0.8058,
+      "text": "8.2.8.2. Thoracic epidural anaesthesia",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        566,
+        451,
+        1036,
+        687
+      ],
+      "finish": "stop",
+      "score": 0.95407,
+      "text": "Thoracic epidural anaesthesia provides greater sympatholysis, as administration of an anaesthetic in the C7-T4 epidural space can block sympathetic activity along the stellate and thoracic sympathetic ganglia bilaterally. This procedure is performed under fluoroscopic guidance. Contraindications include active infection, dual anti-platelet therapy, and the requirement for uninterrupted anticoagulation. Similar to SGB, TEA has been shown to reduce VT burden in small case series of patients with VT storm or refractory VT by ≥80%, though prospective and randomized data are lacking.\\(^{213,214}\\) Notably, SGB and TEA are temporary measures used as a bridge to more definitive therapy, such as CA, CSD, or occasionally, heart transplantation.",
+      "type": "text"
+    },
+    {
+      "box": [
+        568,
+        713,
+        967,
+        733
+      ],
+      "finish": "stop",
+      "score": 0.82378,
+      "text": "8.2.8.3. Surgical/thoracoscopic sympathetic cardiac denervation",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        564,
+        734,
+        1035,
+        1201
+      ],
+      "finish": "stop",
+      "score": 0.95855,
+      "text": "The role of surgical CSD has been studied in patients with LQTS and CPVT (see Section 6.4.), as well as in those with refractory VT/VF storm and SHD.\\(^{215}\\) Left CSD (LCSD) effectively reduces the burden of VT in LQTS and CPVT patients and has been used in cases of BB intolerance or refractoryness.\\(^{216-220}\\) In a series of 147 high-risk LQTS patients, 75% of whom were symptomatic despite BB therapy, and the mean yearly number of cardiac events, including syncope, was reduced by 91% after CSD.\\(^{219}\\) Bilateral CSD has shown better results in patients with SHD,\\(^{221-225}\\) and in the largest multi-centre series of 121 patients (mean LVEF \\(30 \\pm 13\\%\\), 71% with NICM, 75% with VT storm, and 92% on BB combined with an AAD), bilateral CSD was associated with a 58% 1-year ICD shock/transplant-free survival and a >90% reduction in ICD shock burden in the year after compared with the year prior to CSD.\\(^{224}\\) In another series of 21 patients of which >70% had presented with ES, 76.9% were free from recurrent ICD shocks and 38.5% were free from any VA during a mean follow-up of ~9 months.\\(^{215}\\) Notably, in patients with SHD, CSD may be efficacious in both monomorphic VT and PVT or VF,\\(^{215}\\) and utilization of CSD at an early stage, compared with performing the procedure urgently or emergently, may lead to better outcomes.\\(^{226}\\) Cardiac sympathetic denervation is currently being evaluated in randomized clinical trials to treat refractory VT (NCT01013714). A retrospective study of patients undergoing CSD suggested that CSD may also reduce the burden of PVCs, potentially playing a role in reducing triggers for VT/ES.\\(^{227}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        568,
+        1228,
+        739,
+        1248
+      ],
+      "finish": "stop",
+      "score": 0.82018,
+      "text": "8.2.8.4. Renal denervation",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        567,
+        1250,
+        1036,
+        1311
+      ],
+      "finish": "stop",
+      "score": 0.91216,
+      "text": "Renal denervation involves the ablation of renal nerves surrounding the renal arteries. This procedure can be performed under electroanatomic mapping and fluoroscopic guidance.\\(^{228,229}\\) In several case",
+      "type": "text"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1073,
+        1132
+      ],
+      "finish": "stop",
+      "score": 0.81733,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

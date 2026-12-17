@@ -1,0 +1,227 @@
+{
+  "base": "C",
+  "changes": 3,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n3\n\n<table>\n<tr><td>8.2.6.1. Rescue therapy in acute haemodynamic decompensation because of refractory, haemodynamically intolerant ventricular arrhythmia .....</td><td>18</td></tr>\n<tr><td>8.2.6.2. Rescue therapy in peri-procedural acute haemodynamic decompensation because of refractory unstable ventricular arrhythmia in patients undergoing ventricular tachycardia ablation .....</td><td>18</td></tr>\n<tr><td>8.2.6.3. Prophylactical mechanical circulatory support implantation prior to ventricular tachycardia ablation in patients at high risk of developing haemodynamic instability .....</td><td>18</td></tr>\n<tr><td>8.2.7. Acute catheter ablation .....</td><td>18</td></tr>\n<tr><td>8.2.8. Autonomic modulation .....</td><td>20</td></tr>\n<tr><td>8.2.8.1. Stellate ganglion block .....</td><td>20</td></tr>\n<tr><td>8.2.8.2. Thoracic epidural anaesthesia .....</td><td>21</td></tr>\n<tr><td>8.2.8.3. Surgical/thoracoscopic sympathetic cardiac denervation .....</td><td>21</td></tr>\n<tr><td>8.2.8.4. Renal denervation .....</td><td>21</td></tr>\n<tr><td>8.2.9. Overdrive pacing .....</td><td>22</td></tr>\n<tr><td>8.2.10. Bailout strategies .....</td><td>23</td></tr>\n<tr><td>9. Stabilized patient .....</td><td>23</td></tr>\n<tr><td>9.1. Long-term treatment .....</td><td>23</td></tr>\n<tr><td>9.2. Anti-arrhythmic drugs to prevent electrical storm recurrence .....</td><td>23</td></tr>\n<tr><td>9.2.1. Chronic anti-arrhythmic drug therapy in patients with structural heart disease .....</td><td>23</td></tr>\n<tr><td>9.2.2. Chronic pharmacotherapy in primary electrical disease .....</td><td>26</td></tr>\n<tr><td>9.3. Catheter ablation to prevent electrical storm recurrence .....</td><td>26</td></tr>\n<tr><td>9.3.1. Ischaemic heart disease .....</td><td>26</td></tr>\n<tr><td>9.3.2. Non-ischaemic cardiomyopathy .....</td><td>26</td></tr>\n<tr><td>9.3.3. Primary electrical disease .....</td><td>26</td></tr>\n<tr><td>9.4. Autonomic modulation .....</td><td>27</td></tr>\n<tr><td>10. Psychological counselling .....</td><td>27</td></tr>\n<tr><td>11. Special patient groups .....</td><td>27</td></tr>\n<tr><td>11.1. Patients with left ventricular assist device .....</td><td>27</td></tr>\n<tr><td>11.2. Patients with advanced heart failure .....</td><td>28</td></tr>\n<tr><td>12. When not to perform interventional treatment .....</td><td>28</td></tr>\n<tr><td>References .....</td><td>29</td></tr>\n</table>\n\n## 1. Background\n\nVentricular electrical storm (ES) is defined as three or more episodes of sustained ventricular arrhythmias (VAs) occurring within 24 h, separated by at least 5 min, requiring termination by an intervention.<sup>1</sup> According to this definition, the clinical presentation can vary from asymptomatic or mildly symptomatic episodes of well-tolerated ventricular tachycardia (VT) to a life-threatening electrical instability, often aggravated by enhanced sympathetic tone. Similarly, clustered VAs, defined as ≥2 episodes of sustained VA within 3 months, can encompass a wide spectrum of clinical presentations.<sup>2</sup> Electrical storm and clustered VA are frequently encountered in patients with ICDs. Most patients have underlying structural heart disease (SHD), with monomorphic sustained VT (MSVT) as the most common initiating arrhythmia. Electrical storm due to polymorphic VT (PVT) or primary ventricular fibrillation (VF) also occurs and is more likely in the setting of acute cardiac ischaemia or in patients with channelopathies [primary electrical diseases (PEDs)].<sup>3</sup> Electrical storm with recurrent ICD shocks has been associated with psychological disorders, heart failure (HF), and increased mortality and is considered a cardiac emergency. Management of ES requires a multi-faceted approach and involvement of multi-disciplinary teams.\n\n## 2. Aim of the document\n\nIn 2022, the European Society of Cardiology (ESC) released guidelines for management of patients with VA and the prevention of sudden cardiac\n\n<p>death (SCD).<sup>1</sup> In 2017, a document on the same topic was released by the Heart Rhythm Society (HRS), the American College of Cardiology, and the American Heart Association.<sup>4,5</sup> A consensus statement addressing, specifically, catheter ablation (CA) of VA was issued by the HRS and the European Heart Rhythm Association (EHRA) in 2019, in collaboration with the Asia Pacific HRS (APHRS) and the Latin American HRS (LAHRS).<sup>6</sup> This document aims to complement the prior ESC guidelines and consensus statements by providing detailed practical advice on diagnostic evaluation and acute and long-term management of patients presenting with ES or clustered VA. The definition of the different categories of advice is provided in <i>Table 1</i>. The used categories for strength of advice and supportive evidence are listed in <i>Table 2</i>. It should be emphasized that this EHRA Clinical Consensus statement is not intended as a guideline.</p>\n\n## 3. Review of evidence\n\nThe EHRA Task Force prepared this consensus document with HRS, LAHRS, and APHRS representatives. Members of the Task Force were asked to review English-language literature across multiple databases, including PubMed, Embase, and the Cochrane Library, incorporating studies up to November 2023. Search was focused on all aspects of ES, including prevalence, pathophysiology, clinical manifestation, and management. Advices were constructed considering the strength of evidence supporting particular management or procedure and estimated patient outcomes. Potential sources of bias or factors that might have modified the results (e.g. number and characteristics of patients, duration of follow-up, patient groups’ heterogeneity, physician/patient preferences, etc) were identified and considered when establishing the strength of advices. In controversial or poorly evidenced areas, a consensus was reached by agreement of the expert group. Writing and reviewing were both iterative and collaborative, aligning with the principles of the Delphi process, and ensuring a broad range of expert opinions were considered. All advices were voted on using an online voting system, and consent of ≥80% of voters was required to accept the advice. The document underwent a thorough, two-round external review.\n\n## 4. Definitions\n\n## 5. Scope of the problem\n\n<p>The reported incidence of ES depends on the definition, studied population, and observation period.<sup>7–10</sup> Electrical storm occurs in 10–30% of patients</p>\n\n**Table 1** Category of advice\n\n<table>\n<thead>\n<tr>\n<th>Definition</th>\n<th>Categories of advice</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Evidence or general agreement that a given measure is clinically useful and appropriate</td>\n<td>Advice TO DO</td>\n</tr>\n<tr>\n<td>Evidence or general agreement that a given measure may be clinically useful and appropriate</td>\n<td>May be appropriate TO DO</td>\n</tr>\n<tr>\n<td>Evidence or general agreement that a given measure is not appropriate or harmful</td>\n<td>Advice NOT TO DO</td>\n</tr>\n<tr>\n<td>No strong advice can be given, lack of data, inconsistency of data</td>\n<td>Area of uncertainty</td>\n</tr>\n</tbody>\n</table>\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "7818c574914c61dea0d91df91566c44a7c65104feec6758fe9012517685e8671",
+  "inputs": {
+    "chandra": "50e52d0c66e9e7d69998251ed647ecf5796185f75c3e7dfb77dd772b88d544e1",
+    "miner": "49c8c6a05e9cc205c7e874786bd0312577ed0a0e513831a883a44e39ccbeb1ca",
+    "paddle": "0c2511e24e80600caf6cb25cd52cd7d21636ee37ec4c5becc4c39c603bd94733"
+  },
+  "layout_json": [
+    {
+      "box": [
+        72,
+        41,
+        409,
+        63
+      ],
+      "edited": false,
+      "id": "C1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        1012,
+        41,
+        1032,
+        62
+      ],
+      "edited": false,
+      "id": "C2",
+      "text": "3",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        72,
+        103,
+        541,
+        841
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "<table>\n<tr><td>8.2.6.1. Rescue therapy in acute haemodynamic decompensation because of refractory, haemodynamically intolerant ventricular arrhythmia .....</td><td>18</td></tr>\n<tr><td>8.2.6.2. Rescue therapy in peri-procedural acute haemodynamic decompensation because of refractory unstable ventricular arrhythmia in patients undergoing ventricular tachycardia ablation .....</td><td>18</td></tr>\n<tr><td>8.2.6.3. Prophylactical mechanical circulatory support implantation prior to ventricular tachycardia ablation in patients at high risk of developing haemodynamic instability .....</td><td>18</td></tr>\n<tr><td>8.2.7. Acute catheter ablation .....</td><td>18</td></tr>\n<tr><td>8.2.8. Autonomic modulation .....</td><td>20</td></tr>\n<tr><td>8.2.8.1. Stellate ganglion block .....</td><td>20</td></tr>\n<tr><td>8.2.8.2. Thoracic epidural anaesthesia .....</td><td>21</td></tr>\n<tr><td>8.2.8.3. Surgical/thoracoscopic sympathetic cardiac denervation .....</td><td>21</td></tr>\n<tr><td>8.2.8.4. Renal denervation .....</td><td>21</td></tr>\n<tr><td>8.2.9. Overdrive pacing .....</td><td>22</td></tr>\n<tr><td>8.2.10. Bailout strategies .....</td><td>23</td></tr>\n<tr><td>9. Stabilized patient .....</td><td>23</td></tr>\n<tr><td>9.1. Long-term treatment .....</td><td>23</td></tr>\n<tr><td>9.2. Anti-arrhythmic drugs to prevent electrical storm recurrence .....</td><td>23</td></tr>\n<tr><td>9.2.1. Chronic anti-arrhythmic drug therapy in patients with structural heart disease .....</td><td>23</td></tr>\n<tr><td>9.2.2. Chronic pharmacotherapy in primary electrical disease .....</td><td>26</td></tr>\n<tr><td>9.3. Catheter ablation to prevent electrical storm recurrence .....</td><td>26</td></tr>\n<tr><td>9.3.1. Ischaemic heart disease .....</td><td>26</td></tr>\n<tr><td>9.3.2. Non-ischaemic cardiomyopathy .....</td><td>26</td></tr>\n<tr><td>9.3.3. Primary electrical disease .....</td><td>26</td></tr>\n<tr><td>9.4. Autonomic modulation .....</td><td>27</td></tr>\n<tr><td>10. Psychological counselling .....</td><td>27</td></tr>\n<tr><td>11. Special patient groups .....</td><td>27</td></tr>\n<tr><td>11.1. Patients with left ventricular assist device .....</td><td>27</td></tr>\n<tr><td>11.2. Patients with advanced heart failure .....</td><td>28</td></tr>\n<tr><td>12. When not to perform interventional treatment .....</td><td>28</td></tr>\n<tr><td>References .....</td><td>29</td></tr>\n</table>",
+      "type": "table_of_contents"
+    },
+    {
+      "box": [
+        72,
+        866,
+        267,
+        900
+      ],
+      "edited": false,
+      "id": "C4",
+      "text": "## 1. Background",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        906,
+        541,
+        1278
+      ],
+      "edited": true,
+      "id": "C5",
+      "text": "Ventricular electrical storm (ES) is defined as three or more episodes of sustained ventricular arrhythmias (VAs) occurring within 24 h, separated by at least 5 min, requiring termination by an intervention.<sup>1</sup> According to this definition, the clinical presentation can vary from asymptomatic or mildly symptomatic episodes of well-tolerated ventricular tachycardia (VT) to a life-threatening electrical instability, often aggravated by enhanced sympathetic tone. Similarly, clustered VAs, defined as ≥2 episodes of sustained VA within 3 months, can encompass a wide spectrum of clinical presentations.<sup>2</sup> Electrical storm and clustered VA are frequently encountered in patients with ICDs. Most patients have underlying structural heart disease (SHD), with monomorphic sustained VT (MSVT) as the most common initiating arrhythmia. Electrical storm due to polymorphic VT (PVT) or primary ventricular fibrillation (VF) also occurs and is more likely in the setting of acute cardiac ischaemia or in patients with channelopathies [primary electrical diseases (PEDs)].<sup>3</sup> Electrical storm with recurrent ICD shocks has been associated with psychological disorders, heart failure (HF), and increased mortality and is considered a cardiac emergency. Management of ES requires a multi-faceted approach and involvement of multi-disciplinary teams.",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        1286,
+        393,
+        1316
+      ],
+      "edited": false,
+      "id": "C6",
+      "text": "## 2. Aim of the document",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        1324,
+        539,
+        1368
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "In 2022, the European Society of Cardiology (ESC) released guidelines for management of patients with VA and the prevention of sudden cardiac",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        103,
+        1034,
+        359
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "<p>death (SCD).<sup>1</sup> In 2017, a document on the same topic was released by the Heart Rhythm Society (HRS), the American College of Cardiology, and the American Heart Association.<sup>4,5</sup> A consensus statement addressing, specifically, catheter ablation (CA) of VA was issued by the HRS and the European Heart Rhythm Association (EHRA) in 2019, in collaboration with the Asia Pacific HRS (APHRS) and the Latin American HRS (LAHRS).<sup>6</sup> This document aims to complement the prior ESC guidelines and consensus statements by providing detailed practical advice on diagnostic evaluation and acute and long-term management of patients presenting with ES or clustered VA. The definition of the different categories of advice is provided in <i>Table 1</i>. The used categories for strength of advice and supportive evidence are listed in <i>Table 2</i>. It should be emphasized that this EHRA Clinical Consensus statement is not intended as a guideline.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        393,
+        855,
+        422
+      ],
+      "edited": false,
+      "id": "C9",
+      "text": "## 3. Review of evidence",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        565,
+        431,
+        1034,
+        821
+      ],
+      "edited": true,
+      "id": "C10",
+      "text": "The EHRA Task Force prepared this consensus document with HRS, LAHRS, and APHRS representatives. Members of the Task Force were asked to review English-language literature across multiple databases, including PubMed, Embase, and the Cochrane Library, incorporating studies up to November 2023. Search was focused on all aspects of ES, including prevalence, pathophysiology, clinical manifestation, and management. Advices were constructed considering the strength of evidence supporting particular management or procedure and estimated patient outcomes. Potential sources of bias or factors that might have modified the results (e.g. number and characteristics of patients, duration of follow-up, patient groups’ heterogeneity, physician/patient preferences, etc) were identified and considered when establishing the strength of advices. In controversial or poorly evidenced areas, a consensus was reached by agreement of the expert group. Writing and reviewing were both iterative and collaborative, aligning with the principles of the Delphi process, and ensuring a broad range of expert opinions were considered. All advices were voted on using an online voting system, and consent of ≥80% of voters was required to accept the advice. The document underwent a thorough, two-round external review.",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        855,
+        746,
+        885
+      ],
+      "edited": false,
+      "id": "C11",
+      "text": "## 4. Definitions",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        565,
+        916,
+        887,
+        950
+      ],
+      "edited": false,
+      "id": "C12",
+      "text": "## 5. Scope of the problem",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        565,
+        956,
+        1034,
+        1000
+      ],
+      "edited": false,
+      "id": "C13",
+      "text": "<p>The reported incidence of ES depends on the definition, studied population, and observation period.<sup>7–10</sup> Electrical storm occurs in 10–30% of patients</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        576,
+        1044,
+        778,
+        1067
+      ],
+      "edited": false,
+      "id": "C14",
+      "text": "**Table 1** Category of advice",
+      "type": "caption"
+    },
+    {
+      "box": [
+        576,
+        1072,
+        1015,
+        1343
+      ],
+      "edited": false,
+      "id": "C15",
+      "text": "<table>\n<thead>\n<tr>\n<th>Definition</th>\n<th>Categories of advice</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Evidence or general agreement that a given measure is clinically useful and appropriate</td>\n<td>Advice TO DO</td>\n</tr>\n<tr>\n<td>Evidence or general agreement that a given measure may be clinically useful and appropriate</td>\n<td>May be appropriate TO DO</td>\n</tr>\n<tr>\n<td>Evidence or general agreement that a given measure is not appropriate or harmful</td>\n<td>Advice NOT TO DO</td>\n</tr>\n<tr>\n<td>No strong advice can be given, lack of data, inconsistency of data</td>\n<td>Area of uncertainty</td>\n</tr>\n</tbody>\n</table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M47",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "e382019c8057aff41ef1e4308a9b76beb4a27e31075c72524d8e5c2f3c83d5ec",
+  "printed_page": "3",
+  "raw_sha256": "360a3bc11757345abe23ed08ce2e923a231297c2cd7476ad68a85d1ff310ae05",
+  "repaired": false,
+  "section_path": [
+    "1. Background",
+    "2. Aim of the document",
+    "3. Review of evidence",
+    "4. Definitions",
+    "5. Scope of the problem"
+  ],
+  "source_ocr_sha256": "9927e3e297ec1594667bdcfa40ade8790a1d77855ecdcc45403a57d33519b71f",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:34:02+00:00",
+  "word_count": 877,
+  "words_sha256": "7080f15a84d86000ea7947be8b06a11ca2f853dfaf4b0da5d7256785a7dd8fd9",
+  "zoom": null
+}

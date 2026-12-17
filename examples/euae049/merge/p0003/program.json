@@ -1,0 +1,47 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C5",
+      "text": "Ventricular electrical storm (ES) is defined as three or more episodes of sustained ventricular arrhythmias (VAs) occurring within 24 h, separated by at least 5 min, requiring termination by an intervention.<sup>1</sup> According to this definition, the clinical presentation can vary from asymptomatic or mildly symptomatic episodes of well-tolerated ventricular tachycardia (VT) to a life-threatening electrical instability, often aggravated by enhanced sympathetic tone. Similarly, clustered VAs, defined as ≥2 episodes of sustained VA within 3 months, can encompass a wide spectrum of clinical presentations.<sup>2</sup> Electrical storm and clustered VA are frequently encountered in patients with ICDs. Most patients have underlying structural heart disease (SHD), with monomorphic sustained VT (MSVT) as the most common initiating arrhythmia. Electrical storm due to polymorphic VT (PVT) or primary ventricular fibrillation (VF) also occurs and is more likely in the setting of acute cardiac ischaemia or in patients with channelopathies [primary electrical diseases (PEDs)].<sup>3</sup> Electrical storm with recurrent ICD shocks has been associated with psychological disorders, heart failure (HF), and increased mortality and is considered a cardiac emergency. Management of ES requires a multi-faceted approach and involvement of multi-disciplinary teams."
+    },
+    {
+      "id": "C10",
+      "text": "The EHRA Task Force prepared this consensus document with HRS, LAHRS, and APHRS representatives. Members of the Task Force were asked to review English-language literature across multiple databases, including PubMed, Embase, and the Cochrane Library, incorporating studies up to November 2023. Search was focused on all aspects of ES, including prevalence, pathophysiology, clinical manifestation, and management. Advices were constructed considering the strength of evidence supporting particular management or procedure and estimated patient outcomes. Potential sources of bias or factors that might have modified the results (e.g. number and characteristics of patients, duration of follow-up, patient groups’ heterogeneity, physician/patient preferences, etc) were identified and considered when establishing the strength of advices. In controversial or poorly evidenced areas, a consensus was reached by agreement of the expert group. Writing and reviewing were both iterative and collaborative, aligning with the principles of the Delphi process, and ensuring a broad range of expert opinions were considered. All advices were voted on using an online voting system, and consent of ≥80% of voters was required to accept the advice. The document underwent a thorough, two-round external review."
+    },
+    {
+      "id": "M47",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "M47"
+  ],
+  "printed_page": "3",
+  "section_path": [
+    "1. Background",
+    "2. Aim of the document",
+    "3. Review of evidence",
+    "4. Definitions",
+    "5. Scope of the problem"
+  ],
+  "uncertainties": []
+}

@@ -1,0 +1,175 @@
+{
+  "base": "C",
+  "changes": 9,
+  "content_md": "22\n\nR. Lenarczyk et al.\n\nFigure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.\n\nseries of patients with cardiomyopathy, including DCM and Chagas cardiomyopathy, RDN with or without VT ablation was reported to reduce the burden of VT.<sup>230–232</sup> In a meta-analysis of 121 pooled patients from multiple studies/case series (mean LVEF of 30.5 ± 10.3%, 76% men, 99% on BB, and 79% on amiodarone therapy), RDN reduced ICD shocks and ATP episodes.<sup>229</sup> Primary challenges with RDN include a lack of clear procedural endpoints and anatomic variability of structures surrounding the arteries that can affect ablation biophysics and efficacy.<sup>233</sup> Prospective randomized data are lacking.\n\n### 8.2.9. Overdrive pacing\n\n<p>Overdrive pacing (ODP) may extinguish abnormal ventricular automaticity by overriding the ectopic pacemaker, which permits capturing and suppressing the ectopic pacemaker. Overdrive pacing may also cause an exit block from the ectopic focus. In re-entry VT, fast pacing may disrupt the re-entry circuit by altering the conduction rate, changing the excitation pathway, shortening, and decreasing dispersion of refractoriness of tissues in the re-entrant circuit and restitution of more uniform repolarization.<sup>234</sup> By reducing ventricular refractory period, ODP may also reduce the susceptibility to the R on T phenomenon. These effects can be augmented by addition of AAD.<sup>235</sup></p>\n\n<p>Overdrive pacing can be carried out with an implanted pacemaker or ICD or through a temporary electrode inserted into the RV, by pacing at a rate of 10–20 b.p.m. greater than the native rate. Of note, decremental ODP (with progressively shorter inter-stimuli intervals) was superior to fixed overdrive burst pacing (with constant intervals) in interrupting VT and auto-decremental pacing (a 10 ms decrement) and was superior to scheme using a 5 ms coupling decrement.<sup>236,237</sup> Temporary overdrive atrial or ventricular pacing in patients without ICD demonstrated its efficiency in preventing recurrence of drug-resistant VA in several case reports, mainly in the context of acute or</p>\n\n**Advice Table 6** Sedation and autonomic modulation\n\n<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Initiate sympathetic blockade (esmolol, propranolol) in preference to lidocaine i.v. in ES patients with recent (&lt;3 months) MI<sup>26</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>The combination of i.v. amiodarone and oral propranolol is preferred to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients<sup>149</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Initiate mild-to-moderate sedation (benzodiazepine) in all patients with an ES and ongoing/recurrent arrhythmia<sup>140,141</sup></td><td>OBS</td><td>▂▄▆█</td></tr><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>Deep sedation/general anaesthesia and mechanical ventilation may be appropriate in case of drug-refractory ES<sup>140,141</sup></td><td>OBS</td><td>▂▄▆█</td></tr><tr><td>Stellate ganglion block or TEA may be appropriate in SHD in the setting of ES or incessant VT/VF to reduce burden of VAs and ICD shocks as a bridge to more definitive therapy<sup>26,205–207,213</sup></td><td>OBS</td><td>▂▄▆█</td></tr><tr><th colspan=\"3\">Areas of uncertainty</th></tr><tr><td>The role of RDN as adjunct to ablation in patients with recurrent VAs and ES is uncertain</td><td>OBS</td><td>▂▄▆█</td></tr></tbody></table>\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024\n\n![Figure 1](../../figures/p0022-01.png)",
+  "effort": "low",
+  "figures": [
+    {
+      "box": [
+        85,
+        130,
+        1004,
+        564
+      ],
+      "caption": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+      "file": "../../figures/p0022-01.png",
+      "sha256": "c7a2a4232541448d3e912e6b859f5eeb73d20c0489f16e5ab39b483825515193"
+    }
+  ],
+  "flags": [],
+  "image_sha256": "d87c633f0781c7518de863bf01638ac9f1d5f048fdef018be4b4029877ef6eb2",
+  "inputs": {
+    "chandra": "b87b09f9a26bfa3913452151ced6637dd5451a7c97aa14cc5a06890511ec65c6",
+    "miner": "fdb3d822d912eec7ab8997e638730e3702d1763b4647da2ec73b90c50ae4d24f",
+    "paddle": "13fbca412680b79e30936dd4037ebc1ca76cd62c40af4d3218421ab35512568f"
+  },
+  "layout_json": [
+    {
+      "box": [
+        68,
+        47,
+        89,
+        66
+      ],
+      "edited": true,
+      "id": "C1",
+      "text": "22",
+      "type": "header"
+    },
+    {
+      "box": [
+        910,
+        50,
+        1022,
+        65
+      ],
+      "edited": true,
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        85,
+        130,
+        1004,
+        564
+      ],
+      "edited": true,
+      "id": "P3",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        85,
+        567,
+        1004,
+        627
+      ],
+      "edited": true,
+      "id": "M6",
+      "text": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+      "type": "caption"
+    },
+    {
+      "box": [
+        68,
+        702,
+        528,
+        894
+      ],
+      "edited": true,
+      "id": "C5",
+      "text": "series of patients with cardiomyopathy, including DCM and Chagas cardiomyopathy, RDN with or without VT ablation was reported to reduce the burden of VT.<sup>230–232</sup> In a meta-analysis of 121 pooled patients from multiple studies/case series (mean LVEF of 30.5 ± 10.3%, 76% men, 99% on BB, and 79% on amiodarone therapy), RDN reduced ICD shocks and ATP episodes.<sup>229</sup> Primary challenges with RDN include a lack of clear procedural endpoints and anatomic variability of structures surrounding the arteries that can affect ablation biophysics and efficacy.<sup>233</sup> Prospective randomized data are lacking.",
+      "type": "text"
+    },
+    {
+      "box": [
+        68,
+        943,
+        249,
+        960
+      ],
+      "edited": true,
+      "id": "C6",
+      "text": "### 8.2.9. Overdrive pacing",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        62,
+        957,
+        530,
+        1154
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "<p>Overdrive pacing (ODP) may extinguish abnormal ventricular automaticity by overriding the ectopic pacemaker, which permits capturing and suppressing the ectopic pacemaker. Overdrive pacing may also cause an exit block from the ectopic focus. In re-entry VT, fast pacing may disrupt the re-entry circuit by altering the conduction rate, changing the excitation pathway, shortening, and decreasing dispersion of refractoriness of tissues in the re-entrant circuit and restitution of more uniform repolarization.<sup>234</sup> By reducing ventricular refractory period, ODP may also reduce the susceptibility to the R on T phenomenon. These effects can be augmented by addition of AAD.<sup>235</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        1152,
+        530,
+        1347
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "<p>Overdrive pacing can be carried out with an implanted pacemaker or ICD or through a temporary electrode inserted into the RV, by pacing at a rate of 10–20 b.p.m. greater than the native rate. Of note, decremental ODP (with progressively shorter inter-stimuli intervals) was superior to fixed overdrive burst pacing (with constant intervals) in interrupting VT and auto-decremental pacing (a 10 ms decrement) and was superior to scheme using a 5 ms coupling decrement.<sup>236,237</sup> Temporary overdrive atrial or ventricular pacing in patients without ICD demonstrated its efficiency in preventing recurrence of drug-resistant VA in several case reports, mainly in the context of acute or</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        572,
+        715,
+        943,
+        733
+      ],
+      "edited": true,
+      "id": "M11",
+      "text": "**Advice Table 6** Sedation and autonomic modulation",
+      "type": "caption"
+    },
+    {
+      "box": [
+        572,
+        745,
+        1011,
+        1340
+      ],
+      "edited": true,
+      "id": "C10",
+      "text": "<table><thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead><tbody><tr><th colspan=\"3\">Advice TO DO</th></tr><tr><td>Initiate sympathetic blockade (esmolol, propranolol) in preference to lidocaine i.v. in ES patients with recent (&lt;3 months) MI<sup>26</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>The combination of i.v. amiodarone and oral propranolol is preferred to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients<sup>149</sup></td><td>RCT</td><td>▂▄▆█</td></tr><tr><td>Initiate mild-to-moderate sedation (benzodiazepine) in all patients with an ES and ongoing/recurrent arrhythmia<sup>140,141</sup></td><td>OBS</td><td>▂▄▆█</td></tr><tr><th colspan=\"3\">May be appropriate TO DO</th></tr><tr><td>Deep sedation/general anaesthesia and mechanical ventilation may be appropriate in case of drug-refractory ES<sup>140,141</sup></td><td>OBS</td><td>▂▄▆█</td></tr><tr><td>Stellate ganglion block or TEA may be appropriate in SHD in the setting of ES or incessant VT/VF to reduce burden of VAs and ICD shocks as a bridge to more definitive therapy<sup>26,205–207,213</sup></td><td>OBS</td><td>▂▄▆█</td></tr><tr><th colspan=\"3\">Areas of uncertainty</th></tr><tr><td>The role of RDN as adjunct to ablation in patients with recurrent VAs and ES is uncertain</td><td>OBS</td><td>▂▄▆█</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        1056,
+        334,
+        1070,
+        1132
+      ],
+      "edited": true,
+      "id": "M13",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "30bbfa9e418b7949f978437bf3ad112a63c4461ac640cb356aca70e979a7d576",
+  "printed_page": "22",
+  "raw_sha256": "d4f16bb45d65aa883975fbe3ecbb39ca4c1bf36445579ee353cd2ca1fee1e01d",
+  "repaired": false,
+  "section_path": [
+    "8.2.9. Overdrive pacing"
+  ],
+  "source_ocr_sha256": "0d8ff0003fda12a8ecf4e3bc774c686c279a7389ae65f5a27d551986f485eb0c",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:38:10+00:00",
+  "word_count": 541,
+  "words_sha256": "28f0b7b7578da8efce8f197c1af969aa931785b05ad738957493c939cdcf558e",
+  "zoom": null
+}

@@ -1,0 +1,562 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0003",
+  "image_sha256": "7818c574914c61dea0d91df91566c44a7c65104feec6758fe9012517685e8671",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.374,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.926,
+        0.031,
+        0.938,
+        0.043
+      ],
+      "content": "3",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.111,
+        0.074,
+        0.491,
+        0.113
+      ],
+      "content": "8.2.6.1. Rescue therapy in acute haemodynamic decompensation because of refractory, haemodynamically intolerant ventricular arrhythmia.... 18",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.111,
+        0.115,
+        0.491,
+        0.166
+      ],
+      "content": "8.2.6.2. Rescue therapy in peri-procedural acute haemodynamic decompensation because of refractory unstable ventricular arrhythmia in patients undergoing ventricular tachycardia ablation.... 18",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.111,
+        0.167,
+        0.491,
+        0.219
+      ],
+      "content": "8.2.6.3. Prophylactical mechanical circulatory support implantation prior to ventricular tachycardia ablation in patients at high risk of developing haemodynamic instability....18",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.22,
+        0.491,
+        0.232
+      ],
+      "content": "8.2.7. Acute catheter ablation.... 18",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.233,
+        0.491,
+        0.245
+      ],
+      "content": "8.2.8.Autonomic modulation 20",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.112,
+        0.246,
+        0.491,
+        0.259
+      ],
+      "content": "8.2.8.1. Stellate ganglion block 20",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.112,
+        0.26,
+        0.491,
+        0.272
+      ],
+      "content": "8.2.8.2. Thoracic epidural anaesthesia 21",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.112,
+        0.273,
+        0.491,
+        0.298
+      ],
+      "content": "8.2.8.3. Surgical/thoracoscopic sympathetic cardiac denervation.... 21",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.112,
+        0.299,
+        0.491,
+        0.311
+      ],
+      "content": "8.2.8.4. Renal denervation 21",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.312,
+        0.491,
+        0.325
+      ],
+      "content": "8.2.9. Overdrive pacing.... 22",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.326,
+        0.491,
+        0.338
+      ],
+      "content": "8.2.10. Bailout strategies 23",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.22,
+        0.491,
+        0.338
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.339,
+        0.491,
+        0.351
+      ],
+      "content": "9. Stabilized patient 23",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.352,
+        0.491,
+        0.365
+      ],
+      "content": "9.1. Long-term treatment.... 23",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.366,
+        0.491,
+        0.39
+      ],
+      "content": "9.2. Anti-arrhythmic drugs to prevent electrical storm recurrence.... 23",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.352,
+        0.491,
+        0.39
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.392,
+        0.491,
+        0.416
+      ],
+      "content": "9.2.1. Chronic anti-arrhythmic drug therapy in patients with structural heart disease 23",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.418,
+        0.491,
+        0.43
+      ],
+      "content": "9.2.2. Chronic pharmacotherapy in primary electrical disease ..... 26",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.392,
+        0.491,
+        0.43
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.432,
+        0.491,
+        0.444
+      ],
+      "content": "9.3. Catheter ablation to prevent electrical storm recurrence.... 26",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.445,
+        0.491,
+        0.456
+      ],
+      "content": "9.3.1.Ischaemic heart disease 26",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.458,
+        0.491,
+        0.47
+      ],
+      "content": "9.3.2. Non-ischaemic cardiomyopathy.... 26",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.471,
+        0.491,
+        0.483
+      ],
+      "content": "9.3.3. Primary electrical disease 26",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.484,
+        0.491,
+        0.496
+      ],
+      "content": "4. Autonomic modulation.... 27",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.098,
+        0.445,
+        0.491,
+        0.496
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.497,
+        0.491,
+        0.51
+      ],
+      "content": "10. Psychological counselling.... 27",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.511,
+        0.491,
+        0.524
+      ],
+      "content": "11. Special patient groups.... 27",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.524,
+        0.491,
+        0.536
+      ],
+      "content": "11.1. Patients with left ventricular assist device.... 27",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.537,
+        0.491,
+        0.549
+      ],
+      "content": "11.2. Patients with advanced heart failure.... 28",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.083,
+        0.524,
+        0.491,
+        0.549
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.55,
+        0.491,
+        0.562
+      ],
+      "content": "12. When not to perform interventional treatment.... 28",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.563,
+        0.491,
+        0.575
+      ],
+      "content": "References....29",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.596,
+        0.244,
+        0.617
+      ],
+      "content": "1. Background",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.065,
+        0.621,
+        0.493,
+        0.875
+      ],
+      "content": "Ventricular electrical storm (ES) is defined as three or more episodes of sustained ventricular arrhythmias (VAs) occurring within 24 h, separated by at least 5 min, requiring termination by an intervention. \\( ^{1} \\)  According to this definition, the clinical presentation can vary from asymptomatic or mildly symptomatic episodes of well-tolerated ventricular tachycardia (VT) to a life-threatening electrical instability, often aggravated by enhanced sympathetic tone. Similarly, clustered VAs, defined as  \\( \\geq2 \\)  episodes of sustained VA within 3 months, can encompass a wide spectrum of clinical presentations. \\( ^{2} \\)  Electrical storm and clustered VA are frequently encountered in patients with ICDs. Most patients have underlying structural heart disease (SHD), with monomorphic sustained VT (MSVT) as the most common initiating arrhythmia. Electrical storm due to polymorphic VT (PVT) or primary ventricular fibrillation (VF) also occurs and is more likely in the setting of acute cardiac ischaemia or in patients with channelopathies [primary electrical diseases (PEDs)]. \\( ^{3} \\)  Electrical storm with recurrent ICD shocks has been associated with psychological disorders, heart failure (HF), and increased mortality and is considered a cardiac emergency. Management of ES requires a multi-faceted approach and involvement of multi-disciplinary teams.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.882,
+        0.358,
+        0.9
+      ],
+      "content": "2. Aim of the document",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.066,
+        0.907,
+        0.492,
+        0.935
+      ],
+      "content": "In 2022, the European Society of Cardiology (ESC) released guidelines for management of patients with VA and the prevention of sudden cardiac",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.073,
+        0.941,
+        0.248
+      ],
+      "content": "death (SCD). \\( ^{1} \\)  In 2017, a document on the same topic was released by the Heart Rhythm Society (HRS), the American College of Cardiology, and the American Heart Association. \\( ^{4,5} \\)  A consensus statement addressing, specifically, catheter ablation (CA) of VA was issued by the HRS and the European Heart Rhythm Association (EHRA) in 2019, in collaboration with the Asia Pacific HRS (APHRS) and the Latin American HRS (LAHRS). \\( ^{6} \\)  This document aims to complement the prior ESC guidelines and consensus statements by providing detailed practical advice on diagnostic evaluation and acute and long-term management of patients presenting with ES or clustered VA. The definition of the different categories of advice is provided in Table 1. The used categories for strength of advice and supportive evidence are listed in Table 2. It should be emphasized that this EHRA Clinical Consensus statement is not intended as a guideline.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.272,
+        0.779,
+        0.29
+      ],
+      "content": "3. Review of evidence",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.297,
+        0.941,
+        0.563
+      ],
+      "content": "The EHRA Task Force prepared this consensus document with HRS, LAHRS, and APHRS representatives. Members of the Task Force were asked to review English-language literature across multiple databases, including PubMed, Embase, and the Cochrane Library, incorporating studies up to November 2023. Search was focused on all aspects of ES, including prevalence, pathophysiology, clinical manifestation, and management. Advices were constructed considering the strength of evidence supporting particular management or procedure and estimated patient outcomes. Potential sources of bias or factors that might have modified the results (e.g. number and characteristics of patients, duration of follow-up, patient groups' heterogeneity, physician/patient preferences, etc) were identified and considered when establishing the strength of advices. In controversial or poorly evidenced areas, a consensus was reached by agreement of the expert group. Writing and reviewing were both iterative and collaborative, aligning with the principles of the Delphi process, and ensuring a broad range of expert opinions were considered. All advices were voted on using an online voting system, and consent of  \\( \\geq80\\% \\)  of voters was required to accept the advice. The document underwent a thorough, two-round external review.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.588,
+        0.681,
+        0.607
+      ],
+      "content": "4. Definitions",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.631,
+        0.807,
+        0.651
+      ],
+      "content": "5. Scope of the problem",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.656,
+        0.94,
+        0.685
+      ],
+      "content": "The reported incidence of ES depends on the definition, studied population, and observation period. \\( ^{7-10} \\)  Electrical storm occurs in 10–30% of patients",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.527,
+        0.715,
+        0.708,
+        0.73
+      ],
+      "content": "Table 1 Category of advice",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.526,
+        0.737,
+        0.931,
+        0.926
+      ],
+      "content": "<table><tr><td>Definition</td><td>Categories of advice</td></tr><tr><td>Evidence or general agreement that a given measure is clinically useful and appropriate</td><td>Advice TO DO</td></tr><tr><td>Evidence or general agreement that a given measure may be clinically useful and appropriate</td><td>May be appropriateTO DO</td></tr><tr><td>Evidence or general agreement that a given measure is not appropriate or harmful</td><td>Advice NOT TO DO</td></tr><tr><td>No strong advice can be given, lack of data, inconsistency of data</td><td>Area of uncertainty</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.956,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

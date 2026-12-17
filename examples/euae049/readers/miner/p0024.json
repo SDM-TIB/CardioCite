@@ -1,0 +1,68 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0024",
+  "image_sha256": "5b1e967164a44d9e36745571eb58434f489f5f4704ea5fa4067cf0bccc133509",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.061,
+        0.031,
+        0.081,
+        0.042
+      ],
+      "content": "24",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.825,
+        0.031,
+        0.929,
+        0.045
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.119,
+        0.599,
+        0.139,
+        0.925
+      ],
+      "content": "Table 11 Pharmacotherapy for chronic treatment of patients with ES",
+      "type": "table_caption"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.147,
+        0.081,
+        0.887,
+        0.926
+      ],
+      "content": "<table><tr><td colspan=\"10\">Chronic treatment</td></tr><tr><td>Vaughan Williams class</td><td>Drug</td><td>Channels effected</td><td>Dose (p.o.)</td><td>Half-life</td><td>Metabolism</td><td>Specific use</td><td>Adverse effect</td><td>Monitoring</td><td>Counter indications/ warnings</td></tr><tr><td rowspan=\"5\">Class I</td><td>Quinidine</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}},{\\mathrm{I}}_{\\mathrm{{Kr}}},{\\mathrm{I}}_{\\mathrm{{to}}} \\), M, \\( \\alpha \\)</td><td>600-1600 mgLoading dose:start 200 mg every 3 h until effect, maximum 3 g in first 24 h</td><td>6-8 h</td><td>Hepatic</td><td>VT, VF, IVF, BrS, SQT</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, hypotension, bradycardia HF exacerbation, diarrhoea, immune thrombocytopenia</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravisUse with caution in HF</td></tr><tr><td>Procainamide</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}},{\\mathrm{I}}_{\\mathrm{{Kr}}} \\) ganglionic block</td><td>500-1250 mg q6 h</td><td>3-4 h</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>QTc prolongation, TdP, QRS prolongation, increases DFT, lupus-like syndrome, bone marrow aplasia</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Myasthenia gravisUse with caution in HF</td></tr><tr><td>Disopyramide</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}},{\\mathrm{I}}_{\\mathrm{{Kr}}},\\mathrm{M} \\)</td><td>250-750 mg</td><td>4-10 h</td><td>Hepatic</td><td>VT, PVCs</td><td>Negative inotrope, QRS prolongation, AV block, pro-arrhythmia (atrial flutter, monomorphic VT, TdP), anticholinergic effects</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, decompensated HF, congenital QT prolongation, myasthenia gravis</td></tr><tr><td>Mexiletine</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}} \\)</td><td>600-1200 mgLoading dose:400 mg initially followed by 600 mg in the first 24 h</td><td>10-14 h</td><td>Hepatic</td><td>VT/VF, LQTS3LQT2</td><td>Tremor, nausea, paresthesia, numbness</td><td>ECG (QT interval), hepatic function</td><td></td></tr><tr><td>Flecainide</td><td>\\( {\\mathrm{I}}_{\\mathrm{{Na}}} \\)</td><td>200-400 mg</td><td>12-27 h</td><td>Hepatic</td><td>VT, PVCs, CPVT</td><td>QRS prolongation, negative inotrope, AV block, sinus bradycardia, pro-arrhythmia (atrial flutter, monomorphic VT, occasional TdP), increase pacing threshold</td><td>Heart rate, blood pressure, ECG (QRS duration, QT interval)</td><td>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BrS, myasthenia gravis</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.957,
+        0.225,
+        0.975,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

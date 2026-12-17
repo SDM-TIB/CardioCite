@@ -1,0 +1,331 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0020",
+  "image_sha256": "c6233745f09d2841ec4c2d5f6107796dbb292cbfdd5456bb285829ff9d9d61ec",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.03,
+        0.081,
+        0.043
+      ],
+      "content": "20",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.824,
+        0.031,
+        0.929,
+        0.045
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.122,
+        0.095,
+        0.14,
+        0.109
+      ],
+      "content": "A",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.121,
+        0.146,
+        0.195,
+        0.264
+      ],
+      "content": null,
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.312,
+        0.095,
+        0.328,
+        0.109
+      ],
+      "content": "B",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.209,
+        0.126,
+        0.288,
+        0.264
+      ],
+      "content": "Medical imaging machine with monitor and cart (no visible text or symbols)",
+      "sub_type": "natural_image",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.312,
+        0.148,
+        0.361,
+        0.262
+      ],
+      "content": null,
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.363,
+        0.127,
+        0.455,
+        0.26
+      ],
+      "content": "Anatomical illustration of the human heart with visible blood vessels (no text or labels)",
+      "sub_type": "natural_image",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.468,
+        0.095,
+        0.485,
+        0.108
+      ],
+      "content": "C",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.468,
+        0.113,
+        0.636,
+        0.323
+      ],
+      "content": "Human body diagram showing internal organs and a heart illustration (no text or labels)",
+      "sub_type": "natural_image",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.651,
+        0.095,
+        0.667,
+        0.108
+      ],
+      "content": "D",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.648,
+        0.145,
+        0.868,
+        0.326
+      ],
+      "content": "Human body diagram with internal organs and a medical device on the right (no text or labels)",
+      "sub_type": "natural_image",
+      "type": "image"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.072,
+        0.335,
+        0.916,
+        0.364
+      ],
+      "content": "Figure 5 Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.",
+      "type": "image_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.069,
+        0.432,
+        0.246,
+        0.446
+      ],
+      "content": "Table 10 PAINESD scores",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.454,
+        0.472,
+        0.616
+      ],
+      "content": "<table><tr><td>Parameter</td><td>Points</td></tr><tr><td>Pulmonary disease (COPD)</td><td>5</td></tr><tr><td>Age &gt; 60 years</td><td>3</td></tr><tr><td>IHD</td><td>6</td></tr><tr><td>NYHA Class III and IV</td><td>6</td></tr><tr><td>EF &lt; 25%</td><td>3</td></tr><tr><td>Storm electrical</td><td>5</td></tr><tr><td>DM</td><td>3</td></tr><tr><td colspan=\"2\">Low risk: ≤8, median risk: 9-14, high risk: ≥15 points</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.067,
+        0.624,
+        0.472,
+        0.647
+      ],
+      "content": "COPD, chronic obstructive pulmonary disease; DM, diabetes; EF, ejection fraction; IHD, ischaemic heart disease; NYHA, New York Heart Association;",
+      "type": "table_footnote"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.057,
+        0.694,
+        0.482,
+        0.812
+      ],
+      "content": "Catheter ablation in patients presenting with ES and PVT/VFs can be challenging. Trigger elimination is an effective strategy to achieve short-term and long-term ES freedom in post-MI patients with focally triggered VF storm (see Sections 8.1. and 8.2.2). \\( ^{188-190} \\)  Epicardial approach may be needed in refractory cases in NICM, but also in cCAD patients. \\( ^{191-193} \\)  Due to the complex nature of VA ablations in ES that often require MCS, epicardial access, skilled operators, and support of multi-disciplinary staff, performing these ablations in experienced centres after initial stabilization is advised.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.057,
+        0.813,
+        0.482,
+        0.84
+      ],
+      "content": "Urgent heart transplantation may be an option for selected patients who have a VA storm refractory to the therapy.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.057,
+        0.853,
+        0.273,
+        0.865
+      ],
+      "content": "8.2.8. Autonomic modulation",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.057,
+        0.868,
+        0.482,
+        0.935
+      ],
+      "content": "The autonomic nervous system plays an important role in the genesis of VT/VF. \\( ^{198-201} \\)  (see Section 6.4). Beta-blocker therapy can decrease the risk of sudden cardiac death. \\( ^{202} \\)  Specifically, in the setting of ES, propranolol has demonstrated better efficacy compared with metoprolol. \\( ^{149} \\)  Of note, the effects of sympathetic activation",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.504,
+        0.422,
+        0.93,
+        0.476
+      ],
+      "content": "extend beyond those influenced by BB therapy. Elevated sympathetic tone also leads to the release of sympathetic cotransmitters, such as neuropeptide Y, that likely decrease APD and influence arrhythmogenesis. \\( ^{203,204} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.504,
+        0.476,
+        0.931,
+        0.582
+      ],
+      "content": "In addition to increasing sympathetic efferent tone, sympathetic afferent activation may also play a role by inhibiting vagal tone. Therefore, sympathetic neuromodulatory therapies, such as stellate ganglion blockade (SGB), thoracic epidural anaesthesia (TEA), cardiac sympathetic denervation (CSD), and renal denervation (RDN), by changing efferent and afferent sympathetic signalling of the heart (afferent renal and efferent heart signalling in case of RDN), address mechanisms beyond blockade of beta-adrenergic receptors.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.505,
+        0.608,
+        0.685,
+        0.623
+      ],
+      "content": "8.2.8.1. Stellate ganglion block",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.504,
+        0.624,
+        0.93,
+        0.651
+      ],
+      "content": "Stellate ganglion block is performed with an anaesthetic agent (bupivacaine or ropivacaine) at the left or bilateral stellate ganglia level under",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.517,
+        0.683,
+        0.824,
+        0.697
+      ],
+      "content": "Advice Table 4 Acute treatment of ES in SHD",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.517,
+        0.705,
+        0.924,
+        0.913
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Design a management plan for each ES patient in a multi-disciplinary team</td><td>OPN</td><td></td></tr><tr><td>Start i.v. amiodarone (in combination with propranolol) in patients with SHD and reduced systolic function149</td><td>RCT</td><td></td></tr><tr><td>Quinidine is appropriate in patients with recurrent PVT resistant to amiodarone and BBs, in the early post-MI phase or post-coronary revascularization intervention150,151</td><td>OBS</td><td></td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.867,
+        0.92,
+        0.92,
+        0.931
+      ],
+      "content": "Continued",
+      "type": "footer"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.956,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

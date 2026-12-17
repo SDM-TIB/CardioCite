@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+type: software
+message: >-
+  Cite the CardioCite software and specify the Git commit used in your analysis.
+  For benchmark data, also follow the attribution instructions in LICENSE-DATA.
+title: "CardioCite: Knowledge-Guided Retrieval-Augmented Generation for Evidence-Grounded Question Answering in Cardiology"
+authors:
+  - family-names: Wolter
+    given-names: Steffan
+    affiliation: Leibniz University Hannover
+  - family-names: Sudheer Kumar
+    given-names: Diya Panikkassery
+  - family-names: Chudasama
+    given-names: Yashrajsinh
+    affiliation: TIB – Leibniz Information Centre for Science and Technology
+contact:
+  - name: Scientific Data Management, TIB – Leibniz Information Centre for Science and Technology
+    website: "https://github.com/SDM-TIB/CardioCite/issues"
+repository-code: "https://github.com/SDM-TIB/CardioCite"
+url: "https://github.com/SDM-TIB/CardioCite"
+license: Apache-2.0
+version: 1.0.0
+date-released: "2026-12-17"
+abstract: >-
+  CardioCite links clinician and patient formulations of cardiology questions
+  to reference answers and source pages. The software combines document
+  processing, retrieval, evidence-grounded question answering and offline
+  evaluation. An open article illustrates the workflow from three OCR readers
+  through page editing and figure annotation to late-interaction embeddings.
+keywords:
+  - cardiology
+  - information retrieval
+  - multimodal question answering
+  - evidence attribution
+  - reproducible evaluation
+  - optical character recognition
+  - retrieval-augmented generation
+preferred-citation:
+  type: unpublished
+  title: "CardioCite: Knowledge-Guided Retrieval-Augmented Generation for Evidence-Grounded Question Answering in Cardiology"
+  authors:
+    - family-names: Purohit
+      given-names: Disha
+      affiliation: L3S Research Center, Leibniz University Hannover
+    - family-names: Chudasama
+      given-names: Yashrajsinh
+      affiliation: TIB – Technische Informationsbibliothek, Leibniz University Hannover
+    - family-names: Wolter
+      given-names: Steffan
+      affiliation: Leibniz University Hannover
+    - family-names: Forghani
+      given-names: Mahsa
+      affiliation: Leibniz University Hannover, DigiStrucMed Program, Hannover Medical School
+    - family-names: Sudheer
+      given-names: Diya
+      affiliation: Leibniz University Hannover
+    - family-names: Khalil
+      given-names: Batoul
+      affiliation: TIB – Technische Informationsbibliothek, Leibniz University Hannover
+    - family-names: Kassier
+      given-names: Omran
+      affiliation: TIB – Technische Informationsbibliothek
+    - family-names: Vidal
+      given-names: Maria-Esther
+      affiliation: TIB – Technische Informationsbibliothek, L3S Research Center, Leibniz University Hannover
+  url: "https://github.com/SDM-TIB/CardioCite"

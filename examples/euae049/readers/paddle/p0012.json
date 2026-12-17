@@ -1,0 +1,155 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0012",
+  "image_sha256": "a667288054f9a41aaa98e58ccb6af88cb3f95f9523979faa44e0a4fe4ba9ae97",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        66,
+        45,
+        92,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.72255,
+      "text": "12",
+      "type": "number"
+    },
+    {
+      "box": [
+        905,
+        46,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.85138,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        80,
+        130,
+        1002,
+        685
+      ],
+      "score": 0.95709,
+      "type": "image"
+    },
+    {
+      "box": [
+        79,
+        698,
+        1007,
+        740
+      ],
+      "finish": "stop",
+      "score": 0.89027,
+      "text": "Figure 3 ACLS in an electrical storm.\\(^{110,113}\\) ACLS, advanced cardiovascular life support; CV, cardioversion; DF, defibrillation; POCUS, point of-care ultrasound.",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        63,
+        817,
+        531,
+        1034
+      ],
+      "finish": "stop",
+      "score": 0.95995,
+      "text": "Pericardial Diseases.\\(^{127}\\) Data on the acute effect of steroids in patients with active CS and ES are lacking, and AAD or RFCA may be needed.\\(^{128}\\) Anti-inflammatory therapy with corticosteroids or other immunosuppressive treatments may also be appropriate in myocarditis, if an autoimmune mechanism is suspected (circulating serum cardiac autoantibodies and ongoing inflammation) and no active viral replication has been detected.\\(^{129}\\) In case of electrical instability in the inflammatory phase, AAD therapy and RFCA in case of drug-refractory storm may be appropriate. In a small cohort of patients with biopsy-proven chronic active myocarditis and drug-refractory VTs, RFCA effectively controlled MSVT.\\(^{130}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        62,
+        1035,
+        532,
+        1348
+      ],
+      "finish": "stop",
+      "score": 0.96614,
+      "text": "Acute illness and fever should be aggressively treated with fever-reducing medications, particularly in patients with BrS.\\(^{131}\\) Emotional stress should be considered as the potential trigger in patients with CPVT, and elevated sympathetic tone needs to be addressed in all patients with ES (see Sections 8.2.5.2. and 8.2.8.). Bradycardia may facilitate VA initiation, in particular in the setting of QT prolongation, and may require appropriate measures to increase heart rate (see Sections 8.2.3., 8.2.5.2., and 8.2.9.). Of note, the corrected QT (QTc)/corrected JT (JTc) interval can be significantly prolonged after resuscitation or in the setting of hypothermia, independently from QT-prolonging drugs, and normalization should be only expected beyond Day 6 after the acute event.\\(^{132,133}\\) Any potentially offending drug must be withdrawn, and drugs known to prolong the QT interval, except AADs used to treat the ES, must be avoided. Early correction of serum electrolyte levels (K\\(^+\\), Mg\\(^{2+}\\), and Ca\\(^{2+}\\)) is indicated\\(^{134-136}\\), in cases of TdP, i.v. magnesium is effective even in the absence of",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        818,
+        1024,
+        860
+      ],
+      "finish": "stop",
+      "score": 0.89946,
+      "text": "hypomagnesaemia.\\(^{137}\\) I.v. potassium is usually effective, and K levels should be brought to the upper limits of normal range.",
+      "type": "text"
+    },
+    {
+      "box": [
+        557,
+        875,
+        908,
+        894
+      ],
+      "finish": "stop",
+      "score": 0.47587,
+      "text": "8.2.3. Implantable cardioverter-defibrillator",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        557,
+        899,
+        691,
+        918
+      ],
+      "finish": "stop",
+      "score": 0.50533,
+      "text": "reprogramming",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        555,
+        920,
+        1025,
+        1153
+      ],
+      "finish": "stop",
+      "score": 0.96417,
+      "text": "Inappropriate ICD therapy can be due to supraventricular tachycardias or AF with a rapid ventricular response (Figure 4). Inappropriate ICD therapy can also result from cardiac or extracardiac oversensing or lead defects. Unnecessary ICD therapy may be triggered by non-sustained VTs, particularly if short detection times are programmed. In these cases, ICD therapies must be interrupted and prevented by disabling and reprogramming the device.\\(^{104}\\) If there is no immediate access to a device programmer and ICD malfunction or inappropriate ICD treatment is suspected from the telemetry or ECG recordings, ICD therapy can be transiently disabled by placing a magnet on the device can (although this is a manufacturer and model-specific feature, which can be programmable).",
+      "type": "text"
+    },
+    {
+      "box": [
+        555,
+        1153,
+        1025,
+        1347
+      ],
+      "finish": "stop",
+      "score": 0.96177,
+      "text": "Recurrent, appropriate ICD shocks may not only be due to ineffective ATP or CV/DF and acceleration of VT by ATP (e.g. RAMP protocol set as a first mode) but also be due to programmed low VF detection rates, in particular if ATP during charging is not available or disabled.\\(^{104}\\) Programming of longer detection times and longer and less aggressive ATP therapies may reduce or avoid ICD shocks. In particular, in patients with haemodynamically well-tolerated VT, terminated by ICD shocks, disabling the device therapy and termination of episodes by commanded ATP or AADs are advised. Recurrent ICD shocks are traumatic events associated with increased mortality, and the related",
+      "type": "text"
+    },
+    {
+      "box": [
+        1052,
+        333,
+        1073,
+        1131
+      ],
+      "finish": "stop",
+      "score": 0.81385,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

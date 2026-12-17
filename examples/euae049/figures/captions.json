@@ -1,0 +1,191 @@
+[
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0002",
+    "page_num": 2,
+    "figure_index": 0,
+    "box": [
+      144,
+      537,
+      945,
+      861
+    ],
+    "caption": "Graphical abstract of electrical storm organized into five sections: incidence, presenting arrhythmia, outcomes, pathophysiology and management. ECG tracings illustrate presenting arrhythmias, while the lower panels depict the interplay of a vulnerable heart, triggers and autonomic disruption, alongside management options including ICD reprogramming, sedation, antiarrhythmic drugs, catheter ablation and denervation.",
+    "caption_before": "",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "generated",
+    "caption_source_page": 2,
+    "crop_status": "complete",
+    "file": "p0002-01.png",
+    "kind": "diagram",
+    "sha256": "823d6940905097abc318bb01ba53a21c654a02c8edcb112151363610ab8df79c"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0005",
+    "page_num": 5,
+    "figure_index": 0,
+    "box": [
+      95,
+      129,
+      1015,
+      761
+    ],
+    "caption": "Figure 1 Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.",
+    "caption_before": "Figure 1 Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 5,
+    "crop_status": "complete",
+    "file": "p0005-01.png",
+    "kind": "chart",
+    "sha256": "ff60752a19bd9fe382a466535e0654ac7db9289c8b530e1b010ab1406f411646"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0009",
+    "page_num": 9,
+    "figure_index": 0,
+    "box": [
+      95,
+      685,
+      1015,
+      1306
+    ],
+    "caption": "Figure 2 Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.",
+    "caption_before": "Figure 2 Manifestations of electrolyte-level disturbances on ECG: (A) hypokalaemia, (B) hyperkalaemia, (C) hypocalcaemia, (D) hypercalcaemia. ECG, electrocardiogram.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 9,
+    "crop_status": "complete",
+    "file": "p0009-01.png",
+    "kind": "chart",
+    "sha256": "c056253df3a92aac07d3d5745ebd56feb035d3952ffc4b2ef852fa0566efdd35"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0012",
+    "page_num": 12,
+    "figure_index": 0,
+    "box": [
+      68,
+      113,
+      1022,
+      698
+    ],
+    "caption": "Figure 3 ACLS in an electrical storm.¹¹⁰,¹¹³ ACLS, advanced cardiovascular life support; CV, cardioversion; DF, defibrillation; POCUS, point-of-care ultrasound.",
+    "caption_before": "Figure 3 ACLS in an electrical storm.¹¹⁰,¹¹³ ACLS, advanced cardiovascular life support; CV, cardioversion; DF, defibrillation; POCUS, point of-care ultrasound.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "The supplied caption omits the first hyphen in the printed term “point-of-care”.",
+    "caption_origin": "recovered",
+    "caption_source_page": 12,
+    "crop_status": "complete",
+    "file": "p0012-01.png",
+    "kind": "diagram",
+    "sha256": "858d0f12d44726376ce6226d846f10039d290bc2b91d62fa835e1ae421d01a2f"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0013",
+    "page_num": 13,
+    "figure_index": 0,
+    "box": [
+      95,
+      129,
+      1016,
+      843
+    ],
+    "caption": "Flowchart 1 ICD interrogation and reprogramming—inappropriate therapy suspected.¹³⁹*Cardiac oversensing: T-wave oversensing (most common cause of inappropriate shocks in S-ICD); P-wave oversensing; R-wave double counting. #Lead-related oversensing: conductor fracture; insulation breaches; connection problems; lead–lead interaction; air entrapment in the header. @Extracardiac oversensing: myopotentials from skeletal muscle activity (diaphragmatic, pectoral, intercostal rarely); electromagnetic interference (alternating current line breakdown, interference from medical sources). AAD, anti-arrhythmic drug; AF, atrial fibrillation; ATP, anti-tachycardia pacing; CA, catheter ablation; ECG, electrocardiogram; ICD, implantable cardioverter-defibrillator; SVT, supraventricular tachycardia; S-ICD, subcutaneous ICD; TWO, T-wave oversensing.",
+    "caption_before": "Flowchart 1 ICD interrogation and reprogramming—inappropriate therapy suspected.¹³⁹*Cardiac oversensing: T-wave oversensing (most common cause of inappropriate shocks in S-ICD); P-wave oversensing; R-wave double counting. #Lead-related oversensing: conductor fracture; insulation breaches; connection problems; lead–lead interaction; air entrapment in the header. @Extracardiac oversensing: myopotentials from skeletal muscle activity (diaphragmatic, pectoral, intercostal rarely); electromagnetic interference (alternating current line breakdown, interference from medical sources). AAD, anti-arrhythmic drug; AF, atrial fibrillation; ATP, anti-tachycardia pacing; CA, catheter ablation; ECG, electrocardiogram; ICD, implantable cardioverter-defibrillator; SVT, supraventricular tachycardia; S-ICD, subcutaneous ICD; TWO, T-wave oversensing.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 13,
+    "crop_status": "complete",
+    "file": "p0013-01.png",
+    "kind": "diagram",
+    "sha256": "f8bdc45f667cbaa36c9cf562031032afef7740dba5cccff2e3ee9301c0602ae9"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0014",
+    "page_num": 14,
+    "figure_index": 0,
+    "box": [
+      85,
+      130,
+      1004,
+      710
+    ],
+    "caption": "Flowchart 2 ICD interrogation and reprogramming—unnecessary therapy suspected.¹³⁹ ICD, implantable cardioverter-defibrillator.",
+    "caption_before": "Flowchart 2 ICD interrogation and reprogramming—unnecessary therapy suspected.¹³⁹ ICD, implantable cardioverter-defibrillator.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 14,
+    "crop_status": "complete",
+    "file": "p0014-01.png",
+    "kind": "diagram",
+    "sha256": "4d746ffe9d364bf354b26837e081469068210bc5d37ca28323508d21f4f2bea8"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0014",
+    "page_num": 14,
+    "figure_index": 1,
+    "box": [
+      85,
+      821,
+      1004,
+      1237
+    ],
+    "caption": "Figure 4 Inappropriate ICD therapy. (A) Fast conducting AF misdetected as VF with ICD shock (arrow), (B) fast conducting AF misdetected as VT with ATP delivered (arrow), (C) noise caused by damaged RV electrode misdetected as VF with ICD shock (arrow). Shock initiates VF. A, atrial signal; AF, atrial fibrillation; Aring, ring pole of atrial electrode; Atip, tip pole of atrial electrode; ATP, anti-tachycardia pacing; CRT, cardiac resynchronization therapy; EGM, intra-cardiac electrogram; F, ventricular fibrillation detected; ICD, implantable cardioverter-defibrillator; LV, signal received by electrode in left ventricle in CRT device; RV, signal received by electrode in the right ventricle; RVring, ring pole of electrode in the right ventricle; RVtip, tip pole of electrode in the right ventricle; STIM, stimulation; VF, ventricular fibrillation; VS or RVs, ventricular sensed event; VT, ventricular tachycardia.",
+    "caption_before": "Figure 4 Inappropriate ICD therapy. (A) Fast conducting AF misdetected as VF with ICD shock (arrow), (B) fast conducting AF misdetected as VT with ATP delivered (arrow), (C) noise caused by damaged RV electrode misdetected as VF with ICD shock (arrow). Shock initiates VF. A, atrial signal; AF, atrial fibrillation; Aring, ring pole of atrial electrode; Atip, tip pole of atrial electrode; ATP, anti-tachycardia pacing; CRT, cardiac resynchronization therapy; EGM, intra-cardiac electrogram; F, ventricular fibrillation detected; ICD, implantable cardioverter-defibrillator; LV, signal received by electrode in left ventricle in CRT device; RV, signal received by electrode in the right ventricle; RVring, ring pole of electrode in the right ventricle; RVtip, tip pole of electrode in the right ventricle; STIM, stimulation; VF, ventricular fibrillation; VS or RVs, ventricular sensed event; VT, ventricular tachycardia.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 14,
+    "crop_status": "complete",
+    "file": "p0014-02.png",
+    "kind": "chart",
+    "sha256": "769264dcb9668ec314bd3c00a0a949125cd906269b6691a187b429996d19c2f9"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0020",
+    "page_num": 20,
+    "figure_index": 0,
+    "box": [
+      85,
+      129,
+      1005,
+      491
+    ],
+    "caption": "Figure 5 Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.",
+    "caption_before": "Figure 5 Types of mechanical circulatory support: (A) intra-aortic balloon pump, (B) transvalvular microaxial flow pump (Impella), (C) tandem heart, (D) veno-arterial extracorporeal membrane oxygenator.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 20,
+    "crop_status": "complete",
+    "file": "p0020-01.png",
+    "kind": "illustration",
+    "sha256": "d39c404065693883689508126764fe9af0a44018acb4ef1762f1aaed6c4d6e87"
+  },
+  {
+    "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0022",
+    "page_num": 22,
+    "figure_index": 0,
+    "box": [
+      85,
+      130,
+      1004,
+      564
+    ],
+    "caption": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+    "caption_before": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+    "caption_model": "gpt-6.3-astra",
+    "caption_note": "",
+    "caption_origin": "printed",
+    "caption_source_page": 22,
+    "crop_status": "complete",
+    "file": "p0022-01.png",
+    "kind": "illustration",
+    "sha256": "c7a2a4232541448d3e912e6b859f5eeb73d20c0489f16e5ab39b483825515193"
+  }
+]

@@ -1,0 +1,665 @@
+{
+  "base": "M",
+  "changes": 2,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n33\n\n190. Haissaguerre M, Shah DC, Jais P, Shoda M, Kautzner J, Arentz T et al. Role of Purkinje conducting system in triggering of idiopathic ventricular fibrillation. Lancet 2002;359:677–8.\n\n191. Brugada J, Berruezo A, Cuesta A, Osca J, Chueca E, Fosch X et al. Nonsurgical transthoracic epicardial radiofrequency ablation: an alternative in incessant ventricular tachycardia. J Am Coll Cardiol 2003;41:2036–43.\n\n192. Darma A, Bertagnolli L, Dinov B, Torri F, Shamloo AS, Lurz JA et al. Predictors of long-term mortality after catheter ablation of ventricular tachycardia in a contemporary cohort of patients with structural heart disease. Europace 2020;22:1672–9.\n\n193. Darma A, Bertagnolli L, Weber A, Dinov B, Torri F, Lurz JA et al. Epicardial ablation of ventricular tachycardia in patients with structural heart disease: a single-centre experience over 12 years. Europace 2021;23:1980–8.\n\n194. Belhassen B, Glick A, Viskin S. Excellent long-term reproducibility of the electrophysiologic efficacy of quinidine in patients with idiopathic ventricular fibrillation and Brugada syndrome. Pacing Clin Electrophysiol 2009;32:294–301.\n\n195. Leenhardt A, Glaser E, Burguera M, Nürnberg M, Maison-Blanche P, Coumel P. Short-coupled variant of torsade de pointes. A new electrocardiographic entity in the spectrum of idiopathic ventricular tachyarrhythmias. Circulation 1994;89:206–15.\n\n196. Aizawa Y, Chinushi M, Hasegawa K, Naiki N, Horie M, Kaneko Y et al. Electrical storm in idiopathic ventricular fibrillation is associated with early repolarization. J Am Coll Cardiol 2013;62:1015–9.\n\n197. Haïssaguerre M, Sacher F, Nogami A, Komiya N, Bernard A, Probst V et al. Characteristics of recurrent ventricular fibrillation associated with inferolateral early repolarization role of drug therapy. J Am Coll Cardiol 2009;53:612–9.\n\n198. Vaseghi M, Shivkumar K. The role of the autonomic nervous system in sudden cardiac death. Prog Cardiovasc Dis 2008;50:404–19.\n\n199. Opthof T, Coronel R, Vermeulen JT, Verberne HJ, van Capelle FJ, Janse MJ. Dispersion of refractoriness in normal and ischaemic canine ventricle: effects of sympathetic stimulation. Cardiovasc Res 1993;27:1954–60.\n\n200. Priori SG, Mantica M, Schwartz PJ. Delayed afterdepolarizations elicited in vivo by left stellate ganglion stimulation. Circulation 1988;78:178–85.\n\n201. Yagishita D, Chui RW, Yamakawa K, Rajendran PS, Ajijola OA, Nakamura K et al. Sympathetic nerve stimulation, not circulating norepinephrine, modulates T-peak to T-end interval by increasing global dispersion of repolarization. Circ Arrhythm Electrophysiol 2015;8:174–85.\n\n202. Hjalmarson A. Effects of beta blockade on sudden cardiac death during acute myocardial infarction and the postinfarction period. Am J Cardiol 1997;80:35J–9J.\n\n203. Hoang J, Salavatian S, Yamaguchi N, Swid MA, Vaseghi M. Cardiac sympathetic activation circumvents high dose beta-blocker therapy in part through release of neuropeptide-Y. JCI Insight 2020;5:e135519.\n\n204. Kalla M, Hao G, Tapoulal N, Tomek J, Liu K, Woodward L et al. The cardiac sympathetic co-transmitter neuropeptide Y is pro-arrhythmic following ST-elevation myocardial infarction despite beta-blockade. Eur Heart J 2019;40:1920–9.\n\n205. Fudim M, Boortz-Marx R, Ganesh A, Waldron NH, Qadri YJ, Patel CB et al. Stellate ganglion blockade for the treatment of refractory ventricular arrhythmias: a systematic review and meta-analysis. J Cardiovasc Electrophysiol 2017;28:1460–7.\n\n206. Meng L, Tseng CH, Shivkumar K, Ajijola O. Efficacy of stellate ganglion blockade in managing electrical storm: a systematic review. JACC Clin Electrophysiol 2017;3:942–9.\n\n207. Cardona-Guarache R, Padala SK, Velazco-Davila L, Cassano A, Abbate A, Ellenbogen KA et al. Stellate ganglion blockade and bilateral cardiac sympathetic denervation in patients with life-threatening ventricular arrhythmias. J Cardiovasc Electrophysiol 2017;28:903–8.\n\n208. Fudim M, Qadri YJ, Waldron NH, Boortz-Marx RL, Ganesh A, Patel CB et al. Stellate ganglion blockade for the treatment of refractory ventricular arrhythmias. JACC Clin Electrophysiol 2020;6:562–71.\n\n209. Sanghai S, Abbott NJ, Dewland TA, Henrikson CA, Elman MR, Wollenberg M et al. Stellate ganglion blockade with continuous infusion versus single injection for treatment of ventricular arrhythmia storm. JACC Clin Electrophysiol 2021;7:452–60.\n\n210. Rao BH, Lokre A, Patnala N, Padmanabhan TNC. Stellate ganglion ablation by conventional radiofrequency in patients with electrical storm. Europace 2023;25:euad290.\n\n211. Chatzidou S, Kontogiannis C, Tampakis K, Episkopou E, Kanakakis I, Paraskevaidis I. Cryoablation of stellate ganglion for the management of electrical storm: the first reported case. Europace 2021;23:1105.\n\n212. Markman TM, Pothineni NVK, Zghaib T, Smietana J, McBride D, Amankwah NA et al. Effect of transcutaneous magnetic stimulation in patients with ventricular tachycardia storm: a randomized clinical trial. JAMA Cardiol 2022;7:445–9.\n\n213. Bourke T, Vaseghi M, Michowitz Y, Sankhla V, Shah M, Swapna N et al. Neuraxial modulation for refractory ventricular arrhythmias: value of thoracic epidural anesthesia and surgical left cardiac sympathetic denervation. Circulation 2010;121:2255–62.\n\n214. Do DH, Bradfield J, Ajijola OA, Vaseghi M, Le J, Rahman S et al. Thoracic epidural anesthesia can be effective for the short-term management of ventricular tachycardia storm. J Am Heart Assoc 2017;6:e007080.\n\n215. Konig S, Schroter T, Borger MA, Bertagnolli L, Nedios S, Darma A et al. Outcomes following cardiac sympathetic denervation in patients with structural heart disease and refractory ventricular arrhythmia. Europace 2022;24:1800–8.\n\n216. Collura CA, Johnson JN, Moir C, Ackerman MJ. Left cardiac sympathetic denervation for the treatment of long QT syndrome and catecholaminergic polymorphic ventricular tachycardia using video-assisted thoracic surgery. Heart Rhythm 2009;6:752–9.\n\n217. De Ferrari GM, Dusi V, Spazzolini C, Bos JM, Abrams DJ, Berul CI et al. Clinical management of catecholaminergic polymorphic ventricular tachycardia: the role of left cardiac sympathetic denervation. Circulation 2015;131:2185–93.\n\n218. Schwartz PJ, Locati EH, Moss AJ, Crampton RS, Trazzi R, Ruberti U. Left cardiac sympathetic denervation in the therapy of congenital long QT syndrome. A worldwide report. Circulation 1991;84:503–11.\n\n219. Schwartz PJ, Priori SG, Cerrone M, Spazzolini C, Odero A, Napolitano C et al. Left cardiac sympathetic denervation in the management of high-risk patients affected by the long-QT syndrome. Circulation 2004;109:1826–33.\n\n220. Krych M, Janisz K, Kuriata J, Kusmierczyk M, Hoffman P, Biernacka EK. Successful cardiac sympathetic denervation for Andersen-Tawil syndrome. Europace 2023;25:1511.\n\n221. Okada DR, Assis FR, Gilotra NA, Ha JS, Berger RD, Calkins H et al. Cardiac sympathectomy for refractory ventricular arrhythmias in cardiac sarcoidosis. Heart Rhythm 2019;16:1408–13.\n\n222. Saenz LC, Corrales FM, Bautista W, Traina M, Meymandi S, Rodriguez DA et al. Cardiac sympathetic denervation for intractable ventricular arrhythmias in Chagas disease. Heart Rhythm 2016;13:1388–94.\n\n223. Tellez LJ, Garzon JC, Vinck EE, Castellanos JD. Video-assisted thoracoscopic cardiac denervation of refractory ventricular arrhythmias and electrical storms: a single-center series. J Cardiothorac Surg 2019;14:17.\n\n224. Vaseghi M, Barwad P, Malavassi Corrales FJ, Tandri H, Mathuria N, Shah R et al. Cardiac sympathetic denervation for refractory ventricular arrhythmias. J Am Coll Cardiol 2017;69:3070–80.\n\n225. Vaseghi M, Gima J, Kanaan C, Ajijola OA, Marmureanu A, Mahajan A et al. Cardiac sympathetic denervation in patients with refractory ventricular arrhythmias or electrical storm: intermediate and long-term follow-up. Heart Rhythm 2014;11:360–6.\n\n226. Dusi V, Gornbein J, Do DH, Sorg JM, Khakpour H, Krokhaleva Y et al. Arrhythmic risk profile and outcomes of patients undergoing cardiac sympathetic denervation for recurrent monomorphic ventricular tachycardia after ablation. J Am Heart Assoc 2020;10:e018371.\n\n227. Sridharan A, Tang A, Sorg JM, Hoftman NN, Lee JM, Yanagawa J et al. Effect of bilateral cardiac sympathetic denervation on burden of premature ventricular contractions. Circ Arrhythm Electrophysiol 2023;16:e011546.\n\n228. Bradfield JS, Vaseghi M, Shivkumar K. Renal denervation for refractory ventricular arrhythmias. Trends Cardiovasc Med 2014;24:206–13.\n\n229. Hawson J, Harmer JA, Cowan M, Virk S, Campbell T, Bennett RG et al. Renal denervation for the management of refractory ventricular arrhythmias: a systematic review. JACC Clin Electrophysiol 2021;7:100–8.\n\n230. Armaganijan LV, Staico R, Moreira DA, Lopes RD, Medeiros PT, Habib R et al. 6-Month outcomes in patients with implantable cardioverter-defibrillators undergoing renal sympathetic denervation for the treatment of refractory ventricular arrhythmias. JACC Cardiovasc Interv 2015;8:984–90.\n\n231. Evranos B, Canpolat U, Kocyigit D, Coteli C, Yorgun H, Aytemir K. Role of adjuvant renal sympathetic denervation in the treatment of ventricular arrhythmias. Am J Cardiol 2016;118:1207–10.\n\n232. Ukena C, Mahfoud F, Ewen S, Bollmann A, Hindricks G, Hoffmann BA et al. Renal denervation for treatment of ventricular arrhythmias: data from an International Multicenter Registry. Clin Res Cardiol 2016;105:873–9.\n\n233. Tzafriri AR, Keating JH, Markham PM, Spognardi AM, Stanley JR, Wong G et al. Arterial microanatomy determines the success of energy-based renal denervation in controlling hypertension. Sci Transl Med 2015;7:285ra65.\n\n234. Kowey PR, Engel TR. Overdrive pacing for ventricular tachyarrhythmias: a reassessment. Ann Intern Med 1983;99:651–6.\n\n235. Llewellyn MJ, Ramsdale DR. Termination of refractory ventricular tachycardia by a combination of intravenous sotalol and overdrive ventricular pacing. Clin Cardiol 1987;10:416–8.\n\n236. Charos GS, Haffajee CI, Gold RL, Bishop RL, Berkovits BV, Alpert JS. A theoretically and practically more effective method for interruption of ventricular tachycardia: self-adapting autodecremental overdrive pacing. Circulation 1986;73:309–15.\n\n237. Cook JR, Kirchhoffer JB, Fitzgerald TF, Lajzer DA. Comparison of decremental and burst overdrive pacing as treatment for ventricular tachycardia associated with coronary artery disease. Am J Cardiol 1992;70:311–5.\n\n238. Chalupova M, Suter P, Graf D, Cook S. Temporary atrial overdrive pacing during a drug-refractory electrical storm in acute myocardial infarction. BMJ Case Rep 2021;14:242100.\n\n239. Magdi M, Mubasher M, Alzaeem H, Hamid T. Resistant ventricular arrhythmia and the role of overdrive pacing in the suppression of the electrical storm. Case Rep Cardiol 2019;2019:6592927.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "acd5f127d43ae2dc5333734b35e180834aa7c15db63314aac0ac79aa711149db",
+  "inputs": {
+    "chandra": "7b1d453096a7750a5961e2445f5e8a6ce1b4e6a997e646b0e8e0e383f33ad708",
+    "miner": "1aebf788d5087e9117fd602979c78e55d6a7f7977f15f9f8988803ced5a8c0e3",
+    "paddle": "a7f007235dd3ef5e64fd2036c25083b55a5f0dd52106573e447d4d175ad84ac7"
+  },
+  "layout_json": [
+    {
+      "box": [
+        75,
+        47,
+        409,
+        66
+      ],
+      "edited": false,
+      "id": "M1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1009,
+        45,
+        1032,
+        63
+      ],
+      "edited": false,
+      "id": "M2",
+      "text": "33",
+      "type": "page_number"
+    },
+    {
+      "box": [
+        77,
+        108,
+        539,
+        158
+      ],
+      "edited": false,
+      "id": "M4",
+      "text": "190. Haissaguerre M, Shah DC, Jais P, Shoda M, Kautzner J, Arentz T et al. Role of Purkinje conducting system in triggering of idiopathic ventricular fibrillation. Lancet 2002;359:677–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        161,
+        539,
+        213
+      ],
+      "edited": false,
+      "id": "M5",
+      "text": "191. Brugada J, Berruezo A, Cuesta A, Osca J, Chueca E, Fosch X et al. Nonsurgical transthoracic epicardial radiofrequency ablation: an alternative in incessant ventricular tachycardia. J Am Coll Cardiol 2003;41:2036–43.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        214,
+        539,
+        264
+      ],
+      "edited": false,
+      "id": "M6",
+      "text": "192. Darma A, Bertagnolli L, Dinov B, Torri F, Shamloo AS, Lurz JA et al. Predictors of long-term mortality after catheter ablation of ventricular tachycardia in a contemporary cohort of patients with structural heart disease. Europace 2020;22:1672–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        265,
+        539,
+        317
+      ],
+      "edited": false,
+      "id": "M7",
+      "text": "193. Darma A, Bertagnolli L, Weber A, Dinov B, Torri F, Lurz JA et al. Epicardial ablation of ventricular tachycardia in patients with structural heart disease: a single-centre experience over 12 years. Europace 2021;23:1980–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        318,
+        539,
+        368
+      ],
+      "edited": false,
+      "id": "M8",
+      "text": "194. Belhassen B, Glick A, Viskin S. Excellent long-term reproducibility of the electrophysiologic efficacy of quinidine in patients with idiopathic ventricular fibrillation and Brugada syndrome. Pacing Clin Electrophysiol 2009;32:294–301.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        369,
+        539,
+        419
+      ],
+      "edited": false,
+      "id": "M9",
+      "text": "195. Leenhardt A, Glaser E, Burguera M, Nürnberg M, Maison-Blanche P, Coumel P. Short-coupled variant of torsade de pointes. A new electrocardiographic entity in the spectrum of idiopathic ventricular tachyarrhythmias. Circulation 1994;89:206–15.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        421,
+        539,
+        471
+      ],
+      "edited": false,
+      "id": "M10",
+      "text": "196. Aizawa Y, Chinushi M, Hasegawa K, Naiki N, Horie M, Kaneko Y et al. Electrical storm in idiopathic ventricular fibrillation is associated with early repolarization. J Am Coll Cardiol 2013;62:1015–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        472,
+        539,
+        523
+      ],
+      "edited": true,
+      "id": "M11",
+      "text": "197. Haïssaguerre M, Sacher F, Nogami A, Komiya N, Bernard A, Probst V et al. Characteristics of recurrent ventricular fibrillation associated with inferolateral early repolarization role of drug therapy. J Am Coll Cardiol 2009;53:612–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        525,
+        539,
+        557
+      ],
+      "edited": false,
+      "id": "M12",
+      "text": "198. Vaseghi M, Shivkumar K. The role of the autonomic nervous system in sudden cardiac death. Prog Cardiovasc Dis 2008;50:404–19.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        559,
+        539,
+        608
+      ],
+      "edited": false,
+      "id": "M13",
+      "text": "199. Opthof T, Coronel R, Vermeulen JT, Verberne HJ, van Capelle FJ, Janse MJ. Dispersion of refractoriness in normal and ischaemic canine ventricle: effects of sympathetic stimulation. Cardiovasc Res 1993;27:1954–60.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        610,
+        539,
+        644
+      ],
+      "edited": false,
+      "id": "M14",
+      "text": "200. Priori SG, Mantica M, Schwartz PJ. Delayed afterdepolarizations elicited in vivo by left stellate ganglion stimulation. Circulation 1988;78:178–85.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        645,
+        539,
+        712
+      ],
+      "edited": false,
+      "id": "M15",
+      "text": "201. Yagishita D, Chui RW, Yamakawa K, Rajendran PS, Ajijola OA, Nakamura K et al. Sympathetic nerve stimulation, not circulating norepinephrine, modulates T-peak to T-end interval by increasing global dispersion of repolarization. Circ Arrhythm Electrophysiol 2015;8:174–85.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        714,
+        539,
+        748
+      ],
+      "edited": false,
+      "id": "M16",
+      "text": "202. Hjalmarson A. Effects of beta blockade on sudden cardiac death during acute myocardial infarction and the postinfarction period. Am J Cardiol 1997;80:35J–9J.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        749,
+        539,
+        798
+      ],
+      "edited": false,
+      "id": "M17",
+      "text": "203. Hoang J, Salavatian S, Yamaguchi N, Swid MA, Vaseghi M. Cardiac sympathetic activation circumvents high dose beta-blocker therapy in part through release of neuropeptide-Y. JCI Insight 2020;5:e135519.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        799,
+        539,
+        850
+      ],
+      "edited": false,
+      "id": "M18",
+      "text": "204. Kalla M, Hao G, Tapoulal N, Tomek J, Liu K, Woodward L et al. The cardiac sympathetic co-transmitter neuropeptide Y is pro-arrhythmic following ST-elevation myocardial infarction despite beta-blockade. Eur Heart J 2019;40:1920–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        852,
+        539,
+        902
+      ],
+      "edited": false,
+      "id": "M19",
+      "text": "205. Fudim M, Boortz-Marx R, Ganesh A, Waldron NH, Qadri YJ, Patel CB et al. Stellate ganglion blockade for the treatment of refractory ventricular arrhythmias: a systematic review and meta-analysis. J Cardiovasc Electrophysiol 2017;28:1460–7.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        903,
+        539,
+        937
+      ],
+      "edited": false,
+      "id": "M20",
+      "text": "206. Meng L, Tseng CH, Shivkumar K, Ajijola O. Efficacy of stellate ganglion blockade in managing electrical storm: a systematic review. JACC Clin Electrophysiol 2017;3:942–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        937,
+        539,
+        1004
+      ],
+      "edited": false,
+      "id": "M21",
+      "text": "207. Cardona-Guarache R, Padala SK, Velazco-Davila L, Cassano A, Abbate A, Ellenbogen KA et al. Stellate ganglion blockade and bilateral cardiac sympathetic denervation in patients with life-threatening ventricular arrhythmias. J Cardiovasc Electrophysiol 2017;28:903–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1007,
+        539,
+        1057
+      ],
+      "edited": false,
+      "id": "M22",
+      "text": "208. Fudim M, Qadri YJ, Waldron NH, Boortz-Marx RL, Ganesh A, Patel CB et al. Stellate ganglion blockade for the treatment of refractory ventricular arrhythmias. JACC Clin Electrophysiol 2020;6:562–71.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1058,
+        539,
+        1108
+      ],
+      "edited": false,
+      "id": "M23",
+      "text": "209. Sanghai S, Abbott NJ, Dewland TA, Henrikson CA, Elman MR, Wollenberg M et al. Stellate ganglion blockade with continuous infusion versus single injection for treatment of ventricular arrhythmia storm. JACC Clin Electrophysiol 2021;7:452–60.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1110,
+        539,
+        1143
+      ],
+      "edited": false,
+      "id": "M24",
+      "text": "210. Rao BH, Lokre A, Patnala N, Padmanabhan TNC. Stellate ganglion ablation by conventional radiofrequency in patients with electrical storm. Europace 2023;25:euad290.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1145,
+        539,
+        1195
+      ],
+      "edited": false,
+      "id": "M25",
+      "text": "211. Chatzidou S, Kontogiannis C, Tampakis K, Episkopou E, Kanakakis I, Paraskevaidis I. Cryoablation of stellate ganglion for the management of electrical storm: the first reported case. Europace 2021;23:1105.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1196,
+        539,
+        1246
+      ],
+      "edited": false,
+      "id": "M26",
+      "text": "212. Markman TM, Pothineni NVK, Zghaib T, Smietana J, McBride D, Amankwah NA et al. Effect of transcutaneous magnetic stimulation in patients with ventricular tachycardia storm: a randomized clinical trial. JAMA Cardiol 2022;7:445–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1248,
+        539,
+        1297
+      ],
+      "edited": false,
+      "id": "M27",
+      "text": "213. Bourke T, Vaseghi M, Michowitz Y, Sankhla V, Shah M, Swapna N et al. Neuraxial modulation for refractory ventricular arrhythmias: value of thoracic epidural anesthesia and surgical left cardiac sympathetic denervation. Circulation 2010;121:2255–62.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        77,
+        1299,
+        539,
+        1350
+      ],
+      "edited": false,
+      "id": "M28",
+      "text": "214. Do DH, Bradfield J, Ajijola OA, Vaseghi M, Le J, Rahman S et al. Thoracic epidural anesthesia can be effective for the short-term management of ventricular tachycardia storm. J Am Heart Assoc 2017;6:e007080.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        108,
+        1032,
+        158
+      ],
+      "edited": false,
+      "id": "M30",
+      "text": "215. Konig S, Schroter T, Borger MA, Bertagnolli L, Nedios S, Darma A et al. Outcomes following cardiac sympathetic denervation in patients with structural heart disease and refractory ventricular arrhythmia. Europace 2022;24:1800–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        160,
+        1032,
+        210
+      ],
+      "edited": false,
+      "id": "M31",
+      "text": "216. Collura CA, Johnson JN, Moir C, Ackerman MJ. Left cardiac sympathetic denervation for the treatment of long QT syndrome and catecholaminergic polymorphic ventricular tachycardia using video-assisted thoracic surgery. Heart Rhythm 2009;6:752–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        211,
+        1032,
+        259
+      ],
+      "edited": false,
+      "id": "M32",
+      "text": "217. De Ferrari GM, Dusi V, Spazzolini C, Bos JM, Abrams DJ, Berul CI et al. Clinical management of catecholaminergic polymorphic ventricular tachycardia: the role of left cardiac sympathetic denervation. Circulation 2015;131:2185–93.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        261,
+        1032,
+        309
+      ],
+      "edited": false,
+      "id": "M33",
+      "text": "218. Schwartz PJ, Locati EH, Moss AJ, Crampton RS, Trazzi R, Ruberti U. Left cardiac sympathetic denervation in the therapy of congenital long QT syndrome. A worldwide report. Circulation 1991;84:503–11.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        311,
+        1032,
+        361
+      ],
+      "edited": false,
+      "id": "M34",
+      "text": "219. Schwartz PJ, Priori SG, Cerrone M, Spazzolini C, Odero A, Napolitano C et al. Left cardiac sympathetic denervation in the management of high-risk patients affected by the long-QT syndrome. Circulation 2004;109:1826–33.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        362,
+        1032,
+        394
+      ],
+      "edited": false,
+      "id": "M35",
+      "text": "220. Krych M, Janisz K, Kuriata J, Kusmierczyk M, Hoffman P, Biernacka EK. Successful cardiac sympathetic denervation for Andersen-Tawil syndrome. Europace 2023;25:1511.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        396,
+        1032,
+        443
+      ],
+      "edited": false,
+      "id": "M36",
+      "text": "221. Okada DR, Assis FR, Gilotra NA, Ha JS, Berger RD, Calkins H et al. Cardiac sympathectomy for refractory ventricular arrhythmias in cardiac sarcoidosis. Heart Rhythm 2019;16:1408–13.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        444,
+        1032,
+        494
+      ],
+      "edited": false,
+      "id": "M37",
+      "text": "222. Saenz LC, Corrales FM, Bautista W, Traina M, Meymandi S, Rodriguez DA et al. Cardiac sympathetic denervation for intractable ventricular arrhythmias in Chagas disease. Heart Rhythm 2016;13:1388–94.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        496,
+        1032,
+        545
+      ],
+      "edited": false,
+      "id": "M38",
+      "text": "223. Tellez LJ, Garzon JC, Vinck EE, Castellanos JD. Video-assisted thoracoscopic cardiac denervation of refractory ventricular arrhythmias and electrical storms: a single-center series. J Cardiothorac Surg 2019;14:17.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        547,
+        1032,
+        594
+      ],
+      "edited": false,
+      "id": "M39",
+      "text": "224. Vaseghi M, Barwad P, Malavassi Corrales FJ, Tandri H, Mathuria N, Shah R et al. Cardiac sympathetic denervation for refractory ventricular arrhythmias. J Am Coll Cardiol 2017;69:3070–80.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        597,
+        1032,
+        645
+      ],
+      "edited": true,
+      "id": "M40",
+      "text": "225. Vaseghi M, Gima J, Kanaan C, Ajijola OA, Marmureanu A, Mahajan A et al. Cardiac sympathetic denervation in patients with refractory ventricular arrhythmias or electrical storm: intermediate and long-term follow-up. Heart Rhythm 2014;11:360–6.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        647,
+        1032,
+        712
+      ],
+      "edited": false,
+      "id": "M41",
+      "text": "226. Dusi V, Gornbein J, Do DH, Sorg JM, Khakpour H, Krokhaleva Y et al. Arrhythmic risk profile and outcomes of patients undergoing cardiac sympathetic denervation for recurrent monomorphic ventricular tachycardia after ablation. J Am Heart Assoc 2020;10:e018371.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        714,
+        1032,
+        762
+      ],
+      "edited": false,
+      "id": "M42",
+      "text": "227. Sridharan A, Tang A, Sorg JM, Hoftman NN, Lee JM, Yanagawa J et al. Effect of bilateral cardiac sympathetic denervation on burden of premature ventricular contractions. Circ Arrhythm Electrophysiol 2023;16:e011546.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        764,
+        1032,
+        798
+      ],
+      "edited": false,
+      "id": "M43",
+      "text": "228. Bradfield JS, Vaseghi M, Shivkumar K. Renal denervation for refractory ventricular arrhythmias. Trends Cardiovasc Med 2014;24:206–13.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        799,
+        1032,
+        847
+      ],
+      "edited": false,
+      "id": "M44",
+      "text": "229. Hawson J, Harmer JA, Cowan M, Virk S, Campbell T, Bennett RG et al. Renal denervation for the management of refractory ventricular arrhythmias: a systematic review. JACC Clin Electrophysiol 2021;7:100–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        849,
+        1032,
+        913
+      ],
+      "edited": false,
+      "id": "M45",
+      "text": "230. Armaganijan LV, Staico R, Moreira DA, Lopes RD, Medeiros PT, Habib R et al. 6-Month outcomes in patients with implantable cardioverter-defibrillators undergoing renal sympathetic denervation for the treatment of refractory ventricular arrhythmias. JACC Cardiovasc Interv 2015;8:984–90.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        915,
+        1032,
+        963
+      ],
+      "edited": false,
+      "id": "M46",
+      "text": "231. Evranos B, Canpolat U, Kocyigit D, Coteli C, Yorgun H, Aytemir K. Role of adjuvant renal sympathetic denervation in the treatment of ventricular arrhythmias. Am J Cardiol 2016;118:1207–10.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        966,
+        1032,
+        1016
+      ],
+      "edited": false,
+      "id": "M47",
+      "text": "232. Ukena C, Mahfoud F, Ewen S, Bollmann A, Hindricks G, Hoffmann BA et al. Renal denervation for treatment of ventricular arrhythmias: data from an International Multicenter Registry. Clin Res Cardiol 2016;105:873–9.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1017,
+        1032,
+        1066
+      ],
+      "edited": false,
+      "id": "M48",
+      "text": "233. Tzafriri AR, Keating JH, Markham PM, Spognardi AM, Stanley JR, Wong G et al. Arterial microanatomy determines the success of energy-based renal denervation in controlling hypertension. Sci Transl Med 2015;7:285ra65.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1067,
+        1032,
+        1098
+      ],
+      "edited": false,
+      "id": "M49",
+      "text": "234. Kowey PR, Engel TR. Overdrive pacing for ventricular tachyarrhythmias: a reassessment. Ann Intern Med 1983;99:651–6.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1100,
+        1032,
+        1148
+      ],
+      "edited": false,
+      "id": "M50",
+      "text": "235. Llewellyn MJ, Ramsdale DR. Termination of refractory ventricular tachycardia by a combination of intravenous sotalol and overdrive ventricular pacing. Clin Cardiol 1987;10:416–8.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1149,
+        1032,
+        1199
+      ],
+      "edited": false,
+      "id": "M51",
+      "text": "236. Charos GS, Haffajee CI, Gold RL, Bishop RL, Berkovits BV, Alpert JS. A theoretically and practically more effective method for interruption of ventricular tachycardia: self-adapting autodecremental overdrive pacing. Circulation 1986;73:309–15.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1201,
+        1032,
+        1250
+      ],
+      "edited": false,
+      "id": "M52",
+      "text": "237. Cook JR, Kirchhoffer JB, Fitzgerald TF, Lajzer DA. Comparison of decremental and burst overdrive pacing as treatment for ventricular tachycardia associated with coronary artery disease. Am J Cardiol 1992;70:311–5.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1252,
+        1032,
+        1297
+      ],
+      "edited": false,
+      "id": "M53",
+      "text": "238. Chalupova M, Suter P, Graf D, Cook S. Temporary atrial overdrive pacing during a drug-refractory electrical storm in acute myocardial infarction. BMJ Case Rep 2021;14:242100.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        570,
+        1300,
+        1032,
+        1350
+      ],
+      "edited": false,
+      "id": "M54",
+      "text": "239. Magdi M, Mubasher M, Alzaeem H, Hamid T. Resistant ventricular arrhythmia and the role of overdrive pacing in the suppression of the electrical storm. Case Rep Cardiol 2019;2019:6592927.",
+      "type": "ref_text"
+    },
+    {
+      "box": [
+        1053,
+        330,
+        1072,
+        1132
+      ],
+      "edited": false,
+      "id": "M55",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "7dbd0331756dbf5c59167dcc86430259210c0e7e211eea03905280086515bd0c",
+  "printed_page": "33",
+  "raw_sha256": "b1ac5e41c610b11a172dd54df56b4ad5d9de9cc32dba1736c2f151fa625b7e82",
+  "repaired": false,
+  "section_path": [],
+  "source_ocr_sha256": "30d5db14d5acbf8d307791da4d968da4c13b8a642995dad27fd2caaad1b858fd",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:36:04+00:00",
+  "word_count": 1535,
+  "words_sha256": "956ece7656b1513201e6cd196d58165f10a26a1983b974c804a9262819d6f544",
+  "zoom": null
+}

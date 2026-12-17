@@ -1,0 +1,335 @@
+{
+  "base": "C",
+  "changes": 8,
+  "content_md": "26\n\nR. Lenarczyk et al.\n\nmyocardial depression and right (and left) ventricular failure in these patients, so caution is mandatory also in this population.\n\n### 9.2.2. Chronic pharmacotherapy in primary electrical disease\n\n<p>Beta-blockers remain the cornerstone of chronic treatment in LQT syndromes, and non-selective agents (propranolol, preferably long-acting and nadolol, usually starting from doses 80 and 40 mg 1× daily, respectively) proved to be more effective.<sup>285</sup> Of note, the effectiveness of BBs not only as a group but also of a given drug (e.g. nadolol and propranolol &gt; atenolol and metoprolol) might depend on the LQTS genotype (LQT1 &gt; LQT2 ≥ LQT3).<sup>286</sup></p>\n\n<p>Mexiletine or ranolazine can be useful in Type 3 LQTS and mexiletine probably also in other LQTS subtypes.<sup>287–289</sup> If adequate ICD interventions or ES episodes recur despite optimal beta-blockade, LCSD was shown to protect against VA in LQTS effectively (see Section 8.2.8.).<sup>216,218,219</sup></p>\n\n<p>The role of pharmacotherapy is limited in BrS, but quinidine was beneficial in preventing VA (start dose is 250 or 300 mg bid), ES, and frequent ICD shocks.<sup>290</sup> In the randomized QUIDAM study, hydroquinidine seemed to be effective in preventing life-threatening VA, however, at the cost of frequent (68%, mainly gastrointestinal) side effects.<sup>291</sup></p>\n\n<p>Catecholaminergic polymorphic ventricular tachycardia respond well to BBs; those who experience recurrent syncope or bidirectional VT while on BBs may benefit from adding flecainide.<sup>292–294</sup> Left cardiac sympathetic denervation is an option if VA recur despite drugs.<sup>216</sup> In ERS and IVF patients with ES, quinidine may prevent VA.<sup>197</sup> Long-term treatment with hydroquinidine was efficient in short QT syndrome, but data are limited.<sup>295,296</sup></p>\n\n<p>Implantable cardioverter-defibrillator treatment is indicated, in general, in secondary prevention or case of arrhythmic syncope unless there is a clear unequivocal trigger underlying the arrhythmias (i.e. drug use in LQTS).<sup>1</sup></p>\n\n## 9.3. Catheter ablation to prevent electrical storm recurrence\n\nCatheter ablation for VA is increasingly performed and offers an alternative to AAD treatment, in particular, if AAD are not tolerated, not effective, or not desired. Most of the data on ablation outcome are derived from patients with cCAD, DCM subgroups, or ARVC who were treated in highly experienced centres.\n\nProcedural risks and expected outcome depend on individual patient characteristics (including the specific underlying aetiology, substrate location and extent, comorbidities, prior surgery, and prior ablation attempts), and the experience of the treating centres and operators. It is adviced to provide the patient with detailed information on the procedural aspects, risks, and expected outcomes for shared decision-making.\n\n### 9.3.1. Ischaemic heart disease\n\n<p>While ischaemic heart disease (IHD) represents one of the most common ES substrates, limited data are available addressing specifically the benefit of CA after ES stabilization. A systemic review of randomized clinical trials, including the SMS, VANISH, CALYPSO, VTACH, SMASH VT trials, and the more recent BERLIN VT trial, showed that CA significantly reduces the occurrence of ES and appropriate ICD therapies, including ICD shocks.<sup>297–301</sup> Of note, CA was efficient in controlling VA resistant to AADs<sup>302,303</sup> and was more effective than amiodarone escalation or adjunctive mexiletine.<sup>264,299,300,304,305</sup> A recent observational study demonstrated that early CA appears superior to initial medical therapy regarding VT and ES recurrence, iatrogenic complications, cardiovascular hospitalizations, and cumulative days in the hospital.<sup>306</sup> There are insufficient data to evaluate mortality reduction by CA in patients with ES. While CA did not significantly improve survival or cardiovascular hospitalizations in a meta-analysis of RCTs, non-randomized studies have reported survival benefits.<sup>14,186,307,308</sup></p>\n\n<p>In stabilized patients with cCAD, who present with an ES on chronic amiodarone therapy RFCA is advised.<sup>299,300</sup> In patients without chronic amiodarone therapy CA may be appropriate dependent on patient’s characteristics, comorbidities, and preferences.<sup>187</sup></p>\n\n### 9.3.2. Non-ischaemic cardiomyopathy\n\n<p>Patients presenting with ES from NICM comprise a heterogeneous group of different phenotypes, including DCM, HCM, and ARVC phenotypes. In particular, DCM can be due to an inherited or acquired aetiology. Whether CA is beneficial to prevent ES recurrence in patients with NICM is unknown. Patients with NICM undergoing VT ablations had higher VA recurrence compared with patients with cCAD.<sup>309</sup> Among the different non-ischaemic aetiologies, outcome after RFCA differs and was poorer in patients with HCM, valvular heart disease, (active) CS, and inherited DCM. This is often attributed to a more complex VA substrate (e.g. more intramural, epicardial, and septal involvement) as well as disease progression.<sup>310–312</sup>. Observational data suggest that CA may be associated with lower in-hospital mortality compared with medical management in selected patients.<sup>313</sup></p>\n\n<p>Whether to pursue endocardial or epicardial ablation can vary according to the specific aetiologies and suspected disease substrates. Patients with ARVC might benefit more from the epicardial–endocardial ablation strategy.<sup>314</sup> Combined epicardial–endocardial ablation may also be considered at the index procedure in VTs caused by Chagas disease, as the epicardial scars are often more extensive than endocardial scars with a high number of epicardial circuits.<sup>315,316</sup> Ventricular tachycardia ablation in stabilized NICM patients presenting with an ES under chronic AAD treatment may be appropriate. In individual patients with ARVC, chronic myocarditis, or VT substrate location that are expected to be approachable by RFCA based on pre-procedural evaluation, it is appropriate to carefully discuss this treatment option as an alternative to chronic AAD treatment.</p>\n\nHowever, considering the complex procedure, with often required epicardial–endocardial approach and bailout strategies, in particular for deep intramural substrates, transferring these patients to high-volume, experienced centres is advised.\n\n### 9.3.3. Primary electrical disease\n\n<p>In PED, CA is not a first-line option. Recent advancements, however, raised interest in the ablation of an epicardial arrhythmic RVOT substrate in BrS. The sentinel study by Nademanee et al.,<sup>317,318</sup> demonstrating epicardial RVOT CA as a viable option in high-risk symptomatic patients, was followed by a series from Italy and a long-term follow-up study of an international cohort.<sup>319,320</sup> These studies showed a high success rate (also in the long term) and low complication rates. It should, however, be noted that these procedures were performed in highly experienced, high-volume centres. Before considering prophylactic CA of symptomatic or even asymptomatic patients as an addition to ICD placement, further research including prospective randomized study is required.<sup>321</sup></p>\n\n<p>Preliminary reports of successful CA in patients with LQTS have been published.<sup>322</sup> In three of the four patients who underwent mapping, the ectopy originated from the specialized conduction system in the LV (ramifications of the anterior and posterior fascicles). In a recent study, Pappone et al.<sup>323</sup> identified electrophysiological abnormalities in the RV epicardium in a small series of LQTS patients. Eliminating these abnormal electrical activities successfully prevented malignant VA recurrences during a mean follow-up period of 1 year. Adoption of this approach requires further research.</p>\n\n<p>In CPVT, recent experimental studies suggest a Purkinje fibre-related origin of the ventricular ectopy.<sup>324</sup> However, clinical studies in occasional patients are inconclusive, demonstrating Purkinje fibre origin in some, but not all cases.<sup>63</sup></p>\n\n<p>In drug-resistant cases on ERS and IVF, in whom similar PVCs trigger VF, CA may be pertinent if performed in experienced centres.<sup>325</sup></p>\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "bc81a84ecec8ea378ebdd95426e8ea6b4416a38d9dd5153d650d51edef9c894d",
+  "inputs": {
+    "chandra": "4064c304f275312c00d921289be90da132dc9ffe1fcc741702abff2e8f5239a1",
+    "miner": "8a8c3da48df5e8fd08a78f4d0a940622ca09a2ac1dc0e3d0eb9b747e2d72bc2c",
+    "paddle": "d5482bb53d44b02637425f8844efb3aaba7a13b495ac37decb695aab37e9631e"
+  },
+  "layout_json": [
+    {
+      "box": [
+        64,
+        41,
+        90,
+        62
+      ],
+      "edited": true,
+      "id": "C1",
+      "text": "26",
+      "type": "header"
+    },
+    {
+      "box": [
+        896,
+        43,
+        1022,
+        63
+      ],
+      "edited": true,
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        64,
+        106,
+        528,
+        147
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "myocardial depression and right (and left) ventricular failure in these patients, so caution is mandatory also in this population.",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        160,
+        485,
+        202
+      ],
+      "edited": false,
+      "id": "C4",
+      "text": "### 9.2.2. Chronic pharmacotherapy in primary electrical disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        64,
+        205,
+        528,
+        342
+      ],
+      "edited": true,
+      "id": "C5",
+      "text": "<p>Beta-blockers remain the cornerstone of chronic treatment in LQT syndromes, and non-selective agents (propranolol, preferably long-acting and nadolol, usually starting from doses 80 and 40 mg 1× daily, respectively) proved to be more effective.<sup>285</sup> Of note, the effectiveness of BBs not only as a group but also of a given drug (e.g. nadolol and propranolol &gt; atenolol and metoprolol) might depend on the LQTS genotype (LQT1 &gt; LQT2 ≥ LQT3).<sup>286</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        340,
+        528,
+        419
+      ],
+      "edited": true,
+      "id": "C6",
+      "text": "<p>Mexiletine or ranolazine can be useful in Type 3 LQTS and mexiletine probably also in other LQTS subtypes.<sup>287–289</sup> If adequate ICD interventions or ES episodes recur despite optimal beta-blockade, LCSD was shown to protect against VA in LQTS effectively (see Section 8.2.8.).<sup>216,218,219</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        418,
+        528,
+        516
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "<p>The role of pharmacotherapy is limited in BrS, but quinidine was beneficial in preventing VA (start dose is 250 or 300 mg bid), ES, and frequent ICD shocks.<sup>290</sup> In the randomized QUIDAM study, hydroquinidine seemed to be effective in preventing life-threatening VA, however, at the cost of frequent (68%, mainly gastrointestinal) side effects.<sup>291</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        515,
+        528,
+        651
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "<p>Catecholaminergic polymorphic ventricular tachycardia respond well to BBs; those who experience recurrent syncope or bidirectional VT while on BBs may benefit from adding flecainide.<sup>292–294</sup> Left cardiac sympathetic denervation is an option if VA recur despite drugs.<sup>216</sup> In ERS and IVF patients with ES, quinidine may prevent VA.<sup>197</sup> Long-term treatment with hydroquinidine was efficient in short QT syndrome, but data are limited.<sup>295,296</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        649,
+        528,
+        729
+      ],
+      "edited": false,
+      "id": "C9",
+      "text": "<p>Implantable cardioverter-defibrillator treatment is indicated, in general, in secondary prevention or case of arrhythmic syncope unless there is a clear unequivocal trigger underlying the arrhythmias (i.e. drug use in LQTS).<sup>1</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        749,
+        528,
+        800
+      ],
+      "edited": false,
+      "id": "C10",
+      "text": "## 9.3. Catheter ablation to prevent electrical storm recurrence",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        64,
+        803,
+        528,
+        902
+      ],
+      "edited": false,
+      "id": "C11",
+      "text": "Catheter ablation for VA is increasingly performed and offers an alternative to AAD treatment, in particular, if AAD are not tolerated, not effective, or not desired. Most of the data on ablation outcome are derived from patients with cCAD, DCM subgroups, or ARVC who were treated in highly experienced centres.",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        900,
+        528,
+        1019
+      ],
+      "edited": true,
+      "id": "C12",
+      "text": "Procedural risks and expected outcome depend on individual patient characteristics (including the specific underlying aetiology, substrate location and extent, comorbidities, prior surgery, and prior ablation attempts), and the experience of the treating centres and operators. It is adviced to provide the patient with detailed information on the procedural aspects, risks, and expected outcomes for shared decision-making.",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        1032,
+        300,
+        1053
+      ],
+      "edited": false,
+      "id": "C13",
+      "text": "### 9.3.1. Ischaemic heart disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        64,
+        1054,
+        528,
+        1366
+      ],
+      "edited": false,
+      "id": "C14",
+      "text": "<p>While ischaemic heart disease (IHD) represents one of the most common ES substrates, limited data are available addressing specifically the benefit of CA after ES stabilization. A systemic review of randomized clinical trials, including the SMS, VANISH, CALYPSO, VTACH, SMASH VT trials, and the more recent BERLIN VT trial, showed that CA significantly reduces the occurrence of ES and appropriate ICD therapies, including ICD shocks.<sup>297–301</sup> Of note, CA was efficient in controlling VA resistant to AADs<sup>302,303</sup> and was more effective than amiodarone escalation or adjunctive mexiletine.<sup>264,299,300,304,305</sup> A recent observational study demonstrated that early CA appears superior to initial medical therapy regarding VT and ES recurrence, iatrogenic complications, cardiovascular hospitalizations, and cumulative days in the hospital.<sup>306</sup> There are insufficient data to evaluate mortality reduction by CA in patients with ES. While CA did not significantly improve survival or cardiovascular hospitalizations in a meta-analysis of RCTs, non-randomized studies have reported survival benefits.<sup>14,186,307,308</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        106,
+        1023,
+        185
+      ],
+      "edited": true,
+      "id": "C15",
+      "text": "<p>In stabilized patients with cCAD, who present with an ES on chronic amiodarone therapy RFCA is advised.<sup>299,300</sup> In patients without chronic amiodarone therapy CA may be appropriate dependent on patient’s characteristics, comorbidities, and preferences.<sup>187</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        201,
+        858,
+        221
+      ],
+      "edited": false,
+      "id": "C16",
+      "text": "### 9.3.2. Non-ischaemic cardiomyopathy",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        556,
+        221,
+        1023,
+        476
+      ],
+      "edited": true,
+      "id": "C17",
+      "text": "<p>Patients presenting with ES from NICM comprise a heterogeneous group of different phenotypes, including DCM, HCM, and ARVC phenotypes. In particular, DCM can be due to an inherited or acquired aetiology. Whether CA is beneficial to prevent ES recurrence in patients with NICM is unknown. Patients with NICM undergoing VT ablations had higher VA recurrence compared with patients with cCAD.<sup>309</sup> Among the different non-ischaemic aetiologies, outcome after RFCA differs and was poorer in patients with HCM, valvular heart disease, (active) CS, and inherited DCM. This is often attributed to a more complex VA substrate (e.g. more intramural, epicardial, and septal involvement) as well as disease progression.<sup>310–312</sup>. Observational data suggest that CA may be associated with lower in-hospital mortality compared with medical management in selected patients.<sup>313</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        474,
+        1023,
+        727
+      ],
+      "edited": false,
+      "id": "C18",
+      "text": "<p>Whether to pursue endocardial or epicardial ablation can vary according to the specific aetiologies and suspected disease substrates. Patients with ARVC might benefit more from the epicardial–endocardial ablation strategy.<sup>314</sup> Combined epicardial–endocardial ablation may also be considered at the index procedure in VTs caused by Chagas disease, as the epicardial scars are often more extensive than endocardial scars with a high number of epicardial circuits.<sup>315,316</sup> Ventricular tachycardia ablation in stabilized NICM patients presenting with an ES under chronic AAD treatment may be appropriate. In individual patients with ARVC, chronic myocarditis, or VT substrate location that are expected to be approachable by RFCA based on pre-procedural evaluation, it is appropriate to carefully discuss this treatment option as an alternative to chronic AAD treatment.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        726,
+        1023,
+        805
+      ],
+      "edited": false,
+      "id": "C19",
+      "text": "However, considering the complex procedure, with often required epicardial–endocardial approach and bailout strategies, in particular for deep intramural substrates, transferring these patients to high-volume, experienced centres is advised.",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        819,
+        810,
+        841
+      ],
+      "edited": false,
+      "id": "C20",
+      "text": "### 9.3.3. Primary electrical disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        556,
+        840,
+        1023,
+        1076
+      ],
+      "edited": false,
+      "id": "C21",
+      "text": "<p>In PED, CA is not a first-line option. Recent advancements, however, raised interest in the ablation of an epicardial arrhythmic RVOT substrate in BrS. The sentinel study by Nademanee et al.,<sup>317,318</sup> demonstrating epicardial RVOT CA as a viable option in high-risk symptomatic patients, was followed by a series from Italy and a long-term follow-up study of an international cohort.<sup>319,320</sup> These studies showed a high success rate (also in the long term) and low complication rates. It should, however, be noted that these procedures were performed in highly experienced, high-volume centres. Before considering prophylactic CA of symptomatic or even asymptomatic patients as an addition to ICD placement, further research including prospective randomized study is required.<sup>321</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        1075,
+        1023,
+        1250
+      ],
+      "edited": false,
+      "id": "C22",
+      "text": "<p>Preliminary reports of successful CA in patients with LQTS have been published.<sup>322</sup> In three of the four patients who underwent mapping, the ectopy originated from the specialized conduction system in the LV (ramifications of the anterior and posterior fascicles). In a recent study, Pappone et al.<sup>323</sup> identified electrophysiological abnormalities in the RV epicardium in a small series of LQTS patients. Eliminating these abnormal electrical activities successfully prevented malignant VA recurrences during a mean follow-up period of 1 year. Adoption of this approach requires further research.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        1249,
+        1023,
+        1328
+      ],
+      "edited": false,
+      "id": "C23",
+      "text": "<p>In CPVT, recent experimental studies suggest a Purkinje fibre-related origin of the ventricular ectopy.<sup>324</sup> However, clinical studies in occasional patients are inconclusive, demonstrating Purkinje fibre origin in some, but not all cases.<sup>63</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        1325,
+        1023,
+        1368
+      ],
+      "edited": false,
+      "id": "C24",
+      "text": "<p>In drug-resistant cases on ERS and IVF, in whom similar PVCs trigger VF, CA may be pertinent if performed in experienced centres.<sup>325</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        1056,
+        334,
+        1070,
+        1132
+      ],
+      "edited": true,
+      "id": "C25",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "8e438c275b9ca986efafb661f84c3ef3be1e13df21f53df7fde33f733667c027",
+  "printed_page": "26",
+  "raw_sha256": "922d10c3a0b5a547ee2b4aa99a9e54f85bc45fed53ff82d1bd01c519ab6ba8aa",
+  "repaired": false,
+  "section_path": [
+    "9.2.2. Chronic pharmacotherapy in primary electrical disease",
+    "9.3. Catheter ablation to prevent electrical storm recurrence",
+    "9.3.1. Ischaemic heart disease",
+    "9.3.2. Non-ischaemic cardiomyopathy",
+    "9.3.3. Primary electrical disease"
+  ],
+  "source_ocr_sha256": "72499f467e837e7ca21ac8d304054e87bc9c07231b1476b7f5778814f45105d9",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:36:47+00:00",
+  "word_count": 1162,
+  "words_sha256": "1b864e544805f3b22c8a8c025e6b214ea78340dd378cc4cc40ef3e136e4affd7",
+  "zoom": null
+}

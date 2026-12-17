@@ -1,0 +1,79 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0017",
+  "image_sha256": "f37523cfac4e637fa62912c9c284e753cb82f3f335255295843fb58c9cda7fdf",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.07,
+        0.032,
+        0.372,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.918,
+        0.031,
+        0.938,
+        0.043
+      ],
+      "content": "17",
+      "type": "page_number"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.118,
+        0.817,
+        0.134,
+        0.924
+      ],
+      "content": "Table 8 Continued",
+      "type": "table_caption"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.145,
+        0.082,
+        0.834,
+        0.922
+      ],
+      "content": "<table><tr><td colspan=\"11\">Acute treatment</td></tr><tr><td>Vaughan Williams Class</td><td>Drug</td><td>Channels affected</td><td>Dose (i.v.)</td><td></td><td colspan=\"2\">Pharmacokinetics</td><td>Specific use</td><td>Caution</td><td>Monitoring</td><td>Adverse effects</td></tr><tr><td rowspan=\"3\">Class II (BBs)</td><td>Esmolol</td><td>β1-receptor</td><td>Bolus dose: 0.5 mg/kg for 1 minInfusion: 25-50 μg /kg/min up to 250 μg /kg/min (titrate every 5-10 min)</td><td>5-10 min</td><td>NA</td><td>RBC esterase</td><td>VT</td><td>Severe sinus bradycardia/severe sinus node disease/ AV conduction disturbances without pacemaker, Decompensated</td><td>Heart rate, blood pressure</td><td>Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>Bolus dose: 0.15 mg/kg over 10 min, 160 mg/24 h</td><td>3-6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs, LQT</td><td>heart failure, Prinzmetal&#x27;s angina, asthma/chronic</td><td></td><td></td></tr><tr><td>Metoprolol</td><td>β1-receptor</td><td>Bolus dose: 2-5 mg every 5 min, up to 3 doses in 15 min</td><td>Tartarate: 3-4 hSuccinate: 3-7 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td><td>obstructive airway disease, myasthenia gravis</td><td></td><td></td></tr><tr><td>Class III</td><td>Amiodarone</td><td>\\( I_{Na}, I_{Ca}, I_{Kr}, I_{K1}, I_{KS}, I_{TO}, \\alpha, \\beta \\)</td><td>Loading dose: 5 mg/kg in 20 min to 2 h, 2-3 times in 24 h and then 600-1200 mg/ 24 h 8-10 days</td><td>4-14 weeks</td><td>1-2.5 μg/mL</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Concomitant digoxin administration, concomitant warfarin administration</td><td>Heart rate, blood pressure</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td></tr><tr><td>Beta agonist</td><td>Isoproterenol</td><td>β1 and β2</td><td>0.5-10 μg/min</td><td>2.5-5 min</td><td>NA</td><td>Hepatic and pulmonary</td><td>IVFTdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td><td>Coronary artery disease, myocardial ischaemia convulsions, renal disease, hyperthyroidism</td><td>Heart rate, blood pressure, ECG for ST-elevation</td><td>Tachycardia, hypertension, angina, tremors</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.85,
+        0.081,
+        0.904,
+        0.925
+      ],
+      "content": "AF, atrial fibrillation; BB, beta-blocker; BrS, Brugada syndrome; CABG, coronary artery bypass grafting; DFT, defibrillation threshold testing; ECG, electrocardiogram; ES, electrical storm; IVF, idiopathic ventricular fibrillation; LVEF, left ventricular ejection fraction; LQT, long QT; MI, myocardial infarction; NA, not applicable; PCI, percutaneous coronary intervention; PVC, premature ventricular complex; QTc, corrected QT; RBC, red blood cell; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VA, ventricular arrhythmia; VT, ventricular tachycardia.",
+      "type": "table_footnote"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.958,
+        0.226,
+        0.975,
+        0.772
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

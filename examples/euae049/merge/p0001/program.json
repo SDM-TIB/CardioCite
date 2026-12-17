@@ -1,0 +1,40 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C9",
+      "text": "<p><sup>1</sup>Medical University of Silesia, Division of Medical Sciences, Department of Cardiology and Electrotherapy, Silesian Center for Heart Diseases, Skłodowskiej-Curie 9, 41-800 Zabrze, Poland; <sup>2</sup>Department of Cardiology, Leiden University Medical Center, Leiden, The Netherlands; <sup>3</sup>The Department of Cardiology, The Heart Centre, Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark; <sup>4</sup>The Department of Forensic Medicine, Copenhagen University Hospital, Rigshospitalet, Copenhagen, Denmark; <sup>5</sup>Cardiology, Angiology, Intensive Care, Städtisches Klinikum Dresden Campus Friedrichstadt, Dresden, Germany; <sup>6</sup>Clinic for Interventional Electrophysiology, Heart Center RHÖN-KLINIKUM Campus Bad Neustadt, Bad Neustadt an der Saale, Germany; <sup>7</sup>Clinic for Electrophysiology, Klinikum Nuernberg, University Hospital of the Paracelsus Medical University, Nuernberg, Germany; <sup>8</sup>Division of Cardiology/Angiology/Intensive Care, EVK Düsseldorf, Teaching Hospital University of Düsseldorf, Düsseldorf, Germany; <sup>9</sup>Department of Cardiology, Amsterdam UMC University of Amsterdam, Amsterdam, the Netherlands; <sup>10</sup>Amsterdam Cardiovascular Sciences, Heart Failure and arrhythmias, Amsterdam, the Netherlands; <sup>11</sup>Arrhythmia Section, Cardiology Department, Hospital Clínic, Universitat de Barcelona, Barcelona, Spain; IDIBAPS, Institut d’Investigació August Pi i Sunyer (IDIBAPS), Barcelona, Spain; Centro de Investigación Biomédica en Red de Enfermedades Cardiovasculares (CIBERCV), Madrid, Spain; <sup>12</sup>Department of Cardiology, Congenital Heart Diseases and Electrotherapy, Silesian Centre for Heart Diseases, Zabrze, Poland; <sup>13</sup>The Davidai Center for Rhythm Disturbances and Pacing, Chaim Sheba Medical Center, Tel Hashomer, Israel; <sup>14</sup>School of Medicine, Faculty of Medical and Health Sciences, Tel Aviv University, Tel Aviv, Israel; <sup>15</sup>Department of Internal Medicine III, Cardiology and Angiology, Medical University of Innsbruck, Innsbruck, Austria; <sup>16</sup>Albert Einstein College of Medicine at Montefiore Hospital, New York, NY, USA; <sup>17</sup>UCLA Cardiac Arrythmia Center, Division of Cardiology, Department of Medicine, University of California, Los Angeles, CA, USA; <sup>18</sup>Case Western Reserve University, Cleveland, OH, USA; <sup>19</sup>The MetroHealth System Campus, Cleveland, OH, USA; <sup>20</sup>Cardiac Electrophysiology, Fundacion CardioInfantil La Cardio, Bogota, Colombia; <sup>21</sup>Department of Cardiology, Westmead Hospital, Westmead Applied Research Centre, University of Sydney, Sydney, Australia; <sup>22</sup>University of Science and Technology Kochi, Kerala, India; <sup>23</sup>Instituto Brasilia de Arritmias-Hospital do Coração do Brasil-Rede Dor São Luiz, Brasilia, Brazil; <sup>24</sup>German Heart Center of the Charite, Berlin, Germany; <sup>25</sup>Department of Cardiology, IKEM, Prague, Czech Republic; <sup>26</sup>Department of Electrophysiology, Great Metropolitan Hospital Niguarda, Milan, Italy; <sup>27</sup>Cardoilogy Department, Mitera General Hospital, Hygeia Group, Athens, Greece; <sup>28</sup>Arrhythmia and Robotic EP Unit, Hospital Universitario La Paz, Madrid, Spain; <sup>29</sup>Department of Cardiovascular Medicine, Kyorin University Hospital, Tokyo, Japan; <sup>30</sup>Department of Cardiology, University Hospital Nancy, Vandoeuvre les Nancy, France; <sup>31</sup>Division of Cardiology, Cardiovascular Clinical Research, Banner Heart Institute, The University of</p>"
+    },
+    {
+      "id": "M19",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "M6",
+    "M8",
+    "M9",
+    "M10",
+    "M11",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "M19"
+  ],
+  "printed_page": null,
+  "section_path": [
+    "Management of patients with an electrical storm or clustered ventricular arrhythmias: a clinical consensus statement of the European Heart Rhythm Association of the ESC—endorsed by the Asia-Pacific Heart Rhythm Society, Heart Rhythm Society, and Latin-American Heart Rhythm Society"
+  ],
+  "uncertainties": []
+}

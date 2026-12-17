@@ -1,0 +1,477 @@
+{
+  "effort": "low",
+  "images": [
+    "d6d84b8485f8ead531ad9e1388363c6dd433b0a3be456f644c2219797392c130"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "daeaacf0f7906de1ff820610af04d0197d03894b4d0e1461cb2e5ec2b71671d4",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0028",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        58,
+        28,
+        83,
+        43
+      ],
+      "28"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        818,
+        30,
+        937,
+        44
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "C3",
+      "text",
+      [
+        58,
+        72,
+        482,
+        220
+      ],
+      "<p>and 9%, respectively.<sup>336–338</sup> Ventricular arrhythmia in patients with LVADs are usually well tolerated, especially in those with continuous flow LVAD. However, short-term mortality after an ES has been reported to be high, and recurrent ICD shocks while conscious are of concern.<sup>338–340</sup> Ventricular arrhythmia in LVAD patients can be occasionally due to suction, which may be managed by changing the turbine speed.<sup>341</sup> Mapping studies have demonstrated that the majority of MSVT is not related to apical inflow cannula, but rather to remote intrinsic myocardial scar.<sup>341,342</sup> Anti-arrhythmic drug treatment, sedation, and autonomic modulation to control the ES do not differ between patients without or with LVADs.</p>"
+    ],
+    [
+      "C4",
+      "text",
+      [
+        58,
+        219,
+        482,
+        286
+      ],
+      "<p>Small case series from very experienced groups have reported favourable outcomes after RFCA in highly symptomatic patients with ES or recurrent ICD shocks, usually after the failure of AAD.<sup>341,342</sup> Practical considerations include the following: the lack of pulsatile peripheral flow during vascular access and blood pressure monitoring and</p>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        502,
+        72,
+        939,
+        338
+      ],
+      "<p>approaches are used, and recurrent VT induction is avoided. Patients with severe HF symptoms at rest (NYHA IV) are usually excluded from RCTs evaluating CA or are combined with patients with NYHA Class III. While VT ablation did not reduce mortality in patients with cCAD, it was superior to the escalation of anti-arrhythmic medication in reducing VT recurrences and ES during follow-up.<sup>264</sup> The benefit was consistent across functional Class I through III. In a large international VT ablation registry of 1365 patients, 111 patients in NYHA IV were included.<sup>345</sup> Although there was no significant difference in acute complications, NYHA IV patients required more haemodynamic support and had a higher in-hospital mortality. Patients with advanced HF have a higher risk of acute decompensation during VT ablation, which is associated with high mortality risk.<sup>178</sup> Patients with advanced HF require a multi-disciplinary team to decide on the acute management of the ES and whether they are candidates for MCS (see Section 8.2.6), LVAD (see Section 11.1.) or heart transplantation. Early evaluation for advanced HF management is advised for patients with DCM, LVEF <math>\\leq</math>32%, and early VT recurrence after initial ablation for an ES, considering the high mortality independent from the arrhythmic outcome.<sup>266</sup></p>"
+    ],
+    [
+      "C6",
+      "caption",
+      [
+        67,
+        321,
+        454,
+        351
+      ],
+      "**Advice Table 9** Informing the patient, end-of-life issues, and psychological counselling"
+    ],
+    [
+      "C7",
+      "table",
+      [
+        67,
+        353,
+        466,
+        614
+      ],
+      "<table>\n<thead>\n<tr>\n<th></th>\n<th>Evidence</th>\n<th>Strength</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td colspan=\"3\"><b>Advice TO DO</b></td>\n</tr>\n<tr>\n<td>Provide the patient with detailed information on the procedural aspects, risks, and expected outcomes for shared decision-making, before undertaking CA or any invasive treatment, if possible</td>\n<td>OPN</td>\n<td></td>\n</tr>\n<tr>\n<td>Psychological counselling is advised as a part of the multi-disciplinary care for ES patients<sup>331,335</sup></td>\n<td>OBS</td>\n<td></td>\n</tr>\n<tr>\n<td>In the presence of significant comorbidities, particularly in the case of recurrent ES and intractable, end-stage HF, informed discussion with the patient and family about the options of ICD deactivation should be undertaken</td>\n<td>OPN</td>\n<td></td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C8",
+      "text",
+      [
+        58,
+        654,
+        482,
+        749
+      ],
+      "<p>the potential absence of aortic valve opening, favouring transseptal access. A theoretical risk of catheter entrapment in the LVAD cannula/im-peller and considerable noise interference on surface ECG and mapping from HeartMate 3 should also be taken into account.<sup>343</sup> The mechanical haemodynamic support provided by the LVAD usually allows the advised transfer of patients to specialized centres experienced in the management of patients with LVADs and VA.</p>"
+    ],
+    [
+      "C9",
+      "section_header",
+      [
+        58,
+        767,
+        476,
+        785
+      ],
+      "## 11.2. Patients with advanced heart failure"
+    ],
+    [
+      "C10",
+      "text",
+      [
+        58,
+        785,
+        482,
+        920
+      ],
+      "<p>Patients with advanced HF are at high risk for VA.<sup>344</sup> HF-related recurrent hospitalizations, and mortality. Ventricular arrhythmia and ES can be the consequence of end-stage HF but can also worsen cardiac function. Optimization of HF treatment in close collaboration with the HF specialist and cardiothoracic surgeon is mandatory to identify those who benefit from advanced HF treatment, including LVAD and heart transplantation. Anti-arrhythmic drug treatment is limited because of the negative inotropic effect of almost all AAD. Amiodarone and mexiletine, in selected cases, can be effective. Catheter ablation offers an alternative, particularly if substrate-based</p>"
+    ],
+    [
+      "C11",
+      "section_header",
+      [
+        502,
+        367,
+        814,
+        410
+      ],
+      "## 12. When not to perform interventional treatment"
+    ],
+    [
+      "C12",
+      "text",
+      [
+        502,
+        416,
+        939,
+        523
+      ],
+      "In terminally ill patients or advanced cardiac disease, the type of treatment, the expected procedural success of invasive treatments, and the willingness and goals of care for the patient and family are important to consider. In the presence of significant comorbidities, particularly in the case of recurrent ES, a holistic approach and informed discussion with the patient and family about the options of ICD deactivation and treatments to relieve distress and provide patient comfort are advised."
+    ],
+    [
+      "C13",
+      "text",
+      [
+        502,
+        534,
+        939,
+        920
+      ],
+      "**Conflict of interest:** Radosław Lenarczyk – nothing to declare, Katja Zeppenfeld – nothing to declare, Jacob Tfelt-Hansen – support received by himself or his institution related to this work - John and Birte Meyer Family Foundation, any other financial support: Johnson and Johnson, Microport, Cytokinetics and Leo Pharma, Frank R. Heinzel – nothing to declare, Thomas Deneke speaker honoraria-Biotronik, Abbott, Biosense Webster, voted member German Cardiology Society leadership team, Elena Ene - travel and proctorship honoraria from Johnson&Johnson, Christian Meyer - Abbott: speaker, Biotronik: consultant, Biosense Webster: consultant, Boston Scientific: consultant, speaker, Arthur Wile - Associate editor Heart Rhythm, Chair DSMB LEAP trial (unpaid), Member scientific advisory board ARMO & ThryvTherapeutics (unpaid), Elena Arbelo - Consulting for Bayer and Biosense Webster, Ewa Jędrzejczyk-Patej – nothing to declare, Avi Sabbag – nothing to declare, Markus Stühlinger - speaker honoraria (Biotronik, Medtronic), Luigi Di Biase - consultant for Biosense Webster, Stereotaxis and I-Rhythm, has received speaker honoraria/travel from Biosense Webster, St. Jude Medical (now Abbott), Boston Scientific, Medtronic, Biotronik, Atricare, Baylis and Zoll, Marmar Vasheghi – grants NIH R01HL1706262, NIH R01HL148190, honorarium for educational speaking/courses/seminars from Zoll Inc. Medtronic Inc. and Biosense Webster Inc., minor stock in NeuCures Inc, Ohad Ziv – nothing to declare, William-Fernando Bautista-Vargas – nothing to declare, Saurabh Kumar – nothing to declare, Narayanan Namboodiri – nothing to declare, Benhur Davi Henz – nothing to declare, Jose Montero Cabezas - Shockwave Inc- research funding, Penumbra Inc- speaker fees, Nikolaos Dagres – nothing to declare, Peichl Petr – Astra Zeneca, Promed, Abbott, Medtronic, Biotronik, Biosense Webster:"
+    ],
+    [
+      "C14",
+      "page_footer",
+      [
+        957,
+        224,
+        981,
+        771
+      ],
+      "Downloaded from https://academic.oup.com/eurheart/article/26/4/jeuae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "M1",
+      "page_number",
+      [
+        60,
+        31,
+        81,
+        43
+      ],
+      "28"
+    ],
+    [
+      "M2",
+      "header",
+      [
+        824,
+        31,
+        929,
+        45
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "M3",
+      "text",
+      [
+        57,
+        72,
+        482,
+        219
+      ],
+      "and 9%, respectively. \\( ^{336-338} \\)  Ventricular arrhythmia in patients with LVADs are usually well tolerated, especially in those with continuous flow LVAD. However, short-term mortality after an ES has been reported to be high, and recurrent ICD shocks while conscious are of concern. \\( ^{338-340} \\)  Ventricular arrhythmia in LVAD patients can be occasionally due to suction, which may be managed by changing the turbine speed. \\( ^{341} \\)  Mapping studies have demonstrated that the majority of MSVT is not related to apical inflow cannula, but rather to remote intrinsic myocardial scar. \\( ^{341,342} \\)  Anti-arrhythmic drug treatment, sedation, and autonomic modulation to control the ES do not differ between patients without or with LVADs."
+    ],
+    [
+      "M4",
+      "text",
+      [
+        57,
+        220,
+        482,
+        287
+      ],
+      "Small case series from very experienced groups have reported favourable outcomes after RFCA in highly symptomatic patients with ES or recurrent ICD shocks, usually after the failure of AAD. \\( ^{341,342} \\)  Practical considerations include the following: the lack of pulsatile peripheral flow during vascular access and blood pressure monitoring and"
+    ],
+    [
+      "M5",
+      "table_caption",
+      [
+        68,
+        324,
+        455,
+        352
+      ],
+      "Advice Table 9 Informing the patient, end-of-life issues, and psychological counselling"
+    ],
+    [
+      "M6",
+      "table",
+      [
+        68,
+        359,
+        470,
+        626
+      ],
+      "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Provide the patient with detailed information on the procedural aspects, risks, and expected outcomes for shared decision-making, before undertaking CA or any invasive treatment, if possible</td><td>OPN</td><td></td></tr><tr><td>Psychological counselling is advised as a part of the multi-disciplinary care for ES patients331,335</td><td>OBS</td><td></td></tr><tr><td>In the presence of significant comorbidities, particularly in the case of recurrent ES and intractable, end-stage HF, informed discussion with the patient and family about the options of ICD deactivation should be undertaken</td><td>OPN</td><td></td></tr></table>"
+    ],
+    [
+      "M7",
+      "text",
+      [
+        57,
+        657,
+        482,
+        751
+      ],
+      "the potential absence of aortic valve opening, favouring transseptal access. A theoretical risk of catheter entrapment in the LVAD cannula/impeller and considerable noise interference on surface ECG and mapping from HeartMate 3 should also be taken into account. \\( ^{343} \\)  The mechanical haemodynamic support provided by the LVAD usually allows the advised transfer of patients to specialized centres experienced in the management of patients with LVADs and VA."
+    ],
+    [
+      "M8",
+      "title",
+      [
+        58,
+        770,
+        476,
+        787
+      ],
+      "11.2. Patients with advanced heart failure"
+    ],
+    [
+      "M9",
+      "text",
+      [
+        57,
+        788,
+        482,
+        922
+      ],
+      "Patients with advanced HF are at high risk for VA, \\( ^{344} \\) HF-related recurrent hospitalizations, and mortality. Ventricular arrhythmia and ES can be the consequence of end-stage HF but can also worsen cardiac function. Optimization of HF treatment in close collaboration with the HF specialist and cardiothoracic surgeon is mandatory to identify those who benefit from advanced HF treatment, including LVAD and heart transplantation. Anti-arrhythmic drug treatment is limited because of the negative inotropic effect of almost all AAD. Amiodarone and mexiletine, in selected cases, can be effective. Catheter ablation offers an alternative, particularly if substrate-based"
+    ],
+    [
+      "M10",
+      "text",
+      [
+        503,
+        74,
+        931,
+        340
+      ],
+      "approaches are used, and recurrent VT induction is avoided. Patients with severe HF symptoms at rest (NYHA IV) are usually excluded from RCTs evaluating CA or are combined with patients with NYHA Class III. While VT ablation did not reduce mortality in patients with cCAD, it was superior to the escalation of anti-arrhythmic medication in reducing VT recurrences and ES during follow-up. \\( ^{264} \\)  The benefit was consistent across functional Class I through III. In a large international VT ablation registry of 1365 patients, 111 patients in NYHA IV were included. \\( ^{345} \\)  Although there was no significant difference in acute complications, NYHA IV patients required more haemodynamic support and had a higher in-hospital mortality. Patients with advanced HF have a higher risk of acute decompensation during VT ablation, which is associated with high mortality risk. \\( ^{178} \\)  Patients with advanced HF require a multi-disciplinary team to decide on the acute management of the ES and whether they are candidates for MCS (see Section 8.2.6.), LVAD (see Section 11.1.) or heart transplantation. Early evaluation for advanced HF management is advised for patients with DCM, LVEF ≤32%, and early VT recurrence after initial ablation for an ES, considering the high mortality independent from the arrhythmic outcome. \\( ^{266} \\)"
+    ],
+    [
+      "M11",
+      "title",
+      [
+        505,
+        371,
+        816,
+        410
+      ],
+      "12. When not to perform interventional treatment"
+    ],
+    [
+      "M12",
+      "text",
+      [
+        503,
+        418,
+        931,
+        524
+      ],
+      "In terminally ill patients or advanced cardiac disease, the type of treatment, the expected procedural success of invasive treatments, and the willingness and goals of care for the patient and family are important to consider. In the presence of significant comorbidities, particularly in the case of recurrent ES, a holistic approach and informed discussion with the patient and family about the options of ICD deactivation and treatments to relieve distress and provide patient comfort are advised."
+    ],
+    [
+      "M13",
+      "text",
+      [
+        503,
+        538,
+        931,
+        922
+      ],
+      "Conflict of interest: Radosław Lenarczyk – nothing to declare, Katja Zeppenfeld – nothing to declare, Jacob Tfelt-Hansen – support received by himself or his institution related to this work - John and Birte Meyer Family Foundation, any other financial support: Johnson and Johnson, Microport, Cytokinetics and Leo Pharma, Frank R. Heinzel – nothing to declare, Thomas Deneke speaker honoraria-Biotronik, Abbott, Biosense Webster, voted member German Cardiology Society leadership team, Elena Ene - travel and proctorship honoraria from Johnson&Johnson, Christian Meyer - Abbott: speaker, Biotronik: consultant, Biosense Webster: consultant, Boston Scientific: consultant, speaker, Arthur Wilde - Associate editor Heart Rhythm, Chair DSMB LEAP trial (unpaid), Member scientific advisory board ARMGO & ThryvTherapeutics (unpaid), Elena Arbelo - Consulting for Bayer and Biosense Webster, Ewa Jędrzejczyk-Patej – nothing to declare, Avi Sabbag – nothing to declare, Markus Stühlinger - speaker honoraria (Biotronik, Medtronic), Luigi di Biase - consultant for Biosense Webster, Stereoataxis and I-Rhythm, has received speaker honoraria/travel from Biosense Webster, St. Jude Medical (now Abbott), Boston Scientific, Medtronic, Biotronik, Atricure, Baylis and Zoll, Marmar Vaseghi – grants NIH R01HL1706262, NIH R01HL148190, honorarium for educational speaking/courses/seminars from Zoll Inc. Medtronic Inc. and Biosense Webster Inc., minor stock in NeuCures Inc, Ohad Ziv – nothing to declare, William-Fernando Bautista-Vargas – nothing to declare, Saurabh Kumar – nothing to declare, Narayanan Namboodiri – nothing to declare, Benhur Davi Henz – nothing to declare, Jose Montero Cabezas - Shockwave Inc- research funding, Penumbra Inc- speaker fees, Nikolaos Dagres – nothing to declare, Peichl Petr – Astra Zeneca, Promed, Abbott, Medtronic, Biotronik, Biosense Webster:"
+    ],
+    [
+      "M14",
+      "aside_text",
+      [
+        955,
+        225,
+        976,
+        773
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "number",
+      [
+        60,
+        31,
+        84,
+        44
+      ],
+      "28"
+    ],
+    [
+      "P2",
+      "header",
+      [
+        823,
+        31,
+        930,
+        46
+      ],
+      "R. Lenarczyk et al."
+    ],
+    [
+      "P3",
+      "text",
+      [
+        56,
+        74,
+        484,
+        220
+      ],
+      "and 9%, respectively.\\(^{336-338}\\) Ventricular arrhythmia in patients with LVADs are usually well tolerated, especially in those with continuous flow LVAD. However, short-term mortality after an ES has been reported to be high, and recurrent ICD shocks while conscious are of concern.\\(^{338-340}\\) Ventricular arrhythmia in LVAD patients can be occasionally due to suction, which may be managed by changing the turbine speed.\\(^{341}\\) Mapping studies have demonstrated that the majority of MSVT is not related to apical inflow cannula, but rather to remote intrinsic myocardial scar.\\(^{341,342}\\) Anti-arrhythmic drug treatment, sedation, and autonomic modulation to control the ES do not differ between patients without or with LVADs."
+    ],
+    [
+      "P4",
+      "text",
+      [
+        57,
+        220,
+        484,
+        289
+      ],
+      "Small case series from very experienced groups have reported favourable outcomes after RFCA in highly symptomatic patients with ES or recurrent ICD shocks, usually after the failure of AAD.\\(^{341,342}\\) Practical considerations include the following: the lack of pulsatile peripheral flow during vascular access and blood pressure monitoring and"
+    ],
+    [
+      "P5",
+      "figure_title",
+      [
+        67,
+        324,
+        458,
+        353
+      ],
+      "Advice Table 9 Informing the patient, end-of-life issues, and psychological counselling"
+    ],
+    [
+      "P6",
+      "table",
+      [
+        71,
+        357,
+        463,
+        620
+      ],
+      "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td>Advice TO DO</td><td></td><td></td></tr><tr><td>Provide the patient with detailed information on the procedural aspects, risks, and expected outcomes for shared decision-making, before undertaking CA or any invasive treatment, if possible</td><td>OPN</td><td></td></tr><tr><td>Psychological counselling is advised as a part of the multi-disciplinary care for ES patients\\(^{{331,335}}\\)</td><td>OBS</td><td></td></tr><tr><td>In the presence of significant comorbidities, particularly in the case of recurrent ES and intractable, end-stage HF, informed discussion with the patient and family about the options of ICD deactivation should be undertaken</td><td>OPN</td><td></td></tr></table>"
+    ],
+    [
+      "P7",
+      "text",
+      [
+        57,
+        658,
+        484,
+        752
+      ],
+      "the potential absence of aortic valve opening, favouring transseptal access. A theoretical risk of catheter entrapment in the LVAD cannula/impeller and considerable noise interference on surface ECG and mapping from HeartMate 3 should also be taken into account.\\(^{343}\\) The mechanical haemodynamic support provided by the LVAD usually allows the advised transfer of patients to specialized centres experienced in the management of patients with LVADs and VA."
+    ],
+    [
+      "P8",
+      "paragraph_title",
+      [
+        59,
+        771,
+        477,
+        787
+      ],
+      "11.2. Patients with advanced heart failure"
+    ],
+    [
+      "P9",
+      "text",
+      [
+        56,
+        789,
+        483,
+        923
+      ],
+      "Patients with advanced HF are at high risk for VA, \\(^{344}\\) HF-related recurrent hospitalizations, and mortality. Ventricular arrhythmia and ES can be the consequence of end-stage HF but can also worsen cardiac function. Optimization of HF treatment in close collaboration with the HF specialist and cardiothoracic surgeon is mandatory to identify those who benefit from advanced HF treatment, including LVAD and heart transplantation. Anti-arrhythmic drug treatment is limited because of the negative inotropic effect of almost all AAD. Amiodarone and mexiletine, in selected cases, can be effective. Catheter ablation offers an alternative, particularly if substrate-based"
+    ],
+    [
+      "P10",
+      "text",
+      [
+        505,
+        74,
+        932,
+        341
+      ],
+      "approaches are used, and recurrent VT induction is avoided. Patients with severe HF symptoms at rest (NYHA IV) are usually excluded from RCTs evaluating CA or are combined with patients with NYHA Class III. While VT ablation did not reduce mortality in patients with cCAD, it was superior to the escalation of anti-arrhythmic medication in reducing VT recurrences and ES during follow-up.²⁶⁴ The benefit was consistent across functional Class I through III. In a large international VT ablation registry of 1365 patients, 111 patients in NYHA IV were included.³⁴⁵ Although there was no significant difference in acute complications, NYHA IV patients required more haemodynamic support and had a higher in-hospital mortality. Patients with advanced HF have a higher risk of acute decompensation during VT ablation, which is associated with high mortality risk.¹⁷⁸ Patients with advanced HF require a multi-disciplinary team to decide on the acute management of the ES and whether they are candidates for MCS (see Section 8.2.6.), LVAD (see Section 11.1.) or heart transplantation. Early evaluation for advanced HF management is advised for patients with DCM, LVEF ≤32%, and early VT recurrence after initial ablation for an ES, considering the high mortality independent from the arrhythmic outcome.²⁶⁶"
+    ],
+    [
+      "P11",
+      "paragraph_title",
+      [
+        505,
+        371,
+        815,
+        412
+      ],
+      "12. When not to perform interventional treatment"
+    ],
+    [
+      "P12",
+      "text",
+      [
+        505,
+        419,
+        932,
+        526
+      ],
+      "In terminally ill patients or advanced cardiac disease, the type of treatment, the expected procedural success of invasive treatments, and the willingness and goals of care for the patient and family are important to consider. In the presence of significant comorbidities, particularly in the case of recurrent ES, a holistic approach and informed discussion with the patient and family about the options of ICD deactivation and treatments to relieve distress and provide patient comfort are advised."
+    ],
+    [
+      "P13",
+      "text",
+      [
+        505,
+        538,
+        933,
+        924
+      ],
+      "Conflict of interest: Radosław Lenarczyk – nothing to declare, Katja Zeppenfeld – nothing to declare, Jacob Tfelt-Hansen – support received by himself or his institution related to this work - John and Birte Meyer Family Foundation, any other financial support: Johnson and Johnson, Microport, Cytokinetics and Leo Pharma, Frank R. Heinzel – nothing to declare, Thomas Deneke speaker honoraria Biotronik, Abbott, Biosense Webster, voted member German Cardiology Society leadership team, Elena Ene - travel and proctorship honoraria from Johnson & Johnson, Christian Meyer - Abbott: speaker, Biotronik: consultant, Biosense Webster: consultant, Boston Scientific: consultant, speaker, Arthur Wilde - Associate editor Heart Rhythm, Chair DSMB LEAP trial (unpaid), Member scientific advisory board ARMGO & ThryvTherapeutics (unpaid), Elena Arbelo - Consulting for Bayer and Biosense Webster, Ewa Jędrzejczyk-Patej – nothing to declare, Avi Sabbag – nothing to declare, Markus Stühlinger - speaker honoraria (Biotronik, Medtronic), Luigi di Biase - consultant for Biosense Webster, Stereotaxis and I-Rhythm, has received speaker honoraria/travel from Biosense Webster, St. Jude Medical (now Abbott), Boston Scientific, Medtronic, Biotronik, Atricure, Baylis and Zoll, Marmar Vaseghi - grants NIH R01HL1706262, NIH R01HL148190, honorarium for educational speaking/courses/seminars from Zoll Inc. Medtronic Inc. and Biosense Webster Inc., minor stock in NeuCures Inc, Ohad Ziv – nothing to declare, William-Fernando Bautista-Vargas – nothing to declare, Saurabh Kumar - nothing to declare, Narayanan Namboodiri - nothing to declare, Benhur Davi Henz - nothing to declare, Jose Montero Cabezas - Shockwave Inc - research funding, Penumbra Inc. speaker fees, Nikolaos Dagres - nothing to declare, Peichl Petr - Astra Zeneca, Promed, Abbott, Medtronic, Biotronik, Biosense Webster:"
+    ],
+    [
+      "P14",
+      "aside_text",
+      [
+        956,
+        225,
+        975,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ]
+  ]
+}

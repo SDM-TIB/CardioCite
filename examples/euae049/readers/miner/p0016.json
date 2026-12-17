@@ -1,0 +1,68 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0016",
+  "image_sha256": "37b2bc655288298fe7eb2f844f65709a4e1756b080e90bddbdbd6cdfc1fa320f",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.062,
+        0.031,
+        0.081,
+        0.042
+      ],
+      "content": "16",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.825,
+        0.032,
+        0.929,
+        0.045
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.076,
+        0.616,
+        0.095,
+        0.924
+      ],
+      "content": "Table 8 Pharmacotherapy for acute treatment of patients with ES",
+      "type": "table_caption"
+    },
+    {
+      "angle": 270,
+      "bbox": [
+        0.105,
+        0.082,
+        0.926,
+        0.924
+      ],
+      "content": "<table><tr><td colspan=\"11\">Acute treatment</td></tr><tr><td>Vaughan Williams Class</td><td>Drug</td><td>Channels affected</td><td>Dose (i.v.)</td><td></td><td colspan=\"2\">Pharmacokinetics</td><td>Specific use</td><td>Caution</td><td>Monitoring</td><td>Adverse effects</td></tr><tr><td rowspan=\"5\">Class I</td><td rowspan=\"2\">Quinidine</td><td rowspan=\"2\">\\( {I}_{\\mathrm{{Na}}},{I}_{\\mathrm{{Kr}}},{I}_{\\mathrm{{To}}},M,\\alpha \\)</td><td rowspan=\"2\">Loading dose: 800 mg/50 mL Maintenance intravenous: 50 μg/min</td><td>Half-life</td><td>Desired plasma concentration</td><td>Metabolism</td><td></td><td></td><td></td><td></td></tr><tr><td>6-8 h</td><td>1.5-3.5 μg/mL</td><td>Hepatic</td><td>VT, VF, ES after MI, PCI, CABG, BrS, SQT syndrome IVF</td><td>Severe bradycardia and/ or high-degree AV block in the absence of a pacemaker, myasthenia gravis, decompensated heart failure</td><td>ECG (QRS duration and QT interval), heart rate, platelet count</td><td>QTc prolongation, TdP, QRS prolongation, increase in defibrillation threshold, hypotension, bradycardia, heart failure exacerbation, diarrhoea, immune thrombocytopenia</td></tr><tr><td>Procainamide</td><td>\\( {I}_{\\mathrm{{Na}}},{I}_{\\mathrm{{Kr}}} \\) ganglionic block</td><td>100 mg bolus, can be repeated after 5 min if no effect, alternatively 10-17 mg/kg administered at a rate of 20-50 mg/ min, max 500- 750 mg (max 50 mg/min) and then 2-6 mg/min</td><td>3-4 h</td><td>4-12 μg/mL</td><td>Hepatic and renal</td><td>VT, pre-excited AF</td><td>Severe sinus node disease, severe AV conduction disturbance, previous myocardial infarction, reduced LVEF, hypotension, BrS, myasthenia gravis</td><td>ECG (QRS duration and QT interval), blood pressure</td><td>Rash, myalgia, vasculitis, agranulocytosis, hypotension, bradycardia, QT prolongation</td></tr><tr><td>Lidocaine</td><td>\\( {I}_{\\mathrm{{Na}}} \\)</td><td>50-200 mg bolus and then 2-4 mg/min (25-50 μg/kg/min)</td><td>7-30 min</td><td>2-6 μg/mL</td><td>Hepatic</td><td>Ischaemic VT/VF</td><td>Severe sinus node/AV heart block in the absence of pacemaker, cardiogenic shock, hypersensitivity to lidocaine or amide-type local anaesthetist</td><td>ECG (PR interval and QRS duration), temperature</td><td>Hypotension, confusion, tremors, methemoglobinaemia, malignant hyperthermia, anaphylactoid reactions</td></tr><tr><td>Mexiletine</td><td>\\( {I}_{\\mathrm{{Na}}} \\)</td><td>Intravenous: not recommended Loading dose: 400 mg initially followed by 600 mg in the first 24 h Maintenance dose: 600-1200 mg</td><td>10-14 h</td><td>0.6-1.7 mg/mL</td><td>Hepatic</td><td>VT/VF, LQT3 LQT2</td><td>Cardiogenic shock, pre-existing sinus node disease, or second/third-degree AV block without pacemaker, hypotension, history of seizures</td><td>ECG (QT interval), hepatic function</td><td>Ataxia, tremors, hypotension, angina</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.958,
+        0.226,
+        0.975,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

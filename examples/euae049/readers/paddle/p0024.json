@@ -1,0 +1,73 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0024",
+  "image_sha256": "5b1e967164a44d9e36745571eb58434f489f5f4704ea5fa4067cf0bccc133509",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        65,
+        45,
+        92,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.75037,
+      "text": "24",
+      "type": "number"
+    },
+    {
+      "box": [
+        906,
+        46,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.83918,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        129,
+        878,
+        156,
+        1356
+      ],
+      "finish": "stop",
+      "score": 0.49914,
+      "text": "Table 11 Pharmacotherapy for chronic treatment of patients with ES",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        168,
+        122,
+        944,
+        1358
+      ],
+      "finish": "stop",
+      "score": 0.92334,
+      "text": "<fcel>Chronic treatment<lcel><lcel><lcel><lcel><lcel><lcel><lcel><lcel><lcel><nl><fcel>Vaughan Williams class<fcel>Drug<fcel>Channels effected<fcel>Dose (p.o.)<fcel>Half-life<fcel>Metabolism<fcel>Specific use<fcel>Adverse effect<fcel>Monitoring<fcel>Counter indications/warnings<nl><fcel>Class I<fcel>Quinidine<fcel>\\(I_{N1a}\\), \\(I_{kr}\\), \\(I_{to}\\), M, \\(\\alpha\\)<fcel>600–1600 mg\\nLoading dose: start 200 mg\\nevery 3 h until effect,\\nmaximum 3 g in first 24 h<fcel>6–8 h<fcel>Hepatic<fcel>VT, VF, IVF, BrS, SQT<fcel>QTc prolongation, TdP, QRS prolongation, increases DFT, hypotension, bradycardia\\nHF exacerbation, diarrhoea, immune thrombocytopenia<fcel>ECG (QRS duration and QT interval), heart rate, platelet count<fcel>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, myasthenia gravis\\nUse with caution in HF<nl><ucel><fcel>Procainamide<fcel>\\(I_{N1a}\\), \\(I_{kr}\\) ganglionic block<fcel>500–1250 mg q6 h<fcel>3–4 h<fcel>Hepatic and renal<fcel>VT, pre-excited AF<fcel>QTc prolongation, TdP, QRS prolongation, increases DFT, lupus-like syndrome, bone marrow aplasia<fcel>ECG (QRS duration and QT interval), blood pressure<fcel>Myasthenia gravis\\nUse with caution in HF<nl><ucel><fcel>Disopyramide<fcel>\\(I_{N1a}\\), \\(I_{kr}\\), M<fcel>250–750 mg<fcel>4–10 h<fcel>Hepatic<fcel>VT, PVCs<fcel>Negative inotrope, QRS prolongation, AV block, pro-arrhythmia (atrial flutter, monomorphic VT, TdP), anticholinergic effects<fcel>Heart rate, blood pressure, ECG (QRS duration, QT interval)<fcel>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, decompensated HF, congenital QT prolongation, myasthenia gravis<nl><ucel><fcel>Mexiletine<fcel>\\(I_{N1a}\\)<fcel>600–1200 mg\\nLoading dose: 400 mg initially followed by 600 mg in the first 24 h<fcel>10–14 h<fcel>Hepatic<fcel>VT/VF, LQTS3 LQT2<fcel>Tremor, nausea, paresthesia, numbness<fcel>ECG (QT interval), hepatic function<fcel>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BsS, myasthenia gravis<nl><ucel><fcel>Flecainide<fcel>\\(I_{N1a}\\)<fcel>200–400 mg<fcel>12–27 h<fcel>Hepatic<fcel>VT, PVCs, CPVT<fcel>QRS prolongation, negative inotrope, AV block, sinus bradycardia, pro-arrhythmia (atrial flutter, monomorphic VT, occasional TdP), increase pacing threshold<fcel>Heart rate, blood pressure, ECG (QRS duration, QT interval)<fcel>Severe bradycardia and/or high-degree AV block and/or severe intraventricular conduction delay in the absence of a pacemaker, ischaemia, SHD, BsS, myasthenia gravis<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        1053,
+        327,
+        1073,
+        1135
+      ],
+      "finish": "stop",
+      "score": 0.45317,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

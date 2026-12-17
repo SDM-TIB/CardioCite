@@ -1,0 +1,197 @@
+{
+  "base": "C",
+  "changes": 8,
+  "content_md": "4\n\nR. Lenarczyk et al.\n\n**Table 2** Strength of advice and strength of evidence\n\n<table><thead><tr><th>Strength of advice</th><th>Symbol</th></tr></thead><tbody><tr><td>Clinical advice, based on robust published evidence</td><td>▂▄▆█</td></tr><tr><td>Clinical advice, based on consensus of the writing group</td><td>▂▄▆█</td></tr><tr><td>May be appropriate, based on published evidence</td><td>▂▄▆█</td></tr><tr><td>May be appropriate, based on consensus of the writing group</td><td>▂▄▆█</td></tr><tr><td>Areas of uncertainty</td><td>▂▄▆█</td></tr><tr><th>Strength of evidence</th><th>Abbreviation</th></tr><tr><td>Meta-analysis of RCTs</td><td>META</td></tr><tr><td>RCT</td><td>RCT</td></tr><tr><td>Observational studies</td><td>OBS</td></tr><tr><td>Expert opinion</td><td>OPN</td></tr></tbody></table>\n\nMETA: evidence from >1 high-quality RCT or >1 meta-analyses of high-quality RCTs. RCT: evidence from 1 high-quality RCT, >1 moderate-quality RCTs, or meta-analyses of moderate-quality RCTs. OBS: observational or registries studies or meta-analyses of such studies. OPN: randomized, non-randomized, observational studies, or registries with limitations of design or execution. Meta-analyses of such studies. Physiological or mechanistic studies in human subjects. Consensus of expert opinion based on clinical experience. Case series.\nRCT, randomized clinical trial.\n\n<p>who have received an ICD for secondary prevention of SCD. The average time after device implantation to ES is 4–9 months.<sup>7,11,12</sup> The incidence of ES is lower in patients who undergo ICD implantation for primary</p>\n\n<p>prevention of SCD and is estimated to be 4–7%, 18–24 months after ICD implantation.<sup>8–10,12</sup> The reported incidence of clustered VA was 26% during 40 months in ICD recipients for primary or secondary SCD prevention.<sup>2</sup></p>\n\n<p>The incidence of ES is not significantly different in primary prevention ICD recipients with chronic coronary artery disease (cCAD) or non-ischaemic cardiomyopathy (NICM) during long-term follow-up (5.8 vs. 6.9%, respectively, within 50.9 ± 33.9 months after implantation).<sup>10,13,14</sup> Cardiac resynchronization therapy (CRT) may influence the occurrence of ES. In a retrospective observational study of a mixed cohort of patients with cCAD and NICM, patients with CRT-defibrillator had a lower ES incidence compared with propensity-matched ICD recipients. However, in some patients with CRT, left ventricular (LV) pacing may cause ES and should be disabled in such cases. Nevertheless, CRT-responders had lower ES rates,<sup>12</sup> which may be explained by the association between higher LV ejection fraction (LVEF) and lower risk of ES.<sup>15</sup> With the growing number of patients with ICDs, the number of patients requiring ES management is likely to increase.</p>\n\n<p>Data on ES in patients with PED are scarce and based on case reports or small series. Though ES incidence among PED patients seems to be low, increasing ICD use and improved survival are likely to also increase the rate of ES in this group.<sup>16</sup> In patients with catecholaminergic PVT (CPVT), ICD shocks are sometimes ineffective and may trigger ES.<sup>17</sup> Clustered VA and ES, according to the definition above, are more common in patients with known SHD and ICDs, but occasionally, ES may be the first manifestation of a previously not known cardiac disease.</p>\n\n<p>Electrical storm is associated with high morbidity and mortality, particularly in the presence of additional factors (including amiodarone use, chronic kidney disease, and LVEF &lt; 35%).<sup>18–22</sup> Electrical storm was associated with a 2.5-fold higher risk of all-cause mortality compared with patients with sporadic episodes of VT and a 3.3-fold higher risk compared with patients without sustained VAs during follow-up.<sup>13</sup> In a mixed cohort (cCAD and NICM) of ICD recipients, those who were admitted with an ES had a 4.8-fold higher risk of re-hospitalization and a 1.8-fold higher risk of major adverse cardiac events [defined as a composite of acute myocardial infarction (AMI), target vessel</p>\n\n**Table 3** Definitions for VA subtypes\n\n<table><thead><tr><th colspan=\"2\">Definitions of VA</th></tr></thead><tbody><tr><td>Incessant VT</td><td>Continuous sustained VT that recurs promptly despite repeated intervention for termination over several hours</td></tr><tr><td>Sustained VT</td><td>VT for at least 30 s or which requires an acute intervention for termination</td></tr><tr><td>Non-sustained VT</td><td>Run of consecutive ventricular beats persisting for at least 3 beats to &lt;30 s duration</td></tr><tr><td>Monomorphic VT</td><td>VT with the same QRS morphology from beat to beat</td></tr><tr><td>PVT</td><td>VT showing an abrupt morphological change of the 12-lead ECG VT morphology during an ongoing VT episode</td></tr><tr><td>Bidirectional VT</td><td>VT with beat-to-beat alternation of the frontal QRS axis</td></tr><tr><td>PVT</td><td>VT with continually changing QRS morphology</td></tr><tr><td>TdP</td><td>Subtype of a PVT in the context of QT prolongation, with continually changing QRS complexes that appear to spiral around the baseline of the ECG lead in a sinusoidal pattern</td></tr><tr><td>Short coupled ventricular complexes</td><td>A PVC that interrupts the T-wave of the preceding conducted beat</td></tr><tr><td>VF</td><td>A chaotic rhythm with undulations that are irregular in timing and morphology, without discrete QRS complexes on the surface ECG</td></tr><tr><td>ES</td><td>Three or more episodes of sustained VA occurring within 24 h, separated by at least 5 min, each requiring termination by an intervention</td></tr><tr><td>Clustered VAs</td><td>Two or more sustained VA events within 3 months</td></tr></tbody></table>\n\nECG, electrocardiogram; ES, electrical storm; PVC, premature ventricular complex; TdP, torsade de pointes; VA, ventricular arrhythmia; VF, ventricular fibrillation; VT, ventricular tachycardia.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "f18aaf34cea2801e88bd91d2eaf34194a2c630e9a5f7de8a0854e6ef64d14ecd",
+  "inputs": {
+    "chandra": "a921c763e1b95faf1852f3f0cf0c64a92a1512f19819882681089e5f326f6d63",
+    "miner": "445f671a37ac4f909315cc1a5bd27bc4abd34506000f3a1f98ddb437ff3ed59d",
+    "paddle": "8fb066d5a4b44a5f54064096aa504c1a261013660977902cd0095f7de094d97a"
+  },
+  "layout_json": [
+    {
+      "box": [
+        68,
+        47,
+        78,
+        66
+      ],
+      "edited": true,
+      "id": "C1",
+      "text": "4",
+      "type": "header"
+    },
+    {
+      "box": [
+        910,
+        50,
+        1022,
+        65
+      ],
+      "edited": true,
+      "id": "C2",
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        73,
+        117,
+        437,
+        139
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "**Table 2** Strength of advice and strength of evidence",
+      "type": "caption"
+    },
+    {
+      "box": [
+        79,
+        154,
+        517,
+        566
+      ],
+      "edited": true,
+      "id": "C4",
+      "text": "<table><thead><tr><th>Strength of advice</th><th>Symbol</th></tr></thead><tbody><tr><td>Clinical advice, based on robust published evidence</td><td>▂▄▆█</td></tr><tr><td>Clinical advice, based on consensus of the writing group</td><td>▂▄▆█</td></tr><tr><td>May be appropriate, based on published evidence</td><td>▂▄▆█</td></tr><tr><td>May be appropriate, based on consensus of the writing group</td><td>▂▄▆█</td></tr><tr><td>Areas of uncertainty</td><td>▂▄▆█</td></tr><tr><th>Strength of evidence</th><th>Abbreviation</th></tr><tr><td>Meta-analysis of RCTs</td><td>META</td></tr><tr><td>RCT</td><td>RCT</td></tr><tr><td>Observational studies</td><td>OBS</td></tr><tr><td>Expert opinion</td><td>OPN</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        73,
+        575,
+        521,
+        710
+      ],
+      "edited": true,
+      "id": "M5",
+      "text": "META: evidence from >1 high-quality RCT or >1 meta-analyses of high-quality RCTs. RCT: evidence from 1 high-quality RCT, >1 moderate-quality RCTs, or meta-analyses of moderate-quality RCTs. OBS: observational or registries studies or meta-analyses of such studies. OPN: randomized, non-randomized, observational studies, or registries with limitations of design or execution. Meta-analyses of such studies. Physiological or mechanistic studies in human subjects. Consensus of expert opinion based on clinical experience. Case series.\nRCT, randomized clinical trial.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        62,
+        745,
+        530,
+        805
+      ],
+      "edited": false,
+      "id": "C6",
+      "text": "<p>who have received an ICD for secondary prevention of SCD. The average time after device implantation to ES is 4–9 months.<sup>7,11,12</sup> The incidence of ES is lower in patients who undergo ICD implantation for primary</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        104,
+        1023,
+        185
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "<p>prevention of SCD and is estimated to be 4–7%, 18–24 months after ICD implantation.<sup>8–10,12</sup> The reported incidence of clustered VA was 26% during 40 months in ICD recipients for primary or secondary SCD prevention.<sup>2</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        183,
+        1023,
+        456
+      ],
+      "edited": true,
+      "id": "C8",
+      "text": "<p>The incidence of ES is not significantly different in primary prevention ICD recipients with chronic coronary artery disease (cCAD) or non-ischaemic cardiomyopathy (NICM) during long-term follow-up (5.8 vs. 6.9%, respectively, within 50.9 ± 33.9 months after implantation).<sup>10,13,14</sup> Cardiac resynchronization therapy (CRT) may influence the occurrence of ES. In a retrospective observational study of a mixed cohort of patients with cCAD and NICM, patients with CRT-defibrillator had a lower ES incidence compared with propensity-matched ICD recipients. However, in some patients with CRT, left ventricular (LV) pacing may cause ES and should be disabled in such cases. Nevertheless, CRT-responders had lower ES rates,<sup>12</sup> which may be explained by the association between higher LV ejection fraction (LVEF) and lower risk of ES.<sup>15</sup> With the growing number of patients with ICDs, the number of patients requiring ES management is likely to increase.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        453,
+        1023,
+        611
+      ],
+      "edited": false,
+      "id": "C9",
+      "text": "<p>Data on ES in patients with PED are scarce and based on case reports or small series. Though ES incidence among PED patients seems to be low, increasing ICD use and improved survival are likely to also increase the rate of ES in this group.<sup>16</sup> In patients with catecholaminergic PVT (CPVT), ICD shocks are sometimes ineffective and may trigger ES.<sup>17</sup> Clustered VA and ES, according to the definition above, are more common in patients with known SHD and ICDs, but occasionally, ES may be the first manifestation of a previously not known cardiac disease.</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        556,
+        608,
+        1023,
+        805
+      ],
+      "edited": false,
+      "id": "C10",
+      "text": "<p>Electrical storm is associated with high morbidity and mortality, particularly in the presence of additional factors (including amiodarone use, chronic kidney disease, and LVEF &lt; 35%).<sup>18–22</sup> Electrical storm was associated with a 2.5-fold higher risk of all-cause mortality compared with patients with sporadic episodes of VT and a 3.3-fold higher risk compared with patients without sustained VAs during follow-up.<sup>13</sup> In a mixed cohort (cCAD and NICM) of ICD recipients, those who were admitted with an ES had a 4.8-fold higher risk of re-hospitalization and a 1.8-fold higher risk of major adverse cardiac events [defined as a composite of acute myocardial infarction (AMI), target vessel</p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        73,
+        849,
+        333,
+        874
+      ],
+      "edited": false,
+      "id": "C11",
+      "text": "**Table 3** Definitions for VA subtypes",
+      "type": "caption"
+    },
+    {
+      "box": [
+        79,
+        887,
+        1011,
+        1312
+      ],
+      "edited": true,
+      "id": "C12",
+      "text": "<table><thead><tr><th colspan=\"2\">Definitions of VA</th></tr></thead><tbody><tr><td>Incessant VT</td><td>Continuous sustained VT that recurs promptly despite repeated intervention for termination over several hours</td></tr><tr><td>Sustained VT</td><td>VT for at least 30 s or which requires an acute intervention for termination</td></tr><tr><td>Non-sustained VT</td><td>Run of consecutive ventricular beats persisting for at least 3 beats to &lt;30 s duration</td></tr><tr><td>Monomorphic VT</td><td>VT with the same QRS morphology from beat to beat</td></tr><tr><td>PVT</td><td>VT showing an abrupt morphological change of the 12-lead ECG VT morphology during an ongoing VT episode</td></tr><tr><td>Bidirectional VT</td><td>VT with beat-to-beat alternation of the frontal QRS axis</td></tr><tr><td>PVT</td><td>VT with continually changing QRS morphology</td></tr><tr><td>TdP</td><td>Subtype of a PVT in the context of QT prolongation, with continually changing QRS complexes that appear to spiral around the baseline of the ECG lead in a sinusoidal pattern</td></tr><tr><td>Short coupled ventricular complexes</td><td>A PVC that interrupts the T-wave of the preceding conducted beat</td></tr><tr><td>VF</td><td>A chaotic rhythm with undulations that are irregular in timing and morphology, without discrete QRS complexes on the surface ECG</td></tr><tr><td>ES</td><td>Three or more episodes of sustained VA occurring within 24 h, separated by at least 5 min, each requiring termination by an intervention</td></tr><tr><td>Clustered VAs</td><td>Two or more sustained VA events within 3 months</td></tr></tbody></table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        73,
+        1321,
+        1013,
+        1356
+      ],
+      "edited": true,
+      "id": "M13",
+      "text": "ECG, electrocardiogram; ES, electrical storm; PVC, premature ventricular complex; TdP, torsade de pointes; VA, ventricular arrhythmia; VF, ventricular fibrillation; VT, ventricular tachycardia.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        1052,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M14",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "00184e7b29f7b3b5988ba2b8bf55974578ee99d8492ad2f32f58456e474d8124",
+  "printed_page": "4",
+  "raw_sha256": "32ce988b6d403bf9941e43ed14a4a4b45dc29643281c21a14eaf8612a90b8f45",
+  "repaired": false,
+  "section_path": [],
+  "source_ocr_sha256": "a22e584974481350e265ab33f2b16cd64e14534cb3c7f0a382212b61feb40547",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:39:18+00:00",
+  "word_count": 798,
+  "words_sha256": "a6795305c7633768b94aed3213daf5dc476313b2042c57b968e8b18c15d1d21b",
+  "zoom": null
+}

@@ -1,0 +1,9 @@
+# CPU replay and notebook interface, Python 3.12
+jupyterlab>=4.3,<5
+ipykernel>=6,<8
+numpy>=2,<3
+beautifulsoup4==4.15.0
+markdownify==1.2.4
+pillow==13.0.0
+PyYAML>=6,<7
+httpx>=0.27,<1

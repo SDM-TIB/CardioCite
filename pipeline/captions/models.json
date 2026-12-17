@@ -1,0 +1,4 @@
+{
+  "captions": {"model":"gpt-6.3-astra","reasoning_effort":"low"},
+  "figure_transcription": {"model":"gpt-6.3-astra","reasoning_effort":"low"}
+}

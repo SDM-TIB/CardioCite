@@ -1,0 +1,193 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0022",
+  "image_sha256": "d87c633f0781c7518de863bf01638ac9f1d5f048fdef018be4b4029877ef6eb2",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        65,
+        45,
+        92,
+        65
+      ],
+      "finish": "stop",
+      "score": 0.73833,
+      "text": "22",
+      "type": "number"
+    },
+    {
+      "box": [
+        905,
+        46,
+        1023,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.84691,
+      "text": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "box": [
+        138,
+        132,
+        946,
+        552
+      ],
+      "score": 0.90754,
+      "type": "image"
+    },
+    {
+      "box": [
+        80,
+        567,
+        1007,
+        629
+      ],
+      "finish": "stop",
+      "score": 0.90309,
+      "text": "Figure 6 Stellate ganglion block. (A) Neck cross-section showing SGB guided by surface landmark technique and palpation (left) and ultrasound (right). (B) Transverse sonographic view of the neck at the level of sixth cervical vertebrae (C6). CaA, carotid artery; IJV, internal jugular vein; LCM, longus colli muscle; SCM, sternocleidomastoid muscle; SG, stellate ganglion; SGB, SG blockade; TH, thyroid.",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        63,
+        699,
+        532,
+        896
+      ],
+      "finish": "stop",
+      "score": 0.94728,
+      "text": "series of patients with cardiomyopathy, including DCM and Chagas cardiomyopathy, RDN with or without VT ablation was reported to reduce the burden of VT.\\(^{230-232}\\) In a meta-analysis of 121 pooled patients from multiple studies/case series (mean LVEF of \\(30.5 \\pm 10.3\\%\\), 76% men, 99% on BB, and 79% on amiodarone therapy), RDN reduced ICD shocks and ATP episodes.\\(^{229}\\) Primary challenges with RDN include a lack of clear procedural endpoints and anatomic variability of structures surrounding the arteries that can affect ablation biophysics and efficacy.\\(^{233}\\) Prospective randomized data are lacking.",
+      "type": "text"
+    },
+    {
+      "box": [
+        64,
+        941,
+        252,
+        960
+      ],
+      "finish": "stop",
+      "score": 0.82234,
+      "text": "8.2.9. Overdrive pacing",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        63,
+        962,
+        532,
+        1157
+      ],
+      "finish": "stop",
+      "score": 0.9566,
+      "text": "Overdrive pacing (ODP) may extinguish abnormal ventricular automaticity by overriding the ectopic pacemaker, which permits capturing and suppressing the ectopic pacemaker. Overdrive pacing may also cause an exit block from the ectopic focus. In re-entry VT, fast pacing may disrupt the re-entry circuit by altering the conduction rate, changing the excitation pathway, shortening, and decreasing dispersion of refractoriness of tissues in the re-entrant circuit and restitution of more uniform repolarization.\\(^{234}\\) By reducing ventricular refractory period, ODP may also reduce the susceptibility to the R on T phenomenon. These effects can be augmented by addition of AAD.\\(^{235}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        63,
+        1157,
+        532,
+        1352
+      ],
+      "finish": "stop",
+      "score": 0.95266,
+      "text": "Overdrive pacing can be carried out with an implanted pacemaker or ICD or through a temporary electrode inserted into the RV, by pacing at a rate of 10–20 b.p.m. greater than the native rate. Of note, decremental ODP (with progressively shorter inter-stimuli intervals) was superior to fixed overdrive burst pacing (with constant intervals) in interrupting VT and auto-decremental pacing (a 10 ms decrement) and was superior to scheme using a 5 ms coupling decrement.\\(^{236,237}\\) Temporary overdrive atrial or ventricular pacing in patients without ICD demonstrated its efficiency in preventing recurrence of drug-resistant VA in several case reports, mainly in the context of acute or",
+      "type": "text"
+    },
+    {
+      "box": [
+        568,
+        713,
+        946,
+        733
+      ],
+      "finish": "stop",
+      "score": 0.74846,
+      "text": "Advice Table 6 Sedation and autonomic modulation",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        572,
+        745,
+        998,
+        1333
+      ],
+      "finish": "stop",
+      "score": 0.92206,
+      "text": "<ecel><fcel>Evidence<fcel>Strength<nl><fcel>Advice TO DO<lcel><lcel><nl><fcel>Initiate sympathetic blockade (esmolol, propranolol) in preference to lidocaine i.v. in ES patients with recent (<3 months) MI\\(^{{26}}\\)<fcel>RCT<ecel><nl><fcel>The combination of i.v. amiodarone and oral propranolol is preferred to the combination of i.v. amiodarone and oral metoprolol in the management of ES in ICD patients\\(^{{149}}\\)<fcel>RCT<ecel><nl><fcel>Initiate mild-to-moderate sedation (benzodiazepine) in all patients with an ES and ongoing/recurrent arrhythmia\\(^{{140,141}}\\)<fcel>OBS<ecel><nl><fcel>May be appropriate TO DO<lcel><lcel><nl><fcel>Deep sedation/general anaesthesia and mechanical ventilation may be appropriate in case of drug-refractory ES\\(^{{140,141}}\\)<fcel>OBS<ecel><nl><fcel>Stellate ganglion block or TEA may be appropriate in SHD in the setting of ES or incessant VT/VF to reduce burden of VAs and ICD shocks as a bridge to more definitive therapy\\(^{{26,205-207,213}}\\)<fcel>OBS<ecel><nl><fcel>Areas of uncertainty<lcel><lcel><nl><fcel>The role of RDN as adjunct to ablation in patients with recurrent VAs and ES is uncertain<ecel><fcel>OBS<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        955,
+        811,
+        991,
+        853
+      ],
+      "score": 0.72862,
+      "type": "image"
+    },
+    {
+      "box": [
+        956,
+        880,
+        991,
+        920
+      ],
+      "score": 0.74786,
+      "type": "image"
+    },
+    {
+      "box": [
+        956,
+        972,
+        990,
+        1011
+      ],
+      "score": 0.68571,
+      "type": "image"
+    },
+    {
+      "box": [
+        956,
+        1063,
+        991,
+        1103
+      ],
+      "score": 0.60659,
+      "type": "image"
+    },
+    {
+      "box": [
+        957,
+        1130,
+        991,
+        1171
+      ],
+      "score": 0.60198,
+      "type": "image"
+    },
+    {
+      "box": [
+        1052,
+        331,
+        1073,
+        1131
+      ],
+      "finish": "stop",
+      "score": 0.82526,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

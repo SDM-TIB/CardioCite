@@ -1,0 +1,171 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0021",
+  "image_sha256": "35ba0f27d5ad22798e81d40eaf6c0aadbc552a9fb98f186453bff33b798f90cc",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.068,
+        0.031,
+        0.372,
+        0.045
+      ],
+      "content": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.916,
+        0.031,
+        0.938,
+        0.044
+      ],
+      "content": "21",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.079,
+        0.082,
+        0.279,
+        0.096
+      ],
+      "content": "Advice Table 4 Continued",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.103,
+        0.481,
+        0.401
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td>Perform VT ablation in patients with recurrent MSVT despite optimal medical therapy, provided that an experienced team is available\\( ^{14,186} \\)</td><td>OBS</td><td>[y703]</td></tr><tr><td>Perform CA in patients with recurrent episodes of VF triggered by a similar PVC despite optimal medical therapy, provided that an experienced team is available\\( ^{189,190} \\)</td><td>OBS</td><td>[0x3H]</td></tr><tr><td>Transfer patients with recurrent MSVT or recurrent episodes of VF triggered by a similar PVC despite optimal medical therapy to a specialized centre for VA ablation, whenever possible\\( ^{18} \\)</td><td>OBS</td><td>[2x20]</td></tr><tr><td colspan=\"3\">Advice NOT TO DO</td></tr><tr><td>Do not apply invasive treatment in case of specific directive or &#x27;do not resuscitate&#x27; orders</td><td>OPN</td><td>[x44C]</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.466,
+        0.437,
+        0.48
+      ],
+      "content": "Advice Table 5 Acute treatment of unstable ES in PED",
+      "type": "table_caption"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.078,
+        0.488,
+        0.481,
+        0.882
+      ],
+      "content": "<table><tr><td></td><td>Evidence</td><td>Strength</td></tr><tr><td colspan=\"3\">Advice TO DO</td></tr><tr><td>Isoproterenol infusion is beneficial in BrS patients presenting with an ES\\( ^{164,166-169,172} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAArACUDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3S7vDbOqhN2Rnriq/9rH/AJ4/+PU3VP8AWp/u/wBaoVrGKtdmUpO5o/2sf+eP/j3/ANalXVGdgqwEk9g3/wBasxiqqWZgqjkknAFXNMKm6yCCCmQQcjtTcUuglNt2LH9pnJUwHI6jdRUN4B9sfjsKKnlK5h2qf61P93+tUKu6u6RMJJGCoqEszHAAz1NcP47vVfwHez2dyrJJsUSRPkEFwDgitKabSRlUlytsqfFGRl8HqEYhZLmMNg8MMMcfmP0rV+EsjyeFbQuxba0qjJ6AN0rzATSS/Cl1kkLLHqwVAT90FCcD8a9N+EX/ACKlt/10m/8AQq2qxtTsY0Xerc7C8/4/X+gopLz/AI/H+gormWx0mJ8R7C61Pw1d2diC1w8akIDy4DZI/ECuAsPDWsr8Lb/T5LSRLqa4E0VuSN20Mue/GcE17dJDHKcuisfUimG1g5/dJz7VUK3LGxM6KlLmPCk8Jaz/AMK0ktDZyC7bUBcC3437Au3P15ziu9+G9lPofh21ttQjMMxMjlG6pubIB967f7LAo4iX8qFtbcLgQp+VOdbmVmKFBQaaM65kWS6dkJZcAZAorTFvCBgRJ+VFZcxrY//Z\"/></td></tr><tr><td>Intravenous magnesium and potassium supplementation is useful in the acute phase of LQTS-associated TdP. Remove or correct external triggers (i.e. drugs, electrolyte imbalance).\\( ^{134,135,137} \\)</td><td>OBS</td><td>[ZYBW]</td></tr><tr><td colspan=\"3\">May be appropriate TO DO</td></tr><tr><td>Isoproterenol or quinidine may be clinically useful to acutely treat an ES in patients with idiopathic VF\\( ^{194-196} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAArACUDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3a4vEt3CMrEkZ4qL+1Iv7rfpVbVv9en+7/WqNaximrmUpNM1/7Ui/ut+lH9pxf3H/AErIq5puDd/8BNDikhKTuW/7Ti/uSflRVe5GbyT6L/Kilylcwmq/6+P/AHf61Rq9qv8Ar4/93+tcd47vrjT/AAdfT2srRSnYgdTggFgDg9uK0pq6SM6jtdnXacivc/MAcKTzVmJFj1ZgowCmcVw3whv7u/0KU3k7ztFK8aPIckLhTjJ+pruwP+JweP8Aln/hU1FaTQ6b5opkFz/x+y/RaKLof6dLwOi0ULYZz/xKivZvDF5HYeYZ2iHEX3iu4bgPwzXnlhp2qXHwkv7d7edn+0CSGJlO8oCpJA644PFe4TwxyyjeueKiNnb5/wBX+pqoVeWNrETpc027nn/whtZrDQZDdRPAZbh2QSAgkYUZwfpXeCWM6sW3DGzGalNnb4/1f6mj7Hb5/wBX+pqZyUpNlwi4xSKtywe8kKnIwKKuCzg3H93+poqblWP/2Q==\"/></td></tr><tr><td>Isoproterenol infusion may be appropriate in ERS patients presenting with ES\\( ^{197} \\)</td><td>OBS</td><td><img src=\"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDL/2wBDAQkJCQwLDBgNDRgyIRwhMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjL/wAARCAApACUDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD3S5vRbSBChbIznOKh/tZf+eJ/76FQat/x8R/7v9aoVrGCauZOTTsa39rL/wA8T/30KVdU3thYGJ9Ac1kgEnABJq7pgH2s5H8JocEkCk2yz/aeGKmBgR1GelFQ3Kg3snbhaKOVBzMbqv8Ax8R/7v8AWqNXdYZUlR3YKqoSSTgAZriPHV6f+EFvbiyuAVfYoliYEEF1BwR7Grpq6RnVdmzt9MXN1kjouRVpAF1YgAD5MnHeuB+Dk80ugzJJIzrHO6oGOdowpx+Zrv1/5C7f9c/8KmorSaLpO8Uyvck/bZfotFFz/wAfkn0WiqitBN6mD8R7G81Lw3d2tiped4xhB1cBwSPyrgbDw7rP/Crb/TntZUuZJxNFA/3toKk4HYkg8V65q/3krLqqdS0bEVKfNJs5/wCFdhe6Nokg1KFrd5p3ZUcYYDCgEjt0NdutxENTZyw27du7tmsipB0pSXM2y4LlikXZpEe7kKsCMAZzjNFVKKxG0f/Z\"/></td></tr><tr><td>Isoproterenol may be appropriate in SQTS patients with an ES\\( ^{173} \\)</td><td>OPN</td><td>[6407]</td></tr><tr><td>Verapamil may be clinically useful to acutely treat an ES in patients with idiopathic VF\\( ^{195} \\)</td><td>OPN</td><td>[3ATB]</td></tr><tr><td colspan=\"3\">Advice NOT TO DO</td></tr><tr><td>Catecholamines such as epinephrine and isoproterenol are not appropriate in CPVT patients with an ES\\( ^{174} \\)</td><td>OBS</td><td>[K50.4]</td></tr></table>",
+      "type": "table"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.073,
+        0.94,
+        0.273
+      ],
+      "content": "ultrasound and/or fluoroscopic guidance (Figure 6). \\( ^{205,206} \\)  In several case series, pharmacological SGB reduced VT burden in patients with refractory VT or VT storm and was more effective than standard ACLS protocol using amiodarone, though prospective and randomized data are needed. \\( ^{26,205-208} \\)  Continuous infusion of anaesthetic agents using a catheter placed near the stellate ganglion can provide better control of VA than a single bolus injection. \\( ^{209} \\)  Of note, efficacy of cryoenergy-induced and radiofrequency-induced SGBs have been reported in small case series. \\( ^{210,211} \\)  In a recent RCT in 26 patients with refractory ES, transcutaneous magnetic stimulation (a new, noninvasive method of modulating a patient's nervous system activity) that targeted the left stellate ganglion was no better than a sham procedure in preventing VT recurrence within 24 h but was more effective in reducing VT burden (incidence rate ratio, 0.42; P < 0.001) and number of AADs. \\( ^{212} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.292,
+        0.736,
+        0.305
+      ],
+      "content": "8.2.8.2. Thoracic epidural anaesthesia",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.307,
+        0.94,
+        0.466
+      ],
+      "content": "Thoracic epidural anaesthesia provides greater sympatholysis, as administration of an anaesthetic in the C7-T4 epidural space can block sympathetic activity along the stellate and thoracic sympathetic ganglia bilaterally. This procedure is performed under fluoroscopic guidance. Contraindications include active infection, dual anti-platelet therapy, and the requirement for uninterrupted anticoagulation. Similar to SGB, TEA has been shown to reduce VT burden in small case series of patients with VT storm or refractory VT by  \\( \\geq80\\% \\) , though prospective and randomized data are lacking. \\( ^{[213,214]} \\)  Notably, SGB and TEA are temporary measures used as a bridge to more definitive therapy, such as CA, CSD, or occasionally, heart transplantation.",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.485,
+        0.878,
+        0.499
+      ],
+      "content": "8.2.8.3. Surgical/thoracoscopic sympathetic cardiac denervation",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.513,
+        0.5,
+        0.94,
+        0.82
+      ],
+      "content": "The role of surgical CSD has been studied in patients with LQTS and CPVT (see Section 6.4.), as well as in those with refractory VT/VF storm and SHD. \\( ^{215} \\)  Left CSD (LCSD) effectively reduces the burden of VT in LQTS and CPVT patients and has been used in cases of BB intolerance or refractoriness. \\( ^{216-220} \\)  In a series of 147 high-risk LQTS patients, 75% of whom were symptomatic despite BB therapy, and the mean yearly number of cardiac events, including syncope, was reduced by 91% after CSD. \\( ^{219} \\)  Bilateral CSD has shown better results in patients with SHD, \\( ^{221-225} \\)  and in the largest multi-centre series of 121 patients (mean LVEF 30 ± 13%, 71% with NICM, 75% with VT storm, and 92% on BB combined with an AAD), bilateral CSD was associated with a 58% 1-year ICD shock/transplant-free survival and a >90% reduction in ICD shock burden in the year after compared with the year prior to CSD. \\( ^{224} \\)  In another series of 21 patients of which >70% had presented with ES, 76.9% were free from recurrent ICD shocks and 38.5% were free from any VA during a mean follow-up of ~9 months. \\( ^{215} \\)  Notably, in patients with SHD, CSD may be efficacious in both monomorphic VT and PVT or VF, \\( ^{215} \\)  and utilization of CSD at an early stage, compared with performing the procedure urgently or emergently, may lead to better outcomes. \\( ^{226} \\)  Cardiac sympathetic denervation is currently being evaluated in randomized clinical trials to treat refractory VT (NCT01013714). A retrospective study of patients undergoing CSD suggested that CSD may also reduce the burden of PVCs, potentially playing a role in reducing triggers for VT/ES. \\( ^{227} \\)",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.515,
+        0.837,
+        0.671,
+        0.85
+      ],
+      "content": "8.2.8.4. Renal denervation",
+      "type": "title"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.514,
+        0.852,
+        0.94,
+        0.893
+      ],
+      "content": "Renal denervation involves the ablation of renal nerves surrounding the renal arteries. This procedure can be performed under electro-anatomic mapping and fluoroscopic guidance. \\( ^{228,229} \\)  In several case",
+      "merge_prev": false,
+      "type": "text"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.955,
+        0.225,
+        0.976,
+        0.773
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

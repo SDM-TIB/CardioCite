@@ -1,0 +1,265 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0007",
+  "image_sha256": "e7c4bde3a2e1a7c7dfa796de7dd912daea28cb3b13a7470174504ef80aa07bac",
+  "model": "paddle",
+  "result": [
+    {
+      "box": [
+        74,
+        46,
+        412,
+        67
+      ],
+      "finish": "stop",
+      "score": 0.86175,
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1018,
+        45,
+        1034,
+        64
+      ],
+      "finish": "stop",
+      "score": 0.692,
+      "text": "7",
+      "type": "number"
+    },
+    {
+      "box": [
+        73,
+        108,
+        542,
+        207
+      ],
+      "finish": "stop",
+      "score": 0.93991,
+      "text": "episodes terminated by ICD shocks after ATP failure.\\(^{79}\\) Of note, even in patients with ICDs and good functional status, frequent episodes of slow, acutely tolerated and appropriately terminated VTs, can aggravate ventricular dysfunction and increase New York Heart Association (NYHA) class and cardiac mortality.\\(^{80}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        73,
+        207,
+        543,
+        267
+      ],
+      "finish": "stop",
+      "score": 0.92344,
+      "text": "Electrical storm can induce or exaggerate cardiac ischaemia, leading to cardiogenic shock and renal failure with metabolic acidosis and electrolyte disturbance, further promoting electrical instability.",
+      "type": "text"
+    },
+    {
+      "box": [
+        73,
+        320,
+        371,
+        349
+      ],
+      "finish": "stop",
+      "score": 0.86194,
+      "text": "8. Acute management",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        73,
+        362,
+        474,
+        439
+      ],
+      "finish": "stop",
+      "score": 0.89029,
+      "text": "8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        73,
+        443,
+        542,
+        542
+      ],
+      "finish": "stop",
+      "score": 0.94431,
+      "text": "Assessment of vital signs and the haemodynamic status (consciousness level, body temperature, heart rate, respiratory rate, and blood pressure), followed by continuous assessment of the rhythm and haemodynamic monitoring, is mandatory in patients presenting with an ES.\\(^{18,81,82}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        74,
+        590,
+        188,
+        610
+      ],
+      "finish": "stop",
+      "score": 0.80997,
+      "text": "8.1.1. History",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        72,
+        611,
+        543,
+        926
+      ],
+      "finish": "stop",
+      "score": 0.96138,
+      "text": "Collecting all information on the underlying heart disease and the patient's functional status and comorbidities are essential. Thorough family history, including a history of sudden cardiac deaths or diagnosed PED, plays a critical role, especially in young patients with the first presentation. The drug history, including all prescribed and free available drugs, in particular, if recently initiated or up-titrated, may give a first suspicion of drug-induced arrhythmias [e.g. QRS or QT-prolonging drugs (http://www.crediblemeds.org) or drugs that unmask Type 1 Brugada pattern (https://www.brugadadrugs.org)], drug-drug interaction, or electrolyte abnormalities (e.g. thiazide and loop diuretics) that may contribute to electrical instability. Recent changes in the clinical status (e.g. chest pain, dyspnoea, new signs of cardiac decompensation, infection, or palpitations) or non-cardiac symptoms (vomiting, diarrhoea, and dehydration that can contribute to electrolyte abnormalities) should be noted. Factors that may be associated with an ES should be gathered from family members/accompanying persons in case of unconscious patients.\\(^{25}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        109,
+        869,
+        129
+      ],
+      "finish": "stop",
+      "score": 0.84314,
+      "text": "8.1.2. Twelve-lead electrocardiogram",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        565,
+        132,
+        1036,
+        386
+      ],
+      "finish": "stop",
+      "score": 0.96535,
+      "text": "Recording the 12-lead electrocardiogram (ECG) after VA termination and, whenever possible, during the VA episodes is mandatory. The ECG can be diagnostic for ST-elevation MI (STEMI) but may also show signs of myocardial ischaemia, which may be the consequence of VA. Therefore, repeated ECGs are required to evaluate whether ECG changes consistent with ischaemia (e.g. ST depression) resolve shortly after VA termination or persist. The ECG after VA termination may also point towards precipitating factors (e.g. prolonged QT interval, Brugada pattern, signs of hypokalaemia) but may also indicate a yet undiagnosed underlying heart disease (Tables 4 and 5 and Figure 2). The ECG of the VA can also contribute to the diagnosis of a potential underlying disease (e.g. bidirectional VT for CPVT or TdP for LQT) but may also provide important information on substrate location (Table 6).",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        414,
+        981,
+        479
+      ],
+      "finish": "stop",
+      "score": 0.90715,
+      "text": "8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        565,
+        482,
+        1036,
+        716
+      ],
+      "finish": "stop",
+      "score": 0.95426,
+      "text": "Evaluation of the appropriateness, necessity, and effectiveness of ATP and ICD shocks is required in all patients with an ICD—(Flowcharts 1 and 2). Collecting the available information on the initiation and mode of termination of all VA episodes from 12-lead ECG, wearables, cardiac monitor rhythm stripes, tracings stored in automated external defibrillator, or intra-cardiac electrograms obtained from ICD interrogation is crucial for the acute and chronic management of ES.\\(^{50,56}\\) If PVC-induced VF is likely, continuous recording of the 12 lead ECG is helpful to capture the morphology and to determine the likely site of origin in case of unifocal PVCs and helps to mark sites just in case of electrophysiologic study and ablation.\\(^{89}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        745,
+        712,
+        765
+      ],
+      "finish": "stop",
+      "score": 0.80778,
+      "text": "8.1.4. Blood tests",
+      "type": "paragraph_title"
+    },
+    {
+      "box": [
+        565,
+        765,
+        1036,
+        925
+      ],
+      "finish": "stop",
+      "score": 0.94593,
+      "text": "Evaluation of serum electrolyte levels (Na⁺, K⁺, Mg²⁺, and Ca²⁺) is part of the initial evaluation.⁵⁵,⁷²,⁷³,⁹⁰,⁹¹ Hypomagnesaemia and/or hypokalaemia can be associated with TdP. Initial blood tests should also include thyroid-stimulating hormone to exclude hypothyroidism or hyperthyroidism as a potential trigger of ES (e.g. in amiodarone-induced thyrotoxicosis⁹²). In addition, renal⁷⁷ and liver function tests, impairment of which may lead to drug toxicity (e.g. sotalol), and blood tests for infection and inflammation may",
+      "type": "text"
+    },
+    {
+      "box": [
+        845,
+        765,
+        951,
+        788
+      ],
+      "finish": "stop",
+      "score": 0.48441,
+      "text": "\\[(\\mathrm{Na}^{+},\\mathrm{K}^{+},\\mathrm{Mg}^{2+}\\]",
+      "type": "formula"
+    },
+    {
+      "box": [
+        991,
+        766,
+        1030,
+        787
+      ],
+      "finish": "stop",
+      "score": 0.6633,
+      "text": "\\[\\mathrm{Ca}^{2+}\\]",
+      "type": "formula"
+    },
+    {
+      "box": [
+        86,
+        960,
+        687,
+        982
+      ],
+      "finish": "stop",
+      "score": 0.79792,
+      "text": "Table 4 Baseline ECG changes suspicious for precipitation factors/underlying aetiologies",
+      "type": "figure_title"
+    },
+    {
+      "box": [
+        84,
+        998,
+        1022,
+        1282
+      ],
+      "finish": "stop",
+      "score": 0.8892,
+      "text": "<fcel>Baseline 12-lead ECG<fcel>Condition/diagnosis<nl><fcel>PED QTc ≥ 460 ms\\nType 1 Brugada ECG\\nJ-point elevation ≥2 mm with coved ST-elevation and T-wave inversion in at least one right precordial lead<fcel>LQTS (including acquired LQT)\\nBrugada syndrome\\nExclude other conditions (phenocopies)\\nEarly repolarization syndrome<nl><fcel>Early repolarization pattern\\nJ-point elevation ≥1 mm in ≥2 adjacent inferior and/or lateral ECG leads<lcel><nl><fcel>SHD Pathological Q waves: >40 ms, >0.2 mV, >25% of QRS amplitude, any in V1–3 except LBBB<fcel>cCAD\\ncCAD, SHD<nl><fcel>QRS fragmentation\\(^{{a}}\\)\\nST-segment elevation : J-point elevation ≥2 mm in V2/V3 in men, ≥1.5 mm in women, or ≥1 mm in 2 other contiguous chest leads or limb leads<fcel>STEMI<nl><fcel>Epsilon wave V1–V3: low amplitude signal occurring after the QRS complex and before the onset of the T wave<fcel>ARVC, cardiac sarcoidosis<nl>",
+      "type": "table"
+    },
+    {
+      "box": [
+        84,
+        1297,
+        1023,
+        1351
+      ],
+      "finish": "stop",
+      "score": 0.51957,
+      "text": "\\(^{a}\\)An additional R', notching of the R wave, notching of the S wave, or the presence of multiple (>2) R waves, in the absence of a wide QRS.\\(^{65}\\) ARVC, arrhythmogenic right ventricular cardiomyopathy; cCAD, coronary artery disease; ECG, electrocardiogram; LBBB, left bundle branch block; LQTS, long QT syndrome; PED, primary electrical disease; QTc, corrected QT; SHD, structural heart disease; STEMI, ST-elevation MI.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        1050,
+        333,
+        1073,
+        1132
+      ],
+      "finish": "stop",
+      "score": 0.81867,
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "7eb299a0d1cc8368566523e2f75a2aea95033bb5",
+  "run_id": "20261213T203030Z-ocr-paddle-91920f254e",
+  "size": [
+    1100,
+    1466
+  ]
+}

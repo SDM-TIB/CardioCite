@@ -1,0 +1,596 @@
+{
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0034",
+  "image_sha256": "9adf2c6a06327ed77c5082b1bb30dc2be4ab309c223a754b1d50df447a513400",
+  "model": "miner",
+  "result": [
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.031,
+        0.081,
+        0.042
+      ],
+      "content": "34",
+      "type": "page_number"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.824,
+        0.031,
+        0.929,
+        0.044
+      ],
+      "content": "R. Lenarczyk et al.",
+      "type": "header"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.059,
+        0.074,
+        0.482,
+        0.921
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.074,
+        0.482,
+        0.098
+      ],
+      "content": "240. Neira V, Santangeli P, Futyma P, Sapp J, Valderrabano M, Garcia F et al. Ablation strategies for intramural ventricular arrhythmias. Heart Rhythm 2020;17:1176–84.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.098,
+        0.482,
+        0.132
+      ],
+      "content": "241. Di Biase L, Romero J, Zado ES, Diaz JC, Gianni C, Hranitzki PM et al. Variant of ventricular outflow tract ventricular arrhythmias requiring ablation from multiple sites: intramural origin. Heart Rhythm 2019;16:724–32.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.133,
+        0.482,
+        0.167
+      ],
+      "content": "242. Romero J, Shivkumar K, Valderrabano M, Diaz JC, Alviz I, Briceno D et al. Modern mapping and ablation techniques to treat ventricular arrhythmias from the left ventricular summit and interventricular septum. Heart Rhythm 2020;17:1609–20.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.168,
+        0.482,
+        0.19
+      ],
+      "content": "243. Mierke J, Loehn T, Pfluecke C, Ibrahim K. Troubleshooter in electrical storm: mechanical unloading leads to heart rhythm stabilization. J Electrocardiol 2017;50:678–80.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.191,
+        0.482,
+        0.224
+      ],
+      "content": "244. van der Ree MH, Dieleman EMT, Visser J, Planken RN, Boekholdt SM, de Bruin-Bon RHA et al. Non-invasive stereotactic arrhythmia radiotherapy for ventricular tachycardia: results of the prospective STARNL-1 trial. Europace 2023;25:1015–24.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.225,
+        0.482,
+        0.259
+      ],
+      "content": "245. Kany S, Alken FA, Schleberger R, Baran J, Luik A, Haas A et al. Bipolar ablation of therapy-refractory ventricular arrhythmias: application of a dedicated approach. Europace 2022;24:959–69.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.26,
+        0.482,
+        0.305
+      ],
+      "content": "246. Herrera Siklody C, Schiappacasse L, Jumeau R, Reichlin T, Saguner AM, Andratschke N et al. Recurrences of ventricular tachycardia after stereotactic arrhythmia radioablation arise outside the treated volume: analysis of the Swiss cohort. Europace 2023;25:euad268.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.306,
+        0.482,
+        0.364
+      ],
+      "content": "247. Grehn M, Mandija S, Miszczyk M, Krug D, Tomasik B, Stickney KE et al. Stereotactic arrhythmia radioablation (STAR): the standardized treatment and outcome platform for stereotactic therapy of re-entrant tachycardia by a multidisciplinary consortium (STOPSTORM.eu) and review of current patterns of STAR practice in Europe. Europace 2023;25:1284–95.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.365,
+        0.482,
+        0.399
+      ],
+      "content": "248. Nishimura T, Goya M, Takigawa M, Negishi M, Ikenouchi T, Yamamoto T et al. Transcoronary mapping with an over-the-wire multielectrode catheter in scar-related ventricular tachycardia patients. Europace 2023;26:euad365.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.4,
+        0.482,
+        0.433
+      ],
+      "content": "249. Streitner F, Kuschyk J, Veltmann C, Mahl E, Dietrich C, Schimpf R et al. Predictors of electrical storm recurrences in patients with implantable cardioverter-defibrillators. Europace 2011;13:668–74.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.434,
+        0.482,
+        0.48
+      ],
+      "content": "250. Domanski MJ, Exner DV, Borkowf CB, Geller NL, Rosenberg Y, Pfeffer MA. Effect of angiotensin converting enzyme inhibition on sudden cardiac death in patients following acute myocardial infarction. A meta-analysis of randomized clinical trials. J Am Coll Cardiol 1999;33:598–604.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.481,
+        0.482,
+        0.515
+      ],
+      "content": "251. Pitt B, Zannad F, Remme WJ, Cody R, Castaigne A, Perez A et al. The effect of spironolactone on morbidity and mortality in patients with severe heart failure. Randomized aldactone evaluation study investigators. N Engl J Med 1999;341:709–17.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.516,
+        0.482,
+        0.55
+      ],
+      "content": "252. Desai AS, McMurray JJ, Packer M, Swedberg K, Rouleau JL, Chen F et al. Effect of the angiotensin-receptor-neprilysin inhibitor LCZ696 compared with enalapril on mode of death in heart failure patients. Eur Heart J 2015;36:1990–7.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.551,
+        0.482,
+        0.584
+      ],
+      "content": "253. Vyas AK, Guo H, Moss AJ, Olshansky B, McNitt SA, Hall WJ et al. Reduction in ventricular tachyarrhythmias with statins in the multicenter automatic defibrillator implantation trial (MADIT)-II. J Am Coll Cardiol 2006;47:769–73.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.585,
+        0.482,
+        0.619
+      ],
+      "content": "254. Chen H-Y, Huang J-Y, Siao W-Z, Jong G-P. The association between SGLT2 inhibitors and new-onset arrhythmias: a nationwide population-based longitudinal cohort study. Cardiovasc Diabetol 2020;19:73.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.62,
+        0.482,
+        0.654
+      ],
+      "content": "255. McDonagh TA, Metra M, Adamo M, Gardner RS, Baumbach A, Böhm M et al. 2021 ESC guidelines for the diagnosis and treatment of acute and chronic heart failure. Eur Heart J 2021;42:3599–726.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.655,
+        0.482,
+        0.689
+      ],
+      "content": "256. Goldenberg I, Moss AJ, McNitt S, Zareba W, Hall WJ, Andrews ML et al. Time dependence of defibrillator benefit after coronary revascularization in the multicenter automatic defibrillator implantation trial (MADIT)-II. J Am Coll Cardiol 2006;47:1811–7.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.689,
+        0.482,
+        0.723
+      ],
+      "content": "257. Chiuve SE, Rimm EB, Mukamal KJ, Rexrode KM, Stampfer MJ, Manson JE et al. Light-to-moderate alcohol consumption and risk of sudden cardiac death in women. Heart Rhythm 2010;7:1374–80.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.725,
+        0.482,
+        0.758
+      ],
+      "content": "258. Dyer AR, Stamler J, Paul O, Berkson DM, Lepper MH, McKean H et al. Alcohol consumption, cardiovascular risk factors, and mortality in two Chicago epidemiologic studies. Circulation 1977;56:1067–74.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.759,
+        0.482,
+        0.781
+      ],
+      "content": "259. Wannamethee G, Shaper AG. Alcohol and sudden cardiac death. Br Heart J 1992;68:443–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.782,
+        0.482,
+        0.804
+      ],
+      "content": "260. Schwartz BG, Rezkalla S, Kloner RA. Cardiovascular effects of cocaine. Circulation 2010;122:2558–69.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.805,
+        0.482,
+        0.84
+      ],
+      "content": "261. Schupp T, Behnes M, Weiss C, Nienaber C, Lang S, Reiser L et al. Beta-blockers and ACE inhibitors are associated with improved survival secondary to ventricular tachyarrhythmia. Cardiovasc Drugs Ther 2018;32:353–63.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.84,
+        0.482,
+        0.896
+      ],
+      "content": "262. Kheiri B, Barbarawi M, Zayed Y, Hicks M, Osman M, Rashdan L et al. Antiarrhythmic drugs or catheter ablation in the management of ventricular tachyarrhythmias in patients with implantable cardioverter-defibrillators: a systematic review and meta-analysis of randomized controlled trials. Circ Arrhythm Electrophysiol 2019;12:e007600.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.06,
+        0.898,
+        0.482,
+        0.921
+      ],
+      "content": "263. Connolly SJ, Dorian P, Roberts RS, Gent M, Bailin S, Fain ES et al. Comparison of beta-blockers, amiodarone plus beta-blockers, or sotalol for prevention of shocks from",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.074,
+        0.93,
+        0.921
+      ],
+      "content": null,
+      "type": "list"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.533,
+        0.074,
+        0.929,
+        0.098
+      ],
+      "content": "implantable cardioverter defibrillators: the OPTIC study: a randomized trial. JAMA 2006;295:165–71.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.098,
+        0.929,
+        0.132
+      ],
+      "content": "264. Sapp JL, Wells GA, Parkash R, Stevenson WG, Blier L, Sarrazin JF et al. Ventricular tachycardia ablation versus escalation of antiarrhythmic drugs. N Engl J Med 2016;375:111–21.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.133,
+        0.929,
+        0.191
+      ],
+      "content": "265. Santangeli P, Muser D, Maeda S, Filtz A, Zado ES, Frankel DS et al. Comparative effectiveness of antiarrhythmic drugs and catheter ablation for the prevention of recurrent ventricular tachycardia in patients with implantable cardioverter-defibrillators: a systematic review and meta-analysis of randomized controlled trials. Heart Rhythm 2016;13:1552–9.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.192,
+        0.929,
+        0.227
+      ],
+      "content": "266. Zeppenfeld K, Wijnmaalen AP, Ebert M, Baldinger SH, Berruezo A, Catto V et al. Clinical outcomes in patients with dilated cardiomyopathy and ventricular tachycardia. J Am Coll Cardiol 2022;80:1045–56.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.228,
+        0.929,
+        0.251
+      ],
+      "content": "267. Batul SA, Gopinathannair R. Intravenous sotalol—reintroducing a forgotten agent to the electrophysiology therapeutic arsenal. J Atr Fibrillation 2017;9:1499.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.252,
+        0.929,
+        0.285
+      ],
+      "content": "268. Somberg JC, Preston RA, Ranade V, Molnar J. QT prolongation and serum sotalol concentration are highly correlated following intravenous and oral sotalol. Cardiology 2010;116:219–25.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.286,
+        0.929,
+        0.321
+      ],
+      "content": "269. Pacifico A, Hohnloser SH, Williams JH, Tao B, Saksena S, Henry PD et al. Prevention of implantable-defibrillator shocks by treatment with sotalol. d, l-sotalol implantable cardioverter-defibrillator study group. N Engl J Med 1999;340:1855–62.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.322,
+        0.929,
+        0.344
+      ],
+      "content": "270. Chamberlain DA, Jewitt DE, Julian DG, Campbell RW, Boyle DM, Shanks RG. Oral mexiletine in high-risk patients after myocardial infarction. Lancet 1980;2:1324–7.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.345,
+        0.929,
+        0.39
+      ],
+      "content": "271. Gao D, Van Herendael H, Alshengeiti L, Dorian P, Mangat I, Korley V et al. Mexiletine as an adjunctive therapy to amiodarone reduces the frequency of ventricular tachyarrhythmia events in patients with an implantable defibrillator. J Cardiovasc Pharmacol 2013;62:199–204.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.392,
+        0.929,
+        0.415
+      ],
+      "content": "272. Luderitz B, Mletzko R, Jung W, Manz M. Combination of antiarrhythmic drugs. J Cardiovasc Pharmacol 1991;17:S48–52.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.416,
+        0.929,
+        0.438
+      ],
+      "content": "273. Gottlieb SS, Weinberg M. Cardiodepressant effects of mexiletine in patients with severe left ventricular dysfunction. Eur Heart J 1992;13:22–7.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.439,
+        0.929,
+        0.473
+      ],
+      "content": "274. Crystal E, Ovsyshcher IE, Wagshal AB, Katz A, Ilia R. Mexiletine related chronic defibrillation threshold elevation: case report and review of the literature. Pacing Clin Electrophysiol 2002;25:507–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.474,
+        0.929,
+        0.509
+      ],
+      "content": "275. Mason JW. A comparison of seven antiarrhythmic drugs in patients with ventricular tachyarrhythmias. Electrophysiologic study versus electrocardiographic monitoring investigators. N Engl J Med 1993;329:452–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.51,
+        0.929,
+        0.555
+      ],
+      "content": "276. Myerburg RJ, Kessler KM, Kiem I, Pefkaros KC, Conde CA, Cooper D et al. Relationship between plasma levels of procainamide, suppression of premature ventricular complexes and prevention of recurrent ventricular tachycardia. Circulation 1981;64:280–90.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.556,
+        0.929,
+        0.591
+      ],
+      "content": "277. Toniolo M, Muser D, Grilli G, Burelli M, Rebellato L, Daleffe E et al. Oral procainamide as pharmacological treatment of recurrent and refractory ventricular tachyarrhythmias: a single-center experience. Heart Rhythm O2 2021;2:840–7.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.592,
+        0.929,
+        0.626
+      ],
+      "content": "278. Hoffmeister HM, Hepp A, Seipel L. Negative inotropic effect of class-I-antiarrhythmic drugs: comparison of flecainide with disopyramide and quinidine. Eur Heart J 1987;8:1126–32.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.627,
+        0.929,
+        0.661
+      ],
+      "content": "279. Deshmukh A, Larson J, Ghannam M, Saeed M, Cunnane R, Ghanbari H et al. Efficacy and tolerability of quinidine as salvage therapy for monomorphic ventricular tachycardia in patients with structural heart disease. J Cardiovasc Electrophysiol 2021;32:3173–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.662,
+        0.929,
+        0.697
+      ],
+      "content": "280. Li DL, Cox ZL, Richardson TD, Kanagasundram AN, Saavedra PJ, Shen ST et al. Quinidine in the management of recurrent ventricular arrhythmias: a reappraisal. JACC Clin Electrophysiol 2021;7:1254–63.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.698,
+        0.929,
+        0.733
+      ],
+      "content": "281. Kuck KH, Cappato R, Siebels J, Ruppel R. Randomized comparison of antiarrhythmic drug therapy with implantable defibrillators in patients resuscitated from cardiac arrest: the cardiac arrest study Hamburg (CASH). Circulation 2000;102:748–54.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.734,
+        0.929,
+        0.768
+      ],
+      "content": "282. Echt DS, Liebson PR, Mitchell LB, Peters RW, Obias-Manno D, Barker AH et al. Mortality and morbidity in patients receiving encainide, flecainide, or placebo. The cardiac arrhythmia suppression trial. N Engl J Med 1991;324:781–8.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.769,
+        0.929,
+        0.802
+      ],
+      "content": "283. Ermakov S, Gerstenfeld EP, Svetlichnaya Y, Scheinman MM. Use of flecainide in combination antiarrhythmic therapy in patients with arrhythmogenic right ventricular cardiomyopathy. Heart Rhythm 2017;14:564–9.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.803,
+        0.929,
+        0.838
+      ],
+      "content": "284. Rolland T, Badenco N, Maupain C, Duthoit G, Waintraub X, Laredo M et al. Safety and efficacy of flecainide associated with beta-blockers in arrhythmogenic right ventricular cardiomyopathy. Europace 2022;24:278–84.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.839,
+        0.929,
+        0.884
+      ],
+      "content": "285. Chockalingam P, Crotti L, Girardengo G, Johnson JN, Harris KM, van der Heijden JF et al. Not all beta-blockers are equal in the management of long QT syndrome types 1 and 2: higher recurrence of events under metoprolol. J Am Coll Cardiol 2012;60:2092–9.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 0,
+      "bbox": [
+        0.508,
+        0.886,
+        0.929,
+        0.921
+      ],
+      "content": "286. Han L, Liu F, Li Q, Qing T, Zhai Z, Xia Z et al. The efficacy of beta-blockers in patients with long QT syndrome 1-3 according to individuals' gender, age, and QTc intervals: a network meta-analysis. Front Pharmacol 2020;11:579525.",
+      "type": "ref_text"
+    },
+    {
+      "angle": 90,
+      "bbox": [
+        0.957,
+        0.225,
+        0.975,
+        0.772
+      ],
+      "content": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "aside_text"
+    }
+  ],
+  "revision": "08aaea840498d49ce16247b6263196cf02814885",
+  "run_id": "20261213T203030Z-ocr-miner-d71d4ff2a6",
+  "size": [
+    1100,
+    1466
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "base": "C",
+  "blank": false,
+  "changes": [
+    {
+      "id": "C2",
+      "text": "11",
+      "type": "header"
+    },
+    {
+      "id": "C5",
+      "text": "<p>Conscious patients require deep sedation or anaesthesia before delivering synchronized CV (see Section 8.2.4.). Guidelines-recommended management of patients with VT and a palpable pulse advices a 120–150 J for the initial CV.<sup>110</sup> The energy can be increased if the first shock fails.<sup>110</sup> Even in haemodynamically tolerated VT, prompt termination, preferably by CV, is recommended by the current ESC guidelines, as haemodynamic deterioration may occur.<sup>1</sup> Pharmacological treatment may be an alternative if the risk of sedation/anaesthesia is high (see Section 8.2.5.). Mechanical circulatory support may be appropriate in selected patients in whom conventional cardiopulmonary resuscitation (CPR) is not effective<sup>114</sup> (see Section 8.2.6.). The role of therapeutic hypothermia in patients with ES is unknown.</p>"
+    },
+    {
+      "id": "C7",
+      "text": "<p>Optimal HF management is mandatory and may help to stabilize the rhythm.<sup>120,121</sup> In case of suspicion of ongoing myocardial ischaemia,<sup>122</sup> urgent CAG is essential and is indicated in case of STEMI following current guidelines.<sup>96</sup> In patients with cCAD but no STEMI, the potential benefit of (complete) revascularization should be carefully weighed against risk.<sup>123,124</sup> Noteworthy, MSVT is rarely caused by ischaemia,<sup>125</sup> and ischaemic evaluations in patients with monomorphic VT storm without ACS did not improve procedural outcomes or mortality after ablation.<sup>126</sup></p>"
+    },
+    {
+      "box": [
+        81,
+        190,
+        480,
+        924
+      ],
+      "id": "C10",
+      "text": "<table>\n<thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead>\n<tbody>\n<tr><th colspan=\"3\">Advice TO DO</th></tr>\n<tr><td>Admit patients to a dedicated unit allowing multi-disciplinary patient management and continuous monitoring<sup>18</sup></td><td>OBS</td><td>4/4</td></tr>\n<tr><td>Assess vital signs and haemodynamic status, including conscious level, heart rate, respiratory rate, blood pressure, body temperature, and arterial haemoglobin oxygen saturation.</td><td>OPN</td><td>3/4</td></tr>\n<tr><td>Investigate for external precipitating factors and reversible causes<sup>77,90–92</sup></td><td>OBS</td><td>4/4</td></tr>\n<tr><td>Collect data on current drug treatment and prior drug failure for VA</td><td>OPN</td><td>3/4</td></tr>\n<tr><td>Record a 12-lead ECG of VA, whenever possible</td><td>OPN</td><td>3/4</td></tr>\n<tr><td>Record a 12-lead ECG after VA termination and repeat 12-lead ECG at least on a daily basis in selected cases (ST changes, QT prolongation)</td><td>OPN</td><td>3/4</td></tr>\n<tr><td>Perform TTE after VA termination<br>For initial evaluation in patients without known disease<br>For disease progression in patients with known structural cardiac disease</td><td>OPN</td><td>3/4</td></tr>\n<tr><td>Evaluate appropriateness and necessity of ICD therapies<sup>101–103</sup></td><td>OBS</td><td>4/4</td></tr>\n<tr><td>Reprogramme and/or inactivate ICD therapies in case of malfunction, inappropriate, or unnecessary therapies<sup>104–106</sup></td><td>OBS</td><td>4/4</td></tr>\n<tr><td>Collect all available information on type, initiation, and termination of all VA episodes, including telemetry strips and recordings from cardiac implantable electronic devices (CIEDs)<sup>89,101</sup></td><td>OBS</td><td>4/4</td></tr>\n<tr><td>Perform urgent CAG in case of<br>STEMI<sup>107,108</sup><br>Persistent electrical instability and suspected ongoing ischaemia</td><td>OBS</td><td>4/4</td></tr>\n<tr><th colspan=\"3\">May be appropriate TO DO</th></tr>\n<tr><td>Initiate continuous 12-lead ECG monitoring in case of PVC-induced PVT/VF to determine similarity and likely site of origin of PVCs<sup>89</sup></td><td>OBS</td><td>2/4</td></tr>\n<tr><th colspan=\"3\">Advice NOT TO DO</th></tr>\n<tr><td>Do not perform routine toxicology screening</td><td>OPN</td><td>1/4</td></tr>\n</tbody></table>"
+    },
+    {
+      "box": [
+        529,
+        717,
+        928,
+        924
+      ],
+      "id": "C12",
+      "text": "<table>\n<thead><tr><th></th><th>Evidence</th><th>Strength</th></tr></thead>\n<tbody>\n<tr><th colspan=\"3\">Advice TO DO</th></tr>\n<tr><td>Apply standardized advanced life support (ALS) algorithms including high-quality chest compression with minimal interruption<sup>109,115</sup></td><td>RCT</td><td>4/4</td></tr>\n<tr><td>Use vasopressors (epinephrine) early for non-shockable cardiac arrest following ES<sup>116–118</sup></td><td>RCT</td><td>4/4</td></tr>\n<tr><th colspan=\"3\">May be appropriate TO DO</th></tr>\n<tr><td>MCS may be appopriate when haemodynamical stabilization can not be achieved by conventional therapy<sup>119</sup></td><td>OBS</td><td>2/4</td></tr>\n</tbody></table>"
+    },
+    {
+      "id": "M13",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "C10",
+    "C11",
+    "C12",
+    "M13"
+  ],
+  "printed_page": "11",
+  "section_path": [
+    "8.2.2. Disease-specific aspects"
+  ],
+  "uncertainties": []
+}

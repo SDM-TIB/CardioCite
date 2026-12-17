@@ -1,0 +1,22 @@
+{
+  "base": "M",
+  "blank": false,
+  "changes": [
+    {
+      "id": "M4",
+      "text": "<table><thead><tr><th colspan=\"11\">Acute treatment</th></tr><tr><th>Vaughan Williams Class</th><th>Drug</th><th>Channels affected</th><th>Dose (i.v.)</th><th colspan=\"3\">Pharmacokinetics</th><th>Specific use</th><th>Caution</th><th>Monitoring</th><th>Adverse effects</th></tr></thead><tbody><tr><td rowspan=\"3\">Class II (BBs)</td><td>Esmolol</td><td>β1-receptor</td><td>Bolus dose: 0.5 mg/kg for 1 min<br/>Infusion: 25–50 μg/kg/min up to 250 μg/kg/min (titrate every 5–10 min)</td><td>5–10 min</td><td>NA</td><td>RBC esterase</td><td>VT</td><td rowspan=\"3\">Severe sinus bradycardia/severe sinus node disease/AV conduction disturbances without pacemaker, Decompensated heart failure, Prinzmetal’s angina, asthma/chronic obstructive airway disease, myasthenia gravis</td><td rowspan=\"3\">Heart rate, blood pressure</td><td rowspan=\"3\">Bronchospasm, hypotension, sinus bradycardia, AV block, fatigue, depression</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>Bolus dose: 0.15 mg/kg over 10 min, 160 mg/24 h</td><td>3–6 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs, LQT</td></tr><tr><td>Metoprolol</td><td>β1-receptor</td><td>Bolus dose: 2–5 mg every 5 min, up to 3 doses in 15 min</td><td>Tartarate: 3–4 h<br/>Succinate: 3–7 h</td><td>NA</td><td>Hepatic</td><td>VT, PVCs</td></tr><tr><td>Class III</td><td>Amiodarone</td><td>I<sub>Na</sub>, I<sub>Ca</sub>, I<sub>Kr</sub>, I<sub>K1</sub>, I<sub>Ks</sub>, I<sub>to</sub>, α, β</td><td>Loading dose: 5 mg/kg in 20 min to 2 h, 2–3 times in 24 h and then 600–1200 mg/24 h 8–10 days</td><td>4–14 weeks</td><td>1–2.5 μg/mL</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Concomitant digoxin administration, concomitant warfarin administration</td><td>Heart rate, blood pressure</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td></tr><tr><td>Beta agonist</td><td>Isoproterenol</td><td>β1 and β2</td><td>0.5–10 μg/min</td><td>2.5–5 min</td><td>NA</td><td>Hepatic and pulmonary</td><td>IVF<br/>TdP, ES in Brugada syndrome, SQT syndrome, VAs secondary to AV block</td><td>Coronary artery disease, myocardial ischaemia convulsions, renal disease, hyperthyroidism</td><td>Heart rate, blood pressure, ECG for ST-elevation</td><td>Tachycardia, hypertension, angina, tremors</td></tr></tbody></table>"
+    }
+  ],
+  "figures": [],
+  "order": [
+    "M1",
+    "M2",
+    "M3",
+    "M4",
+    "M5",
+    "P5"
+  ],
+  "printed_page": "17",
+  "section_path": [],
+  "uncertainties": []
+}

@@ -1,0 +1,191 @@
+{
+  "effort": "low",
+  "images": [
+    "00b6124e8e94f07d1db8ae76825c61e92676acb4d59f8dcd070b5694c4fd6a1c"
+  ],
+  "model": "gpt-6.3-astra",
+  "original_prompt_sha256": "ef061f3a4a796af1377932dac063dc1e17a20eeebe29a423de7727206da516c5",
+  "page_id": "cbed980053d149349ef9ddc5219c97148442615cb0a07dfe6cb4571bf22fad4e_p0025",
+  "size": [
+    1100,
+    1466
+  ],
+  "blocks": [
+    [
+      "C1",
+      "page_header",
+      [
+        66,
+        30,
+        372,
+        45
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "C2",
+      "page_header",
+      [
+        918,
+        30,
+        947,
+        44
+      ],
+      "25"
+    ],
+    [
+      "C3",
+      "caption",
+      [
+        109,
+        807,
+        131,
+        923
+      ],
+      "**Table 11** Continued"
+    ],
+    [
+      "C4",
+      "table",
+      [
+        137,
+        83,
+        870,
+        923
+      ],
+      "<table>\n<thead>\n<tr>\n<th colspan=\"8\">Chronic treatment</th>\n</tr>\n<tr>\n<th>Vaughan Williams class</th>\n<th>Drug</th>\n<th>Channels effected</th>\n<th>Dose (p.o.)</th>\n<th>Half-life</th>\n<th>Metabolism</th>\n<th>Specific use</th>\n<th>Adverse effect</th>\n<th>Monitoring</th>\n<th>Counter indications/warnings</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td rowspan=\"3\">Class II</td>\n<td>Metoprolol</td>\n<td><math>\\beta 1</math>-receptor</td>\n<td>25–400 mg</td>\n<td>Tartarate: 3–4 h<br/>Succinate: 3–7 h</td>\n<td>Hepatic</td>\n<td>VT, PVCs</td>\n<td>Bradycardia, AV block, hypotension, nausea, dizziness</td>\n<td>Heart rate, blood pressure</td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td>\n</tr>\n<tr>\n<td>Propranolol</td>\n<td>Non-selective BB</td>\n<td>80–320 mg</td>\n<td>3–6 h</td>\n<td>Hepatic</td>\n<td>VT, PVCs, LQTS</td>\n<td>Bradycardia, AV block, hypotension, nausea, dizziness bronchospasm</td>\n<td></td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td>\n</tr>\n<tr>\n<td>Nadolol</td>\n<td>Non-selective BB</td>\n<td>40–120 mg</td>\n<td>20–24 h</td>\n<td>Renal</td>\n<td>VT, PVC, LQTS, CPVT</td>\n<td>Bradycardia, AV block, hypotension, nausea, dizziness, bronchospasm</td>\n<td></td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td>\n</tr>\n<tr>\n<td>Class III</td>\n<td>Amitodaron</td>\n<td><math>I_{h+}</math>, <math>I_{Ca}</math>, <math>I_{Kr}</math>, <math>I_{K1}</math>, <math>I_{Ks}</math>, <math>I_{ur}</math>, <math>\\alpha</math>, <math>\\beta</math></td>\n<td>200–400 mg<br/>Loading dose:<br/>600–1200 mg/24 h 8–10 days</td>\n<td>4–14 weeks</td>\n<td>Hepatic</td>\n<td>VT, VF, PVCs</td>\n<td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor; hepatitis, pulmonary fibrosis/pneumonitis</td>\n<td>Heart rate, blood pressure, ECG (QT interval), hepatic function</td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock</td>\n</tr>\n<tr>\n<td></td>\n<td>Sotalol</td>\n<td><math>I_{Kr}</math>, <math>\\beta</math></td>\n<td>160–640 mg</td>\n<td>12 h</td>\n<td>Renal</td>\n<td>VT, VF, PVCs</td>\n<td>Bradycardia, AV block, QT prolongation, TdP, hypotension, nausea, dizziness, bronchospasm</td>\n<td>Heart rate, blood pressure, ECG (QT interval)</td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock</td>\n</tr>\n<tr>\n<td>Class IV</td>\n<td>Verapamil</td>\n<td><math>I_{Ca}</math></td>\n<td>120–480 mg</td>\n<td>3–7 h</td>\n<td></td>\n<td>Fascicular VT</td>\n<td>Bradycardia, AV block, negative inotrope, hypotension</td>\n<td>Heart rate, blood pressure, hepatic function</td>\n<td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td>\n</tr>\n</tbody>\n</table>"
+    ],
+    [
+      "C5",
+      "text",
+      [
+        888,
+        83,
+        933,
+        923
+      ],
+      "BB, beta-blocker; B+S, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; HF, heart failure; IVF, idiopathic ventricular fibrillation; LQT, long QT; LQTS, LQT syndrome; PVC, premature ventricular complex; QTc, corrected QT; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia."
+    ],
+    [
+      "C6",
+      "page_footer",
+      [
+        958,
+        225,
+        979,
+        773
+      ],
+      "Downloaded from https://academic.oup.com/eurheartj/article/26/14/1777/6949aene/4/September 2024"
+    ],
+    [
+      "M1",
+      "header",
+      [
+        70,
+        32,
+        372,
+        45
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "M2",
+      "page_number",
+      [
+        918,
+        31,
+        937,
+        43
+      ],
+      "25"
+    ],
+    [
+      "M3",
+      "table_caption",
+      [
+        113,
+        810,
+        129,
+        924
+      ],
+      "Table 11 Continued"
+    ],
+    [
+      "M4",
+      "table",
+      [
+        142,
+        82,
+        876,
+        923
+      ],
+      "<table><tr><td colspan=\"10\">Chronic treatment</td></tr><tr><td>Vaughan Williams class</td><td>Drug</td><td>Channels effected</td><td>Dose (p.o.)</td><td>Half-life</td><td>Metabolism</td><td>Specific use</td><td>Adverse effect</td><td>Monitoring</td><td>Counter indications/ warnings</td></tr><tr><td rowspan=\"3\">Class II</td><td>Metoprolol</td><td>β1-receptor</td><td>25-400mg</td><td>Tartarate: 3-4 hSuccinate: 3-7 h</td><td>Hepatic</td><td>VT, PVCs</td><td>Bradycardia, AV block, hypotension, nausea, dizziness</td><td>Heart rate, blood pressure</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>80-320 mg</td><td>3-6 h</td><td>Hepatic</td><td>VT, PVCs, LQTS</td><td>Bradycardia, AV block, hypotension, nausea, dizziness bronchospasm</td><td></td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr><tr><td>Nadolol</td><td>Non-selective BB</td><td>40-120 mg</td><td>20-24 h</td><td>Renal</td><td>VT, PVC, LQTS, CPVT</td><td>Bradycardia, AV block, hypotension, nausea, dizziness, bronchospasm</td><td></td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr><tr><td rowspan=\"2\">Class III</td><td>Amiodarone</td><td>\\( I_{Na}, I_{Ca}, I_{Kr}, I_{K1}, I_{Ks}, I_{to}, \\alpha, \\beta \\)</td><td>200-400 mgLoading dose: 600-1200 mg/24 h 8-10 days</td><td>4-14 weeks</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td><td>Heart rate, blood pressure, ECG (QT interval), hepatic function</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock</td></tr><tr><td>Sotalol</td><td>\\( I_{Kr}, \\beta \\)</td><td>160-640 mg</td><td>12 h</td><td>Renal</td><td>VT, VF, PVCs</td><td>Bradycardia, AV block, QT prolongation, TdP, hypotension, nausea, dizziness, bronchospasm</td><td>Heart rate, blood pressure, ECG (QT interval)</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock</td></tr><tr><td>Class IV</td><td>Verapamil</td><td>\\( I_{Ca} \\)</td><td>120-480 mg</td><td>3-7 h</td><td></td><td>Fascicular VT</td><td>Bradycardia, AV block, negative inotrope, hypotension</td><td>Heart rate, blood pressure, hepatic function</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr></table>"
+    ],
+    [
+      "M5",
+      "table_footnote",
+      [
+        890,
+        82,
+        926,
+        924
+      ],
+      "BB, beta-blocker; BrS, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; HF, heart failure; IVF, idiopathic ventricular fibrillation; LQT, long QT; LQTS, LQT syndrome; PVC, premature ventricular complex; QTc, corrected QT; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia."
+    ],
+    [
+      "M6",
+      "aside_text",
+      [
+        958,
+        226,
+        975,
+        772
+      ],
+      "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024"
+    ],
+    [
+      "P1",
+      "header",
+      [
+        68,
+        31,
+        375,
+        46
+      ],
+      "Management of patients with an ES or clustered VAs"
+    ],
+    [
+      "P2",
+      "number",
+      [
+        917,
+        30,
+        939,
+        44
+      ],
+      "25"
+    ],
+    [
+      "P3",
+      "table",
+      [
+        148,
+        85,
+        931,
+        928
+      ],
+      "<table><tr><td colspan=\"10\">Chronic treatment</td></tr><tr><td>Vaughan Williams class</td><td>Drug</td><td>Channels effected</td><td>Dose (p.o.)</td><td>Half-life</td><td>Metabolism</td><td>Specific use</td><td>Adverse effect</td><td>Monitoring</td><td>Counter indications/warnings</td></tr><tr><td rowspan=\"3\">Class II</td><td>Metoprolol</td><td>\\(\\beta_1\\)receptor</td><td>25–400mg</td><td>Tartarate: 3–4 h Succinate: 3–7 h</td><td>Hepatic</td><td>VT, PVCs</td><td>Bradycardia, AV block, hypotension, nausea, dizziness</td><td>Heart rate, blood pressure</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr><tr><td>Propranolol</td><td>Non-selective BB</td><td>80–320 mg</td><td>3–6 h</td><td>Hepatic</td><td>VT, PVCs, LQTS</td><td>Bradycardia, AV block, hypotension, nausea, dizziness bronchospasm</td><td></td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr><tr><td>Nadolol</td><td>Non-selective BB</td><td>40–120 mg</td><td>20–24 h</td><td>Renal</td><td>VT, PVC, LQTS, CPVT</td><td>Bradycardia, AV block, hypotension, nausea, dizziness, bronchospasm</td><td></td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr><tr><td rowspan=\"2\">Class III</td><td>Amiodarone</td><td>\\(I_{100}\\), \\(I_{C30}\\), \\(I_{C31}\\), \\(I_{C45}\\), \\(I_{C50}\\), \\(\\alpha\\), \\(\\beta\\)</td><td>200–400 mg Loading dose: 600–1200 mg/24 h 8–10 days</td><td>4–14 weeks</td><td>Hepatic</td><td>VT, VF, PVCs</td><td>Increases DFT, hypotension, bradycardia, AV block, QT prolongation, TdP (rare), hypothyroidism/hyperthyroidism, nausea, photosensitivity, skin discolouration, peripheral neuropathy, tremor, hepatitis, pulmonary fibrosis/pneumonitis</td><td>Heart rate, blood pressure, ECG (QT interval), hepatic function</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock</td></tr><tr><td>Sotalol</td><td>\\(I_{C50}\\), \\(\\beta\\)</td><td>160–640 mg</td><td>12 h</td><td>Renal</td><td>VT, VF, PVCs</td><td>Bradycardia, AV block, QT prolongation, TdP, hypotension, nausea, dizziness, bronchospasm</td><td>Heart rate, blood pressure, ECG (QT interval)</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock</td></tr><tr><td>Class IV</td><td>Verapamil</td><td>\\(I_{C50}\\)</td><td>120–480 mg</td><td>3–7 h</td><td></td><td>Fascicular VT</td><td>Bradycardia, AV block, negative inotrope, hypotension</td><td>Heart rate, blood pressure, hepatic function</td><td>Severe bradycardia and/or high-degree AV block in the absence of a pacemaker, decompensated HF, cardiogenic shock, myasthenia gravis</td></tr></table>"
+    ],
+    [
+      "P4",
+      "vision_footnote",
+      [
+        889,
+        83,
+        931,
+        937
+      ],
+      "BB, beta-blocker; BrS, Brugada syndrome; CPVT, catecholaminergic polymorphic ventricular tachycardia; ECG, electrocardiogram; ES, electrical storm; HF, heart failure; IVF, idiopathic ventricular fibrillation; LQT, long QT; LQTS, LQT syndrome; PVC, premature ventricular complex; QTc, corrected QT; SHD, structural heart disease; SQT, short QT; TdP, torsade de pointes; VF, ventricular fibrillation; VT, ventricular tachycardia."
+    ]
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "base": "C",
+  "changes": 7,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n7\n\n<p>episodes terminated by ICD shocks after ATP failure.<sup>79</sup> Of note, even in patients with ICDs and good functional status, frequent episodes of slow, acutely tolerated and appropriately terminated VTs, can aggravate ventricular dysfunction and increase New York Heart Association (NYHA) class and cardiac mortality.<sup>80</sup></p>\n\nElectrical storm can induce or exaggerate cardiac ischaemia, leading to cardiogenic shock and renal failure with metabolic acidosis and electrolyte disturbance, further promoting electrical instability.\n\n## 8. Acute management\n\n### 8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes\n\n<p>Assessment of vital signs and the haemodynamic status (consciousness level, body temperature, heart rate, respiratory rate, and blood pressure), followed by continuous assessment of the rhythm and haemodynamic monitoring, is mandatory in patients presenting with an ES.<sup>18,81,82</sup></p>\n\n#### 8.1.1. History\n\nCollecting all information on the underlying heart disease and the patient’s functional status and comorbidities are essential. Thorough family history, including a history of sudden cardiac deaths or diagnosed PED, plays a critical role, especially in young patients with the first presentation. The drug history, including all prescribed and free available drugs, in particular, if recently initiated or up-titrated, may give a first suspicion of drug-induced arrhythmias [e.g. QRS or QT-prolonging drugs (http://www.crediblemeds.org) or drugs that unmask Type 1 Brugada pattern (https://www.brugadadrugs.org)], drug–drug interaction, or electrolyte abnormalities (e.g. thiazide and loop diuretics) that may contribute to electrical instability. Recent changes in the clinical status (e.g. chest pain, dyspnoea, new signs of cardiac decompensation, infection, or palpitations) or non-cardiac symptoms (vomiting, diarrhoea, and dehydration that can contribute to electrolyte abnormalities) should be noted. Factors that may be associated with an ES should be gathered from family members/accompanying persons in case of unconscious patients.<sup>25</sup>\n\n#### 8.1.2. Twelve-lead electrocardiogram\n\nRecording the 12-lead electrocardiogram (ECG) after VA termination and, whenever possible, during the VA episodes is mandatory. The ECG can be diagnostic for ST-elevation MI (STEMI) but may also show signs of myocardial ischaemia, which may be the consequence of VA. Therefore, repeated ECGs are required to evaluate whether ECG changes consistent with ischaemia (e.g. ST depression) resolve shortly after VA termination or persist. The ECG after VA termination may also point towards precipitating factors (e.g. prolonged QT interval, Brugada pattern, signs of hypokalaemia) but may also indicate a yet undiagnosed underlying heart disease (Tables 4 and 5 and Figure 2). The ECG of the VA can also contribute to the diagnosis of a potential underlying disease (e.g. bidirectional VT for CPVT or TdP for LQT) but may also provide important information on substrate location (Table 6).\n\n#### 8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation\n\nEvaluation of the appropriateness, necessity, and effectiveness of ATP and ICD shocks is required in all patients with an ICD—(Flowcharts 1 and 2). Collecting the available information on the initiation and mode of termination of all VA episodes from 12-lead ECG, wearables, cardiac monitor rhythm stripes, tracings stored in automated external defibrillator, or intra-cardiac electrograms obtained from ICD interrogation is crucial for the acute and chronic management of ES.<sup>50,56</sup> If PVC-induced VF is likely, continuous recording of the 12 lead ECG is helpful to capture the morphology and to determine the likely site of origin in case of unifocal PVCs and helps to mark sites just in case of electrophysiologic study and ablation.<sup>89</sup>\n\n#### 8.1.4. Blood tests\n\nEvaluation of serum electrolyte levels (Na⁺, K⁺, Mg²⁺, and Ca²⁺) is part of the initial evaluation.<sup>25,72,73,90,91</sup> Hypomagnesaemia and/or hypokalaemia can be associated with TdP. Initial blood tests should also include thyroid-stimulating hormone to exclude hypothyroidism or hyperthyroidism as a potential trigger of ES (e.g. in amiodarone-induced thyrotoxicosis<sup>92</sup>). In addition, renal<sup>77</sup> and liver function tests, impairment of which may lead to drug toxicity (e.g. sotalol), and blood tests for infection and inflammation may\n\n**Table 4** Baseline ECG changes suspicious for precipitation factors/underlying aetiologies\n\n<table>\n<thead><tr><th colspan=\"2\">Baseline 12-lead ECG</th><th>Condition/diagnosis</th></tr></thead>\n<tbody>\n<tr><td rowspan=\"5\">PED</td><td>QTc ≥ 460 ms</td><td>LQTS (including acquired LQT)</td></tr>\n<tr><td>Type 1 Brugada ECG</td><td>Brugada syndrome</td></tr>\n<tr><td>J-point elevation ≥2 mm with coved ST-elevation and T-wave inversion in at least one right precordial lead</td><td>Exclude other conditions (phenocopies)</td></tr>\n<tr><td>Early repolarization pattern</td><td>Early repolarization syndrome</td></tr>\n<tr><td>J-point elevation ≥1 mm in ≥2 adjacent inferior and/or lateral ECG leads</td><td></td></tr>\n<tr><td rowspan=\"4\">SHD</td><td>Pathological Q waves: &gt;40 ms, &gt;0.2 mV, &gt;25% of QRS amplitude, any in V1–3 except LBBB</td><td>cCAD</td></tr>\n<tr><td>QRS fragmentation<sup>a</sup></td><td>cCAD, SHD</td></tr>\n<tr><td>ST-segment elevation : J-point elevation ≥2 mm in V2/V3 in men, ≥1.5 mm in women, or ≥1 mm in 2 other contiguous chest leads or limb leads</td><td>STEMI</td></tr>\n<tr><td>Epsilon wave V1–V3: low amplitude signal occurring after the QRS complex and before the onset of the T wave</td><td>ARVC, cardiac sarcoidosis</td></tr>\n</tbody>\n</table>\n\n<sup>a</sup>An additional R′, notching of the R wave, notching of the S wave, or the presence of multiple (>2) R waves, in the absence of a wide QRS.<sup>65</sup>\n\nARVC, arrhythmogenic right ventricular cardiomyopathy; cCAD, coronary artery disease; ECG, electrocardiogram; LBBB, left bundle branch block; LQTS, long QT syndrome; PED, primary electrical disease; QTc, corrected QT; SHD, structural heart disease; STEMI, ST-elevation MI.\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+  "effort": "low",
+  "figures": [],
+  "flags": [],
+  "image_sha256": "e7c4bde3a2e1a7c7dfa796de7dd912daea28cb3b13a7470174504ef80aa07bac",
+  "inputs": {
+    "chandra": "156d6fa250f1e08904248bb5ecbe2fde9bfca53cb1a490377f875ca4bc7dea0e",
+    "miner": "658ebbc2f538123e313d0fc0c4e63a5b51dca2b128cadac789c899430a0c4363",
+    "paddle": "45a44bb4272eed9bbcd2350b85ebe2a54cc255bc1192a4cc3fd1ceb7fa4fb9f4"
+  },
+  "layout_json": [
+    {
+      "box": [
+        75,
+        45,
+        411,
+        66
+      ],
+      "edited": false,
+      "id": "M1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "header"
+    },
+    {
+      "box": [
+        1019,
+        45,
+        1034,
+        66
+      ],
+      "edited": true,
+      "id": "C2",
+      "text": "7",
+      "type": "header"
+    },
+    {
+      "box": [
+        72,
+        101,
+        541,
+        205
+      ],
+      "edited": false,
+      "id": "C3",
+      "text": "<p>episodes terminated by ICD shocks after ATP failure.<sup>79</sup> Of note, even in patients with ICDs and good functional status, frequent episodes of slow, acutely tolerated and appropriately terminated VTs, can aggravate ventricular dysfunction and increase New York Heart Association (NYHA) class and cardiac mortality.<sup>80</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        202,
+        541,
+        262
+      ],
+      "edited": false,
+      "id": "C4",
+      "text": "Electrical storm can induce or exaggerate cardiac ischaemia, leading to cardiogenic shock and renal failure with metabolic acidosis and electrolyte disturbance, further promoting electrical instability.",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        314,
+        368,
+        345
+      ],
+      "edited": false,
+      "id": "C5",
+      "text": "## 8. Acute management",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        355,
+        473,
+        435
+      ],
+      "edited": false,
+      "id": "C6",
+      "text": "### 8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        437,
+        541,
+        537
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "<p>Assessment of vital signs and the haemodynamic status (consciousness level, body temperature, heart rate, respiratory rate, and blood pressure), followed by continuous assessment of the rhythm and haemodynamic monitoring, is mandatory in patients presenting with an ES.<sup>18,81,82</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        583,
+        185,
+        607
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "#### 8.1.1. History",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        72,
+        607,
+        541,
+        921
+      ],
+      "edited": true,
+      "id": "C9",
+      "text": "Collecting all information on the underlying heart disease and the patient’s functional status and comorbidities are essential. Thorough family history, including a history of sudden cardiac deaths or diagnosed PED, plays a critical role, especially in young patients with the first presentation. The drug history, including all prescribed and free available drugs, in particular, if recently initiated or up-titrated, may give a first suspicion of drug-induced arrhythmias [e.g. QRS or QT-prolonging drugs (http://www.crediblemeds.org) or drugs that unmask Type 1 Brugada pattern (https://www.brugadadrugs.org)], drug–drug interaction, or electrolyte abnormalities (e.g. thiazide and loop diuretics) that may contribute to electrical instability. Recent changes in the clinical status (e.g. chest pain, dyspnoea, new signs of cardiac decompensation, infection, or palpitations) or non-cardiac symptoms (vomiting, diarrhoea, and dehydration that can contribute to electrolyte abnormalities) should be noted. Factors that may be associated with an ES should be gathered from family members/accompanying persons in case of unconscious patients.<sup>25</sup>",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        103,
+        866,
+        126
+      ],
+      "edited": false,
+      "id": "C10",
+      "text": "#### 8.1.2. Twelve-lead electrocardiogram",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        565,
+        126,
+        1034,
+        381
+      ],
+      "edited": false,
+      "id": "C11",
+      "text": "Recording the 12-lead electrocardiogram (ECG) after VA termination and, whenever possible, during the VA episodes is mandatory. The ECG can be diagnostic for ST-elevation MI (STEMI) but may also show signs of myocardial ischaemia, which may be the consequence of VA. Therefore, repeated ECGs are required to evaluate whether ECG changes consistent with ischaemia (e.g. ST depression) resolve shortly after VA termination or persist. The ECG after VA termination may also point towards precipitating factors (e.g. prolonged QT interval, Brugada pattern, signs of hypokalaemia) but may also indicate a yet undiagnosed underlying heart disease (Tables 4 and 5 and Figure 2). The ECG of the VA can also contribute to the diagnosis of a potential underlying disease (e.g. bidirectional VT for CPVT or TdP for LQT) but may also provide important information on substrate location (Table 6).",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        408,
+        981,
+        475
+      ],
+      "edited": false,
+      "id": "C12",
+      "text": "#### 8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        565,
+        475,
+        1034,
+        711
+      ],
+      "edited": true,
+      "id": "C13",
+      "text": "Evaluation of the appropriateness, necessity, and effectiveness of ATP and ICD shocks is required in all patients with an ICD—(Flowcharts 1 and 2). Collecting the available information on the initiation and mode of termination of all VA episodes from 12-lead ECG, wearables, cardiac monitor rhythm stripes, tracings stored in automated external defibrillator, or intra-cardiac electrograms obtained from ICD interrogation is crucial for the acute and chronic management of ES.<sup>50,56</sup> If PVC-induced VF is likely, continuous recording of the 12 lead ECG is helpful to capture the morphology and to determine the likely site of origin in case of unifocal PVCs and helps to mark sites just in case of electrophysiologic study and ablation.<sup>89</sup>",
+      "type": "text"
+    },
+    {
+      "box": [
+        565,
+        739,
+        707,
+        762
+      ],
+      "edited": false,
+      "id": "C14",
+      "text": "#### 8.1.4. Blood tests",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        565,
+        761,
+        1034,
+        921
+      ],
+      "edited": true,
+      "id": "C15",
+      "text": "Evaluation of serum electrolyte levels (Na⁺, K⁺, Mg²⁺, and Ca²⁺) is part of the initial evaluation.<sup>25,72,73,90,91</sup> Hypomagnesaemia and/or hypokalaemia can be associated with TdP. Initial blood tests should also include thyroid-stimulating hormone to exclude hypothyroidism or hyperthyroidism as a potential trigger of ES (e.g. in amiodarone-induced thyrotoxicosis<sup>92</sup>). In addition, renal<sup>77</sup> and liver function tests, impairment of which may lead to drug toxicity (e.g. sotalol), and blood tests for infection and inflammation may",
+      "type": "text"
+    },
+    {
+      "box": [
+        84,
+        953,
+        684,
+        978
+      ],
+      "edited": false,
+      "id": "C16",
+      "text": "**Table 4** Baseline ECG changes suspicious for precipitation factors/underlying aetiologies",
+      "type": "caption"
+    },
+    {
+      "box": [
+        89,
+        991,
+        1021,
+        1287
+      ],
+      "edited": true,
+      "id": "C17",
+      "text": "<table>\n<thead><tr><th colspan=\"2\">Baseline 12-lead ECG</th><th>Condition/diagnosis</th></tr></thead>\n<tbody>\n<tr><td rowspan=\"5\">PED</td><td>QTc ≥ 460 ms</td><td>LQTS (including acquired LQT)</td></tr>\n<tr><td>Type 1 Brugada ECG</td><td>Brugada syndrome</td></tr>\n<tr><td>J-point elevation ≥2 mm with coved ST-elevation and T-wave inversion in at least one right precordial lead</td><td>Exclude other conditions (phenocopies)</td></tr>\n<tr><td>Early repolarization pattern</td><td>Early repolarization syndrome</td></tr>\n<tr><td>J-point elevation ≥1 mm in ≥2 adjacent inferior and/or lateral ECG leads</td><td></td></tr>\n<tr><td rowspan=\"4\">SHD</td><td>Pathological Q waves: &gt;40 ms, &gt;0.2 mV, &gt;25% of QRS amplitude, any in V1–3 except LBBB</td><td>cCAD</td></tr>\n<tr><td>QRS fragmentation<sup>a</sup></td><td>cCAD, SHD</td></tr>\n<tr><td>ST-segment elevation : J-point elevation ≥2 mm in V2/V3 in men, ≥1.5 mm in women, or ≥1 mm in 2 other contiguous chest leads or limb leads</td><td>STEMI</td></tr>\n<tr><td>Epsilon wave V1–V3: low amplitude signal occurring after the QRS complex and before the onset of the T wave</td><td>ARVC, cardiac sarcoidosis</td></tr>\n</tbody>\n</table>",
+      "type": "table"
+    },
+    {
+      "box": [
+        84,
+        1292,
+        814,
+        1312
+      ],
+      "edited": true,
+      "id": "C18",
+      "text": "<sup>a</sup>An additional R′, notching of the R wave, notching of the S wave, or the presence of multiple (>2) R waves, in the absence of a wide QRS.<sup>65</sup>",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        84,
+        1309,
+        1022,
+        1346
+      ],
+      "edited": false,
+      "id": "C19",
+      "text": "ARVC, arrhythmogenic right ventricular cardiomyopathy; cCAD, coronary artery disease; ECG, electrocardiogram; LBBB, left bundle branch block; LQTS, long QT syndrome; PED, primary electrical disease; QTc, corrected QT; SHD, structural heart disease; STEMI, ST-elevation MI.",
+      "type": "footnote"
+    },
+    {
+      "box": [
+        1050,
+        330,
+        1074,
+        1133
+      ],
+      "edited": true,
+      "id": "M19",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "8971586c23971a14766a12df9fb18c9fc4295238e0e8e7d3f7ad9ffc62b9746f",
+  "printed_page": "7",
+  "raw_sha256": "d5396cb85ba2a7e840d70b8df3e7e523713d1b72dcef3d6e8d52cd47c3a1f5a5",
+  "repaired": false,
+  "section_path": [
+    "8. Acute management",
+    "8.1. Initial evaluation, assessment of external precipitating factors, and reversible causes",
+    "8.1.1. History",
+    "8.1.2. Twelve-lead electrocardiogram",
+    "8.1.3. Documentation of ventricular arrhythmia and immediate implantable cardioverter-defibrillator interrogation",
+    "8.1.4. Blood tests"
+  ],
+  "source_ocr_sha256": "4f83317846106154538b26c40575452a8e2fdb18ea59e0636479a2a1c5bed5c7",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:38:49+00:00",
+  "word_count": 849,
+  "words_sha256": "d36e0e9ade867d753b2f870073fe74f800d5ce0b43a8b5c82a4955445dde832c",
+  "zoom": null
+}

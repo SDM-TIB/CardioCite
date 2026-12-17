@@ -1,0 +1,200 @@
+{
+  "base": "C",
+  "changes": 2,
+  "content_md": "Management of patients with an ES or clustered VAs\n\n5\n\n**Figure 1** Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.\n\n<p>revascularization, and all-cause mortality], compared with patients with VT or VF but without ES.<sup>20</sup> Clustered VA was also associated with a 2.7-fold increased risk of death compared with ICD recipients without arrhythmia, and mortality risk increased with higher VA burden (number of VA episodes in a cluster) and shorter cluster length (the time frame during which a specified number of VA events occurred).<sup>2</sup> A 5-year survival free of death or heart transplant was 67 and 87%, respectively, in patients with and without clusters.<sup>23</sup></p>\n\n## 6. Pathophysiological aspects\n\nThe pathophysiological mechanisms leading to ES are difficult to study in humans and differ depending on the underlying structural or electrical heart disease.\n\nIn a rabbit model, a complex interplay among enhanced sympathetic tone, calcium-related signalling abnormalities, dysregulation of protein phosphorylation, and a susceptible arrhythmogenic substrate was shown to contribute to VF episodes.\\(^{24}\\) It has been suggested that three key factors are prerequisite or contribute to ES, namely (i) a ‘vulnerable’ heart—which is a ‘conditio sine qua non’ of ES (i.e. the presence of a pre-existing heart disease that creates the necessary anatomical or electrical ‘substrate’), (ii) external precipitating factors or triggers, and (iii) a disruption of autonomic nervous system activity, particularly sympathetic activation. Although several external factors may be involved (see Sections 6.3. and 8.2.2.), a likely initiating trigger has, however, only been identified in 13% of ICD recipients with SHD.\\(^{7,25}\\) The role\n\nof the autonomic system in promoting and maintaining ES has been recognized.\\(^{26,27}\\) Genetic predisposition may play a role as well. Rare genetic variants in genes associated with inherited syndromes of sudden cardiac death may also predispose to ES in patients with cCAD.\\(^{28}\\) Early repolarization patterns have been described in patients with cCAD or NICM presenting with ES.\\(^{29}\\) A significant correlation between early repolarization patterns and VA recurrences in patients with idiopathic VF (IVF) could be observed.\\(^{30}\\)\n\n### 6.1. The vulnerable heart—underlying structural heart disease\n\nMost patients presenting with ES or clustered VA have SHD. The critical VA substrate is typically related to areas of heterogeneous fibrosis, which can be observed in patients with cCAD and different cardiomyopathy phenotypes, including arrhythmogenic right ventricular cardiomyopathy (ARVC), dilated cardiomyopathy (DCM), and hypertrophic cardiomyopathy (HCM). Ventricular arrhythmia due to a diseased conduction system (e.g. Purkinje system-related) also needs to be recognized.\\(^{31}\\)\n\nPatients with SHD presenting with an ES are older, more often male, with a lower LVEF, advanced HF, and higher cardiovascular comorbidities compared with those without ES.\\(^{32,33}\\) In an observational study of ICD patients, chronic renal failure, depressed LVEF, and MSVT as index arrhythmia were independent predictors of an ES.\\(^{33}\\) Among patients who underwent radiofrequency CA (RFCA) for MSVT, those with history of ES had failed more anti-arrhythmic drugs (AADs), had more\n\nDownloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024\n\n![Figure 1](../../figures/p0005-01.png)",
+  "effort": "low",
+  "figures": [
+    {
+      "box": [
+        95,
+        129,
+        1015,
+        761
+      ],
+      "caption": "Figure 1 Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.",
+      "file": "../../figures/p0005-01.png",
+      "sha256": "ff60752a19bd9fe382a466535e0654ac7db9289c8b530e1b010ab1406f411646"
+    }
+  ],
+  "flags": [],
+  "image_sha256": "0cf204461dff3f54056cbdfe5504a4a6ebf8dbfc9b354ab47b2b14551d21834a",
+  "inputs": {
+    "chandra": "a15bbd2e524b4a5ed01d3b9c1996b75f3e84b690fe821ee669b826c920558fac",
+    "miner": "9be383f893b47fde41fdba5d2656cbac4baff652fc6e3349f9ac1aabbebbeeb9",
+    "paddle": "3cc30ab30f9d39a33e55a16f7dbec8fd0afb25cfa3608f99654ccd58b4bc7a21"
+  },
+  "layout_json": [
+    {
+      "box": [
+        74,
+        44,
+        409,
+        66
+      ],
+      "edited": false,
+      "id": "C1",
+      "text": "Management of patients with an ES or clustered VAs",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        1021,
+        44,
+        1042,
+        65
+      ],
+      "edited": false,
+      "id": "C2",
+      "text": "5",
+      "type": "page_header"
+    },
+    {
+      "box": [
+        95,
+        129,
+        1015,
+        761
+      ],
+      "edited": true,
+      "id": "C4",
+      "text": "",
+      "type": "figure"
+    },
+    {
+      "box": [
+        91,
+        759,
+        1025,
+        800
+      ],
+      "edited": false,
+      "id": "C5",
+      "text": "**Figure 1** Types of ventricular arrhythmias: (A) monomorphic VT, (B) bidirectional VT, (C) polymorphic VT initiated by shortly coupled monomorphic premature ventricular complexes, (D) torsade de pointes in long QT syndrome; macroscopic T-wave alternans prior to VT. VT, ventricular tachycardia.",
+      "type": "caption"
+    },
+    {
+      "box": [
+        74,
+        841,
+        540,
+        1000
+      ],
+      "edited": false,
+      "id": "C6",
+      "text": "<p>revascularization, and all-cause mortality], compared with patients with VT or VF but without ES.<sup>20</sup> Clustered VA was also associated with a 2.7-fold increased risk of death compared with ICD recipients without arrhythmia, and mortality risk increased with higher VA burden (number of VA episodes in a cluster) and shorter cluster length (the time frame during which a specified number of VA events occurred).<sup>2</sup> A 5-year survival free of death or heart transplant was 67 and 87%, respectively, in patients with and without clusters.<sup>23</sup></p>",
+      "type": "text"
+    },
+    {
+      "box": [
+        74,
+        1035,
+        460,
+        1069
+      ],
+      "edited": false,
+      "id": "C7",
+      "text": "## 6. Pathophysiological aspects",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        74,
+        1073,
+        540,
+        1133
+      ],
+      "edited": false,
+      "id": "C8",
+      "text": "The pathophysiological mechanisms leading to ES are difficult to study in humans and differ depending on the underlying structural or electrical heart disease.",
+      "type": "text"
+    },
+    {
+      "box": [
+        72,
+        1138,
+        542,
+        1374
+      ],
+      "edited": false,
+      "id": "P16",
+      "text": "In a rabbit model, a complex interplay among enhanced sympathetic tone, calcium-related signalling abnormalities, dysregulation of protein phosphorylation, and a susceptible arrhythmogenic substrate was shown to contribute to VF episodes.\\(^{24}\\) It has been suggested that three key factors are prerequisite or contribute to ES, namely (i) a ‘vulnerable’ heart—which is a ‘conditio sine qua non’ of ES (i.e. the presence of a pre-existing heart disease that creates the necessary anatomical or electrical ‘substrate’), (ii) external precipitating factors or triggers, and (iii) a disruption of autonomic nervous system activity, particularly sympathetic activation. Although several external factors may be involved (see Sections 6.3. and 8.2.2.), a likely initiating trigger has, however, only been identified in 13% of ICD recipients with SHD.\\(^{7,25}\\) The role",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        846,
+        1035,
+        1004
+      ],
+      "edited": false,
+      "id": "P17",
+      "text": "of the autonomic system in promoting and maintaining ES has been recognized.\\(^{26,27}\\) Genetic predisposition may play a role as well. Rare genetic variants in genes associated with inherited syndromes of sudden cardiac death may also predispose to ES in patients with cCAD.\\(^{28}\\) Early repolarization patterns have been described in patients with cCAD or NICM presenting with ES.\\(^{29}\\) A significant correlation between early repolarization patterns and VA recurrences in patients with idiopathic VF (IVF) could be observed.\\(^{30}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        562,
+        1017,
+        993,
+        1073
+      ],
+      "edited": false,
+      "id": "C11",
+      "text": "### 6.1. The vulnerable heart—underlying structural heart disease",
+      "type": "section_header"
+    },
+    {
+      "box": [
+        566,
+        1079,
+        1035,
+        1234
+      ],
+      "edited": false,
+      "id": "P19",
+      "text": "Most patients presenting with ES or clustered VA have SHD. The critical VA substrate is typically related to areas of heterogeneous fibrosis, which can be observed in patients with cCAD and different cardiomyopathy phenotypes, including arrhythmogenic right ventricular cardiomyopathy (ARVC), dilated cardiomyopathy (DCM), and hypertrophic cardiomyopathy (HCM). Ventricular arrhythmia due to a diseased conduction system (e.g. Purkinje system-related) also needs to be recognized.\\(^{31}\\)",
+      "type": "text"
+    },
+    {
+      "box": [
+        566,
+        1234,
+        1036,
+        1372
+      ],
+      "edited": false,
+      "id": "P20",
+      "text": "Patients with SHD presenting with an ES are older, more often male, with a lower LVEF, advanced HF, and higher cardiovascular comorbidities compared with those without ES.\\(^{32,33}\\) In an observational study of ICD patients, chronic renal failure, depressed LVEF, and MSVT as index arrhythmia were independent predictors of an ES.\\(^{33}\\) Among patients who underwent radiofrequency CA (RFCA) for MSVT, those with history of ES had failed more anti-arrhythmic drugs (AADs), had more",
+      "type": "text"
+    },
+    {
+      "box": [
+        1056,
+        334,
+        1070,
+        1132
+      ],
+      "edited": true,
+      "id": "M20",
+      "text": "Downloaded from https://academic.oup.com/europace/article/26/4/euae049/7607771 by MHH user on 17 September 2024",
+      "type": "footer"
+    }
+  ],
+  "model": "gpt-6.3-astra",
+  "pdf_sha256": "08690935a67144197aec55540383834a91bd29b003141b01fefedfe66a70d1ad",
+  "printed_page": "5",
+  "raw_sha256": "19f2f256023fdc87e1f944a6d26b158a20a512ad4075042ae5a033f42361de44",
+  "repaired": false,
+  "section_path": [
+    "6. Pathophysiological aspects",
+    "6.1. The vulnerable heart—underlying structural heart disease"
+  ],
+  "source_ocr_sha256": "4a9d42e6bbea8011b0652c5790b78707aad6726066a7e4c27866d045ad00f9b7",
+  "source_warnings": [],
+  "tool_calls": 0,
+  "updated_at": "2026-12-13T22:28:56+00:00",
+  "word_count": 525,
+  "words_sha256": "bddbcb7cbdd9fa0bd997793abd8fbad1e5e00fda905c901cd2939d22142c3fac",
+  "zoom": null
+}

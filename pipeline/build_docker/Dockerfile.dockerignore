@@ -1,0 +1,16 @@
+**
+!pipeline/*.py
+!pipeline/pages/*.py
+!pipeline/pages/*.csv
+!pipeline/pages/requirements.txt
+!pipeline/ocr/*.py
+!pipeline/ocr/*.txt
+!pipeline/ocr/models.json
+!pipeline/captions/*.py
+!pipeline/captions/*.txt
+!pipeline/captions/models.json
+!pipeline/embeddings/*.py
+!pipeline/embeddings/models.json
+!pipeline/embeddings/requirements.txt
+!retrieval/*.py
+!retrieval/requirements.txt
